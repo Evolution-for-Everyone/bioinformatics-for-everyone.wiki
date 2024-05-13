@@ -1,0 +1,152 @@
+Command line and bash
+===
+
+Opening the terminal
+---
+
+➡️ **What is the terminal?**
+- The terminal is a text-based interface where you communicate with your computer by typing commands. 
+- In the Linux/Unix and MacOS sytems, the terminal uses a computer language called **bash**
+- You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
+
+
+**Then what is so special about the terminal?** 
+* It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
+
+➡️ **The structure of the terminal**
+
+- Every time you open your terminal, you will see the following information:
+
+``` bash
+    user_name@computer_name directory_name % # if you are using MacOS
+    
+    user_name@computer_name:directory_path$ # if you are using Linux/Unix
+```
+
+- Now let's break down what each part of that information means:
+    - `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings
+    
+    -  `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
+        -  some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
+        -  when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your ==HOME directory==
+
+    - The `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command
+    
+    - What about the `(base)` that shows on my screenshot? This is to indicate which environment you are in - we will see more details about that in the future
+
+
+Using bash in the  terminal
+---
+➡️ **Navigating files and directories**
+
+🐙 **Commands**: 
+
+* `pwd` Print current directory: shows the directory you are in right now
+* `cd` Change directory: moves to a different directory through the path you indicate
+* `ls` List: lists all the contents of a directory (files, subdirectories)
+* `mkdir` Make directory: creates a new directory
+
+
+
+ ➡️ **Let's practice!**
+
+### **1. Moving to a different directory**
+
+🍄 **First, let's find out where we are** (aka our ==working directory==) using `pwd`
+    
+```bash
+(base) leticiamagpali@eujenio ~ % pwd
+/Users/leticiamagpali
+```
+    
+In this case, I am in my home directory. I wonder what's inside it?
+We can use `ls` to find out!
+    
+```bash
+(base) leticiamagpali@eujenio ~ % ls
+Applications/
+Desktop/
+Documents/
+Downloads/
+Google Drive@
+Library/
+Movies/
+Music/
+Pictures/
+Public/
+```
+
+🍄 **Now let's go to the directory where we would like to store all of our project's files!** 
+I want to go to my Google Drive directory, which is inside my home directory. 
+For that, let's use `cd` followed by the folder name: 
+    
+```bash
+(base) leticiamagpali@eujenio ~ % cd Google\ Drive 
+(base) leticiamagpali@eujenio Google Drive %
+```
+    
+Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
+
+🍄 **But what if I want to go to a specific folder inside my Google Drive?**
+For that, I just need to use `cd` along with the complete path to that folder, like this:
+
+```bash
+cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning 
+```
+
+**Remember:** you can check if you are in the right folder by looking at the name on the prompt. Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
+
+---
+
+
+### **2. Creating and moving directories**
+
+🍄 **Create a sandbox directory**
+(a sandbox is a place where we can test everything without compromising our analysis) 
+
+```bash
+mkdir sandbox  # use this to create a folder named sandbox
+```
+Let's go inside our sandbox directory by using `cd sandbox`
+
+But what if I want to create a directory inside a directory?
+We can use the `-p` option of `mkdir`, which allows to create a folder with multiple subfolders
+
+```bash
+mkdir -p tutorial_1/data/
+# this will create a folder named tutorial_1, and a subfolder named data
+```
+
+🍄 **Create a file** 
+Let's  use the command `nano` to create a README.txt file for your sandbox folder
+
+```bash
+nano README.txt
+```
+
+Write down the content of the file, then use `Ctrl + X` to exit and save the file name
+
+---
+
+### **3. Installing software**
+
+➡️ **Homebrew**: package manager for MacOS
+- We'll follow the instructions on the [this page](https://brew.sh/) to install Homebrew
+- It will make it easier for us to install all sorts of other software and packages!
+
+➡️ **Git**: repository manager
+
+**For MacOS:** 
+
+```bash
+brew install git 
+# This command uses homebrew to install git on your computer
+```
+**For Linux/Unix:** 
+```bash
+sudo apt-get install git-all
+# Linux has a native function called apt-get install 
+# that you can use to get a lot of programs
+```
+
+📍 **Note**: you can use `git --version` to find out what version of Git you have installed
