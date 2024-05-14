@@ -143,10 +143,10 @@ mv README.txt README_tutorial_1.txt
 🍄 **Did you know you can type a command in a folder to be executed somewhere else?** <br>
 For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
 For example, let's say you want to move `README.txt` to `tutorial_1` like in the example above, but you are at your home page. <br>
-No worries! Just use the command below:
+No worries! Just give the whole path from the home page, like in the command below:
 
 ```bash
-mv /Users/leticiamagpali/Google Drive/My Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning/sandbox/mv README.txt /Users/leticiamagpali/Google Drive/My Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning/sandbox/tutorial_1
+mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/mv README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
 ```
 
 > [!IMPORTANT]
