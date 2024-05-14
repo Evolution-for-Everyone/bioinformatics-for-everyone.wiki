@@ -28,7 +28,7 @@ Opening the terminal
     
     -  `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
         -  some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
-        -  when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your ==HOME directory==
+        -  when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**
 
     - The `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command
     
@@ -93,6 +93,10 @@ cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning
 > [!NOTE]
 > **Remember:** you can check if you are in the right folder by looking at the name on the prompt. <br>
 > Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
+
+➡️ **Oh, no! I went too far! How do I go back to the folder right before this one?** <br> 
+Just use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
+And if you just type `cd` at any time, it will take you back to your home page 😊
 
 ---
 
