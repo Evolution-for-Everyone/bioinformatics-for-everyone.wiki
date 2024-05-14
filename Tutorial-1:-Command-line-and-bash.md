@@ -9,9 +9,10 @@ Opening the terminal
 - In the Linux/Unix and MacOS sytems, the terminal uses a computer language called **bash**
 - You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
 
-
-**Then what is so special about the terminal?** 
-* It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
+> [!NOTE]
+> **Then what is so special about the terminal?** 
+>
+> It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
 
 ➡️ **The structure of the terminal**
 
