@@ -44,7 +44,7 @@ Using bash in the  terminal
 > * `cd` Change directory: moves to a different directory through the path you indicate
 > * `ls` List: lists all the contents of a directory (files, subdirectories)
 > * `mkdir` Make directory: creates a new directory
-> * `mv` Move: move files or directories
+> * `mv` Move: move or rename files or directories
 > * `nano`: text editor, for creating and editing text files
 
 ### **1. Moving to a different directory**
@@ -130,6 +130,29 @@ We'll move our README.txt file to the tutorial_1 folder now, using this command:
 
 ```bash
 mv README.txt tutorial_1
+```
+Did you know you can also use `mv` to **rename** a file? <br>
+Let's say you want to change README.txt to README_tutorial_1.txt <br>
+You just have to enter this command:
+
+```bash
+mv README.txt README_tutorial_1.txt 
+# the first name is the original name of the file, and the second is the new name
+```
+
+> [!IMPORTANT]
+> **Did you get an error after typing a command?** <br>
+> Here's a few things you can check before telling your computer to go to %@#!
+> * Are you in the right folder? 
+> * Did you type the right pathways for the input options?
+> * Did you spell everything right? No typos?
+
+**Remember**: Computers are really dumb! You have to tell them exactly what you want.
+For example, let's say you are running the `mv README.txt tutorial_1` command inside the folder `data`. 
+You will get an error like this: 
+
+```bash
+mv: rename README.txt to tutorial_1: No such file or directory
 ```
 
 ---
