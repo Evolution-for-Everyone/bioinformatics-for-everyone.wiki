@@ -13,7 +13,7 @@ Opening the terminal
 > **Then what is so special about the terminal?** <br>
 > It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
 
-Locate the **terminal** in the list of apps in your computer and open it! <br>
+Locate the **terminal** in the list of apps in your computer and open it! The icon looks like a black box with a `<` and a `-` <br>
 For an example, here's the terminal on my desktop:
 
 ![Screenshot 2024-05-14 at 8 12 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/361ae623-e9ff-46e3-bc01-7bcf6e01f9c7)
