@@ -49,7 +49,7 @@ Using bash in the  terminal
 
 ### **1. Moving to a different directory**
 
-➡️ **First, let's find out where we are** (aka our ==working directory==) using `pwd`
+➡️ **First, let's find out where we are** (aka our working directory) using `pwd`
     
 ```bash
 (base) leticiamagpali@eujenio ~ % pwd
