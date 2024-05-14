@@ -157,7 +157,11 @@ mv: rename README.txt to tutorial_1: No such file or directory
 
 That is because of two things: 
 * the file README.txt is inside `tutorial_1` folder, not `data`. So the computer tells you: I can't find your file!
-* in your folder structure (`sandbox/tutorial_1_data`), `data` is an internal folder of `tutorial_1` - in other words, there's no tutorial_1 folder inside the data folder. So the computer tells you: I can't find your folder!
+* in your folder structure, `data` is an internal folder of `tutorial_1` - in other words, there's no tutorial_1 folder inside the data folder. So the computer tells you: I can't find your folder!
+
+Your folder structure is: `sandbox/tutorial_1/data`
+The same way that, if you click through your computer, you will never find a file on a folder it doesn't belong to...
+...if you tell the computer the wrong path on the command line it will not understand!
 
 ---
 
