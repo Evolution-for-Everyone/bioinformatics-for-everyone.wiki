@@ -1,4 +1,4 @@
-Command line and bash
+Introduction to command line and bash
 ===
 
 Opening the terminal
