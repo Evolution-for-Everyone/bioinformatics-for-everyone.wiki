@@ -140,6 +140,15 @@ mv README.txt README_tutorial_1.txt
 # the first name is the original name of the file, and the second is the new name
 ```
 
+🍄 **Did you know you can type a command in a folder to be executed somewhere else?** <br>
+For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
+For example, let's say you want to move `README.txt` to `tutorial_1` like in the example above, but you are at your home page. <br>
+No worries! Just use the command below:
+
+```bash
+mv /Users/leticiamagpali/Google Drive/My Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning/sandbox/mv README.txt /Users/leticiamagpali/Google Drive/My Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning/sandbox/tutorial_1
+```
+
 > [!IMPORTANT]
 > **Did you get an error after typing a command?** <br>
 > Here's a few things you can check before telling your computer to go to %@#! 
