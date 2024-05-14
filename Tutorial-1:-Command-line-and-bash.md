@@ -15,7 +15,7 @@ Opening the terminal
 
 ➡️ **The structure of the terminal**
 
-- Every time you open your terminal, you will see the following information:
+- Every time you open your terminal, you will see the following information at the top left corner:
 
 ``` bash
     user_name@computer_name directory_name % # if you are using MacOS
