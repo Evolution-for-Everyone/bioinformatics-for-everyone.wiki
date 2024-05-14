@@ -142,18 +142,22 @@ mv README.txt README_tutorial_1.txt
 
 > [!IMPORTANT]
 > **Did you get an error after typing a command?** <br>
-> Here's a few things you can check before telling your computer to go to %@#!
+> Here's a few things you can check before telling your computer to go to %@#! 
 > * Are you in the right folder? 
 > * Did you type the right pathways for the input options?
 > * Did you spell everything right? No typos?
 
-**Remember**: Computers are really dumb! You have to tell them exactly what you want.
+**Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
 For example, let's say you are running the `mv README.txt tutorial_1` command inside the folder `data`. 
 You will get an error like this: 
 
 ```bash
 mv: rename README.txt to tutorial_1: No such file or directory
 ```
+
+That is because of two things: 
+* the file README.txt is inside `tutorial_1` folder, not `data`. So the computer tells you: I can't find your file!
+* in your folder structure (`sandbox/tutorial_1_data`), `data` is an internal folder of `tutorial_1`. So the computer tells you: there's no folder named `tutorial_1` inside `data`!
 
 ---
 
