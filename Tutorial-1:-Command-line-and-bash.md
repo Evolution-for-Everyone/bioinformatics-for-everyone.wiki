@@ -10,8 +10,7 @@ Opening the terminal
 - You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
 
 > [!NOTE]
-> **Then what is so special about the terminal?** 
->
+> **Then what is so special about the terminal?** <br>
 > It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
 
 ➡️ **The structure of the terminal**
@@ -74,8 +73,8 @@ Pictures/
 Public/
 ```
 
-➡️ **Now let's go to the directory where we would like to store all of our project's files!** 
-I want to go to my Google Drive directory, which is inside my home directory. 
+➡️ **Now let's go to the directory where we would like to store all of our project's files!** <br> 
+I want to go to my Google Drive directory, which is inside my home directory. <br>
 For that, let's use `cd` followed by the folder name: 
     
 ```bash
@@ -85,14 +84,15 @@ For that, let's use `cd` followed by the folder name:
     
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
 
-➡️ **But what if I want to go to a specific folder inside my Google Drive?**
+➡️ **But what if I want to go to a specific folder inside my Google Drive?** <br>
 For that, I just need to use `cd` along with the complete path to that folder, like this:
 
 ```bash
 cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning 
 ```
-
-**Remember:** you can check if you are in the right folder by looking at the name on the prompt. Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
+> [!NOTE]
+> **Remember:** you can check if you are in the right folder by looking at the name on the prompt. <br>
+> Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
 
 ---
 
@@ -107,7 +107,7 @@ mkdir sandbox  # use this to create a folder named sandbox
 ```
 Let's go inside our sandbox directory by using `cd sandbox`
 
-But what if I want to create a directory inside a directory?
+But what if I want to create a directory inside a directory? <br>
 We can use the `-p` option of `mkdir`, which allows to create a folder with multiple subfolders
 
 ```bash
@@ -116,13 +116,21 @@ mkdir -p tutorial_1/data/
 ```
 
 ➡️ **Create a file** 
-Let's  use the command `nano` to create a README.txt file for your sandbox folder
+
+Let's use the command `nano` to create a README.txt file for your sandbox folder
 
 ```bash
 nano README.txt
 ```
-
 Write down the content of the file, then use `Ctrl + X` to exit and save the file name
+
+➡️ **Move a file** 
+
+We'll move our README.txt file to the tutorial_1 folder now, using this command:
+
+```bash
+mv README.txt tutorial_1
+```
 
 ---
 
