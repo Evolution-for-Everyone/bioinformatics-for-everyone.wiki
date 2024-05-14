@@ -142,7 +142,7 @@ Imagine you want to move `README.txt` to `tutorial_1` like before, but you are a
 No worries! Just give the whole path from the home page, like in the command below:
 
 ```bash
-mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/mv README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
+mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
 ```
 
 🍄 _You can also use `mv` to rename a file!_
