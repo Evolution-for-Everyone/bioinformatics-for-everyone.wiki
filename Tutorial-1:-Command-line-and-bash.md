@@ -37,22 +37,19 @@ Opening the terminal
 
 Using bash in the  terminal
 ---
-➡️ **Navigating files and directories**
-
-🐙 **Commands**: 
-
-* `pwd` Print current directory: shows the directory you are in right now
-* `cd` Change directory: moves to a different directory through the path you indicate
-* `ls` List: lists all the contents of a directory (files, subdirectories)
-* `mkdir` Make directory: creates a new directory
-
-
-
- ➡️ **Let's practice!**
+> [!IMPORTANT]
+> ### 🍄 **List of commands**
+>
+> * `pwd` Print current directory: shows the directory you are in right now
+> * `cd` Change directory: moves to a different directory through the path you indicate
+> * `ls` List: lists all the contents of a directory (files, subdirectories)
+> * `mkdir` Make directory: creates a new directory
+> * `mv` Move: move files or directories
+> * `nano`: text editor, for creating and editing text files
 
 ### **1. Moving to a different directory**
 
-🍄 **First, let's find out where we are** (aka our ==working directory==) using `pwd`
+➡️ **First, let's find out where we are** (aka our ==working directory==) using `pwd`
     
 ```bash
 (base) leticiamagpali@eujenio ~ % pwd
@@ -76,7 +73,7 @@ Pictures/
 Public/
 ```
 
-🍄 **Now let's go to the directory where we would like to store all of our project's files!** 
+➡️ **Now let's go to the directory where we would like to store all of our project's files!** 
 I want to go to my Google Drive directory, which is inside my home directory. 
 For that, let's use `cd` followed by the folder name: 
     
@@ -87,7 +84,7 @@ For that, let's use `cd` followed by the folder name:
     
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
 
-🍄 **But what if I want to go to a specific folder inside my Google Drive?**
+➡️ **But what if I want to go to a specific folder inside my Google Drive?**
 For that, I just need to use `cd` along with the complete path to that folder, like this:
 
 ```bash
@@ -101,7 +98,7 @@ cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning
 
 ### **2. Creating and moving directories**
 
-🍄 **Create a sandbox directory**
+➡️ **Create a sandbox directory**
 (a sandbox is a place where we can test everything without compromising our analysis) 
 
 ```bash
@@ -117,7 +114,7 @@ mkdir -p tutorial_1/data/
 # this will create a folder named tutorial_1, and a subfolder named data
 ```
 
-🍄 **Create a file** 
+➡️ **Create a file** 
 Let's  use the command `nano` to create a README.txt file for your sandbox folder
 
 ```bash
