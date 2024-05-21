@@ -2,10 +2,13 @@
 
 ## 1. What do genomic sequences look like on my computer?
 
-First, what do I mean by genomic sequences?
-- Genomic sequences can be a gene, a non-coding sequence (like a regulatory element), or any DNA sequence that has been extracted from a genome
+A genomic sequence is any DNA sequence that has been extracted from a genome. It could be a gene, a non-coding element (like a regulatory region).
 
-After being extracted from a sequenced genome, these DNA sequences are often saved as a text file that can have multiple formats. The most common are FASTA and PHYLIP. 
+These DNA sequences are often saved as a text file that can have multiple formats - the most common are FASTA and PHYLIP, and we'll learn more about them below:
+
+### The FASTA format
+
+### The PHYLIP format  
 
 
 ## 2. Visualizing genomic sequences
