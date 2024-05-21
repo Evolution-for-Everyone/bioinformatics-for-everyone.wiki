@@ -17,12 +17,13 @@ Vocal production learning (i.e., the ability to learn a sound that is not part o
 ![image](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/258cc1a7-cf55-42ec-895c-220a647a5019)
 
 ## **Key references**
-Garland, E. C., & McGregor, P. K. (2020). Cultural transmission, evolution, and revolution in vocal displays: insights from bird and whale song. Frontiers in Psychology, 11, 544929.
+Garland & McGregor (2020). Cultural transmission, evolution, and revolution in vocal displays: insights from bird and whale song. Frontiers in Psychology, 11, 544929.
 
-Lattenkamp, E. Z., & Vernes, S. C. (2018). Vocal learning: a language-relevant trait in need of a broad cross-species approach. Current opinion in behavioral sciences, 21, 209-215.
+Lattenkamp & Vernes (2018). Vocal learning: a language-relevant trait in need of a broad cross-species approach. Current opinion in behavioral sciences, 21, 209-215.
 
-Tyack, P. L. (2008). Convergence of calls as animals form social bonds, active compensation for noisy communication channels, and the evolution of vocal learning in mammals. Journal of Comparative Psychology, 122(3), 319.
+Tyack (2008). Convergence of calls as animals form social bonds, active compensation for noisy communication channels, and the evolution of vocal learning in mammals. Journal of Comparative Psychology, 122(3), 319.
 
-Tyack, P. L. (2020). A taxonomy for vocal learning. Philosophical Transactions of the Royal Society B, 375(1789), 20180406.
+Tyack (2020). A taxonomy for vocal learning. Philosophical Transactions of the Royal Society B, 375(1789), 20180406.
 
 
+Wirthlin et al. (2024). Vocal learning–associated convergent evolution in mammalian proteins and regulatory elements. Science, 383(6690), eabn3263.
