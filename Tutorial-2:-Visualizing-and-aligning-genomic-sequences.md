@@ -4,11 +4,11 @@
 
 A genomic sequence could be a gene, a protein or a non-coding element (like a regulatory region) - any sequence that has been extracted from a genome!
 
-These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is FASTA. <br>
+These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is: <br>
 
 ### FASTA
 
-In the FASTA format is made up of two elements:
+The FASTA format is made up of two elements:
 * header: a line at the beginning of the sequence that tells you information about it. The header is formed by the symbol `>` followed by a line of text.
 * sequence: the actual sequence of nucleotides or amino acids that make up that gene, protein, or non-coding element. The sequence starts on the line immediately below, and usually there's a line break every 60-80 characters. 
 
