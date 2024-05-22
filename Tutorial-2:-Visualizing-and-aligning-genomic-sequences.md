@@ -1,12 +1,10 @@
-# Visualizing and aligning genomic sequences
-
 ## 1. What do genomic sequences look like on my computer?
 
 A genomic sequence could be a gene, a protein or a non-coding element (like a regulatory region) - any sequence that has been extracted from a genome!
 
 These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is: <br>
 
-### FASTA
+### 🍄 FASTA
 
 The FASTA format is made up of two elements:
 * header: a line at the beginning of the sequence that tells you information about it. The header is formed by the symbol `>` followed by a line of text.
@@ -18,9 +16,42 @@ ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
 GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT
 ```
 
-## 2. Visualizing genomic sequences
+## 2. Downloading genomic sequences
+On our project, we will analyze the coding sequences of genes potentially involved in cognition, and compare how they evolved between vocal learning and non-vocal learning mammals.  
+We will get these sequences directly from the whole genomes of each species, which were extracted from the **NCBI Genome database**. <br>
+
+> [!TIP]
+> You can also use the **NCBI Nucleotide database** to download the sequences for individual genes you wish to work with! <br>
+
+**Quick exercise:** download the sequences for the gene FOXP2 for the following species: 
+* Human (_Homo sapiens_)
+* Chimpanzee (_Pan troglodytes_)
+* Cow (_Bos taurus_)
+* Bottlenose dolphin (_Tursiops truncatus_)
+* Blue whale (_Balenoptera musculus_)
+* Mouse (_Mus musculus_)
+* Dog (_Canis lupus familiaris_)
+* Little brown bat (_Myotis lucifugus_)
+* African elephant (_Loxodonta africana_)
+* Manatee (_Trichechus manatus latirostris_)
+
+Follow the steps below:
+1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
+2. Search for your gene of interest on the search bar
+3. Access the new Orthologs visualizing tool (it's way easier to search!)
+
+![Screenshot 2024-05-22 at 12 43 47 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/91b11fcc-f0e5-454f-961b-c78467fcb74b)
+ 
+4. Use the search bar or the sliding menu to locate the group you are interested in (in this case, Placental mammals should work). <br>
+Then, select the species you want to download by clicking on the empty box beside their names. <br>
+Finally, click on Download > RefSeq Transcripts (FASTA) > One sequence per gene to get a FASTA file containing all your sequences of interest
+
+![Screenshot 2024-05-22 at 12 50 07 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/2e40e2e8-dc9f-487e-85fa-eeebedd158c6)
+
+
 
 ## 3. Building multi-species alignments
+Once we have extracted all the gene sequences from the genomes
 
 ### PHYLIP  
 
