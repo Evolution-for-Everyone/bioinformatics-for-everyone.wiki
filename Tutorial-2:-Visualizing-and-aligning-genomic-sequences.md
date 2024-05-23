@@ -49,7 +49,6 @@ Finally, click on Download > RefSeq Transcripts (FASTA) > One sequence per gene 
 ![Screenshot 2024-05-22 at 12 50 07 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/2e40e2e8-dc9f-487e-85fa-eeebedd158c6)
 
 
-
 ## 3. Building multi-species alignments
 Once we have extracted the gene sequences from the NCBI database, we need to align them. <br>
 
@@ -60,10 +59,23 @@ One of the most popular software to build sequence alignments is [MAFFT](https:/
 
 MAFFT is available online and in command-line version, and we will learn how to use both of them!
 
-**🍄 Let's practice!** Using MAFFT online to make a mul
+### **🍄 Let's practice!** Using MAFFT online to build an alignment
 
+1. Access the MAFFT online server website: https://mafft.cbrc.jp/alignment/server/
+2. Copy and paste your entire sequence file into the white box or upload it using the `Chose file` button.
+3. Select your output formatting options
 
+![Screenshot 2024-05-22 at 10 47 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/52a2f08b-faf7-437c-886a-34fb99d7f541)
 
+4. Select the aligning strategy + other advanced options
+* Since we are going to work with relatively small datasets (less than 200 sequences), the strategies E-INS-i, L-INS-i or G-INS-i should work.
+* When we don't know much about the data, or we are working with a lot of different genes, we usually select the default options, that should work well for almost everything.
+
+![Screenshot 2024-05-22 at 10 50 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99adeb94-3f56-4975-a46f-2df638b31f02)
+
+5. Hit submit!
+
+6. Once the alignment is done, you should get a results page that looks like this:
 
 ### PHYLIP  
 
