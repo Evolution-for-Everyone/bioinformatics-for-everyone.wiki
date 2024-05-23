@@ -58,13 +58,12 @@ Once we have extracted the gene sequences from the NCBI database, we need to ali
 > Basically, we will line up the similar parts of a sequence across the different species, and this will allow us to compare them. <br>
 > In an alignment, each position (each letter) is considered as descended from a common ancestral sequence.
 
-One of the most popular software to build sequence alignments is [MAFFT](https://mafft.cbrc.jp/alignment/server/). 
+There are many different software to build multi-species alignments. Here we are going to learn about two very popular ones:[MAFFT](https://mafft.cbrc.jp/alignment/server/) and [PRANK](http://wasabiapp.org/software/prank/#Translated_alignment_and_codon_alignment)
 
-MAFFT is available online and in command-line version, and we will learn how to use both of them!
+MAFFT is available online and in command-line version, and we will learn how to use both of them! 
+Then, we will also learn how to use PRANK on command line 😊
 
-### **🍄 Let's practice!** 
-
-### Using MAFFT online to build an alignment
+### 🍄 Using MAFFT online 
 
 1. Access the MAFFT online server website: https://mafft.cbrc.jp/alignment/server/
 2. Copy and paste your entire sequence file into the white box or upload it using the `Chose file` button.
@@ -84,7 +83,7 @@ MAFFT is available online and in command-line version, and we will learn how to 
 
 ***
 
-### Using MAFFT on command line
+### 🍄 Using MAFFT on command line
 
 1. Go on your terminal, and log in on our lab's server
 2. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
@@ -107,3 +106,9 @@ Note that you can choose many options at once!
 5. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
 
 6. Run your command on the terminal and watch the magic happen!
+
+***
+
+### 📍 Using PRANK on command line
+
+
