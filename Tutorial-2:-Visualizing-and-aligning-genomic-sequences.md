@@ -59,7 +59,9 @@ One of the most popular software to build sequence alignments is [MAFFT](https:/
 
 MAFFT is available online and in command-line version, and we will learn how to use both of them!
 
-### **🍄 Let's practice!** Using MAFFT online to build an alignment
+### **🍄 Let's practice!** 
+
+### Using MAFFT online to build an alignment
 
 1. Access the MAFFT online server website: https://mafft.cbrc.jp/alignment/server/
 2. Copy and paste your entire sequence file into the white box or upload it using the `Chose file` button.
@@ -75,21 +77,6 @@ MAFFT is available online and in command-line version, and we will learn how to 
 
 5. Hit submit!
 
-6. Once the alignment is done, you should get a results page that looks like this:
+6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. Hit that button to download the alignment in FASTA format.
 
-### PHYLIP  
-
-In the PHYLIP format, the first line is always made up of two numbers: the first number tells you how many sequences are in that file, and the second number says how many characters your alignment has (i.e., how long it is)
-
-```
-3 141
-Ttru_FOXP2
-ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
-GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT
-Dleu_FOXP2
-ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
-GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT
-Mmon_FOXP2
-ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
-GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT
-```
+### Using MAFFT on command line
