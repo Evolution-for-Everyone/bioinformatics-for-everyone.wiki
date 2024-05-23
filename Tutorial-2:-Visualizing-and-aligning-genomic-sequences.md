@@ -93,8 +93,8 @@ _Very important! Without this, mafft won't work!_
 
 Let's break down this command:
 * `--options`: all possible settings you can choose for mafft (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
-* `input`: the pathway to your unaligned sequence file
-* `output`: the pathway to your output file (i.e., your alignment when it's ready)
+* `input`: the name or pathway to your unaligned sequence file
+* `output`: the name or pathway to your output file (i.e., your alignment when it's ready)
 
 Here's an example of a real mafft command:
 ```
