@@ -2,13 +2,12 @@
 
 A genomic sequence could be a gene, a protein or a non-coding element (like a regulatory region) - any sequence that has been extracted from a genome!
 
-These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is: <br>
+These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is **FASTA** <br>
 
-### 🍄 FASTA
-
-The FASTA format is made up of two elements:
-* header: a line at the beginning of the sequence that tells you information about it. The header is formed by the symbol `>` followed by a line of text.
-* sequence: the actual sequence of nucleotides or amino acids that make up that gene, protein, or non-coding element. The sequence starts on the line immediately below, and usually there's a line break every 60-80 characters. 
+> [!IMPORTANT] 
+> A FASTA file is made up of two elements:
+> * header: a line at the beginning of the sequence that tells you information about it. The header is formed by the symbol `>` followed by a > line of text.
+> * sequence: the actual sequence of nucleotides or amino acids that make up that gene, protein, or non-coding element. The sequence starts on > the line immediately below, and usually there's a line break every 60-80 characters. 
 
 ```
 >XM_019925131.2:314-2584 PREDICTED: Tursiops truncatus forkhead box P2 (FOXP2), mRNA
@@ -23,7 +22,9 @@ We will get these sequences directly from the whole genomes of each species, whi
 > [!TIP]
 > You can also use the **NCBI Nucleotide database** to download the sequences for individual genes you wish to work with! <br>
 
-🍄  **Let's practice!** Download the sequences for the gene FOXP2 for the following species: 
+### 🍄 **Let's practice!** 
+
+Download the sequences for the gene FOXP2 for the following species: 
 * Human (_Homo sapiens_)
 * Chimpanzee (_Pan troglodytes_)
 * Cow (_Bos taurus_)
@@ -52,8 +53,10 @@ Finally, click on Download > RefSeq Transcripts (FASTA) > One sequence per gene 
 ## 3. Building multi-species alignments
 Once we have extracted the gene sequences from the NCBI database, we need to align them. <br>
 
-🍄  But what does aligning mean?
-* Basically, we will line up the similar parts of a sequence across the different species, and this will allow us to compare them. In an alignment, each position (each letter) is considered as descended from a common ancestral sequence.
+> [!IMPORTANT] 
+> But what does aligning mean? <br>
+> Basically, we will line up the similar parts of a sequence across the different species, and this will allow us to compare them. <br>
+> In an alignment, each position (each letter) is considered as descended from a common ancestral sequence.
 
 One of the most popular software to build sequence alignments is [MAFFT](https://mafft.cbrc.jp/alignment/server/). 
 
@@ -79,4 +82,16 @@ MAFFT is available online and in command-line version, and we will learn how to 
 
 6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. Hit that button to download the alignment in FASTA format.
 
+***
+
 ### Using MAFFT on command line
+
+1. Go on your terminal, and log in on our lab's server
+2. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
+_Very important! Without this, mafft won't work!_
+3. Run mafft by using this command `mafft --options input > output` <br>
+Let's break down this command:
+* `--options`: all possible settings you can choose for mafft. There are many different options you can choose, and you can choose many options at once! All mafft options are listed here: https://mafft.cbrc.jp/alignment/software/manual/manual.html
+* `input`: the pathway to your unaligned sequence file
+* `output`: the pathway to your output file (i.e., your alignment when it's ready)
+
