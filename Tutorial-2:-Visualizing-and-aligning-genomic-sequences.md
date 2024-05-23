@@ -92,15 +92,15 @@ _Very important! Without this, MAFFT won't work!_
 
 Let's break down this command:
 * `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
-* `input`: the name or pathway to your unaligned sequence file
-* `output`: the name or pathway to your output file (i.e., your alignment when it's ready)
+* `input`: the name or path to your unaligned sequence file
+* `output`: the name or path to your output file (i.e., your alignment when it's ready)
 
 Here's an example of a real mafft command:
 ```
 mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
 ```
 Note that you can choose many options at once!
-**And don't forget:** if your input alignment is not inside the folder where you are running MAFFT, you need to pass the pathway, and not just the alignment's name.
+**And don't forget:** if your input alignment is not inside the folder where you are running MAFFT, you need to pass the path, and not just the alignment's name.
 
 4. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my MAFFT command above, and what they mean.
 
@@ -114,7 +114,14 @@ Note that you can choose many options at once!
 
 1. On your terminal, make sure you're logged in on our lab's server
 2. Activate the PRANK environment by typing: `source activate prank`
-3. Run PRANK by typing a command like this one: `prank -d=input_file.fasta -t=tree_file -o=output_file.fasta -F
+3. Run PRANK by typing a command like this one: `prank -d=input_file.fasta -o=output_file.fasta -F` 
 (with the necessary changes for your data)
+
+Let's break down this command:
+* `-d`: stands for data, so this is where you will type the path or name to your input file
+* `-o`: stands for output, so here you will type the name/path to your input file 
+* `-F` is an option recommended by the manual, to make sure that gaps and insertions are not ignored
+
+4. 
 
 
