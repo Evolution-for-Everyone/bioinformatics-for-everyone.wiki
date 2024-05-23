@@ -100,4 +100,4 @@ Here's an example of a real mafft command:
 ```
 mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
 ```
-
+Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my mafft command and what they mean!
