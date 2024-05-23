@@ -90,8 +90,14 @@ MAFFT is available online and in command-line version, and we will learn how to 
 2. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
 _Very important! Without this, mafft won't work!_
 3. Run mafft by using this command `mafft --options input > output` <br>
+
 Let's break down this command:
 * `--options`: all possible settings you can choose for mafft. There are many different options you can choose, and you can choose many options at once! All mafft options are listed here: https://mafft.cbrc.jp/alignment/software/manual/manual.html
 * `input`: the pathway to your unaligned sequence file
 * `output`: the pathway to your output file (i.e., your alignment when it's ready)
+
+Here's an example of a real mafft command:
+```
+mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
+```
 
