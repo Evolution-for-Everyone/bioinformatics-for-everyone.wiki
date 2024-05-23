@@ -100,6 +100,7 @@ Here's an example of a real mafft command:
 mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
 ```
 Note that you can choose many options at once!
+**And don't forget:** if your input alignment is not inside the folder where you are running MAFFT, you need to pass the pathway, and not just the alignment's name.
 
 4. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my MAFFT command above, and what they mean.
 
@@ -109,6 +110,11 @@ Note that you can choose many options at once!
 
 ***
 
-### 📍 Using PRANK on command line
+### 🍄 Using PRANK on command line
+
+1. On your terminal, make sure you're logged in on our lab's server
+2. Activate the PRANK environment by typing: `source activate prank`
+3. Run PRANK by typing a command like this one: `prank -d=input_file.fasta -t=tree_file -o=output_file.fasta -F
+(with the necessary changes for your data)
 
 
