@@ -23,7 +23,7 @@ We will get these sequences directly from the whole genomes of each species, whi
 > [!TIP]
 > You can also use the **NCBI Nucleotide database** to download the sequences for individual genes you wish to work with! <br>
 
-**Quick exercise:** download the sequences for the gene FOXP2 for the following species: 
+🍄  **Let's practice!** download the sequences for the gene FOXP2 for the following species: 
 * Human (_Homo sapiens_)
 * Chimpanzee (_Pan troglodytes_)
 * Cow (_Bos taurus_)
@@ -51,7 +51,16 @@ Finally, click on Download > RefSeq Transcripts (FASTA) > One sequence per gene 
 
 
 ## 3. Building multi-species alignments
-Once we have extracted all the gene sequences from the genomes
+Once we have extracted the gene sequences from the NCBI database, we will need to align them. <br>
+
+🍄  But what does aligning mean?
+* Basically, we will line up the similar parts of a gene across the different species, and this will allow us to compare them. In an alignment, each position (each letter) is considered as descended from a common ancestral sequence.
+
+To align a set of sequences
+
+🍄 Let's practice!
+
+
 
 ### PHYLIP  
 
