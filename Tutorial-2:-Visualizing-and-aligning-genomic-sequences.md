@@ -88,11 +88,11 @@ MAFFT is available online and in command-line version, and we will learn how to 
 
 1. Go on your terminal, and log in on our lab's server
 2. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
-_Very important! Without this, mafft won't work!_
-3. Run mafft by using this command `mafft --options input > output` <br>
+_Very important! Without this, MAFFT won't work!_
+3. Run MAFFT by using this command `mafft --options input > output` <br>
 
 Let's break down this command:
-* `--options`: all possible settings you can choose for mafft (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
+* `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
 * `input`: the name or pathway to your unaligned sequence file
 * `output`: the name or pathway to your output file (i.e., your alignment when it's ready)
 
@@ -102,4 +102,8 @@ mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > 
 ```
 Note that you can choose many options at once!
 
-Now go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my mafft command and what they mean!
+4. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my MAFFT command above, and what they mean.
+
+5. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
+
+6. Run your command on the terminal and watch the magic happen!
