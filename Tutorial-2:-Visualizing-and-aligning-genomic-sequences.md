@@ -92,7 +92,7 @@ _Very important! Without this, mafft won't work!_
 3. Run mafft by using this command `mafft --options input > output` <br>
 
 Let's break down this command:
-* `--options`: all possible settings you can choose for mafft. There are many different options you can choose, and you can choose many options at once! All mafft options are listed here: https://mafft.cbrc.jp/alignment/software/manual/manual.html
+* `--options`: all possible settings you can choose for mafft (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
 * `input`: the pathway to your unaligned sequence file
 * `output`: the pathway to your output file (i.e., your alignment when it's ready)
 
@@ -100,4 +100,6 @@ Here's an example of a real mafft command:
 ```
 mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
 ```
-Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my mafft command and what they mean!
+Note that you can choose many options at once!
+
+Now go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my mafft command and what they mean!
