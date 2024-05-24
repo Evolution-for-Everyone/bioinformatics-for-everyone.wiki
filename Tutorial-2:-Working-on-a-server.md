@@ -58,6 +58,8 @@ None of these passwords will show when you type them, so make sure to just type 
 
 ## Transferring files from the server to your computer
 
+[work in progress - don't do this part yet]
+
 scp /file/to/send username@remote:/where/to/put
 
 
