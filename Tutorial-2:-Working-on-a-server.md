@@ -39,17 +39,25 @@ ssh -p 22 leticiamagpali@awarnach.mathstat.dal.ca
 
 **🍄 Let's practice!** <br>
 Log in to Awarnach using the `ssh` command, and the username and password that were sent to you. <br>
+_When you type in your password, nothing will show on the screen_, so just type the full password one time and hit enter. <br> 
 After successful log in, your screen should look like this: <br>
 
 ![Screenshot 2024-05-23 at 4 58 15 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/7f9e71e6-3c99-416f-a805-90d0b376de62)
 
-**Ok, now that I'm logged in, what if I want to exit the server?**
+**Ok, now that I'm logged in, what if I want to exit the server?** <br>
 That's simple! Just type `exit` on the prompt, and hit enter! <br>
 There will be a message to confirm you actually left the server, like this:
 ```
 logout
 Connection to awarnach.mathstat.dal.ca closed.
 ```
-- What if I want to change my password?
+**What if I want to change my password?** <br>
+You can change your server password at anytime entering the command `passwd` on the terminal prompt. <br>
+It will ask you first to type the current password, then the new one. <br>
+None of these passwords will show when you type them, so make sure to just type one time and press enter!
+
+## Transferring files from the server to your computer
+
+scp /file/to/send username@remote:/where/to/put
 
 
