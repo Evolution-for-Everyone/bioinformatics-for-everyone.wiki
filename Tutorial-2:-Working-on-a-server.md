@@ -26,8 +26,10 @@ After you type that command, the prompt will ask you for a password, as we'll se
 
 The Bielawski Group's server is called Awarnach (there's a cool story behind that name, read more [here](https://awarnach.mathstat.dal.ca/dokuwiki/doku.php?id=awarnach:home))
 
-To log in on our server, we will use the `ssh` command replacing the port, user name and server name with the proper information. <br>
-Our server's name is: `awarnach.mathstat.dal.ca`, the port is `22` and each one of us has our own username. <br>
+To log in on our server, we will:
+1. Open the terminal
+2. Use the `ssh` command replacing the port, user name and server name with the proper information. <br>
+- Our server's name is: `awarnach.mathstat.dal.ca`, the port is `22` and each one of us has our own username. <br>
 Here's how the full command looks like, after I added my own user name `leticiamagpali` (replace that with yours!):
 
 ```
@@ -48,7 +50,6 @@ There will be a message to confirm you actually left the server, like this:
 logout
 Connection to awarnach.mathstat.dal.ca closed.
 ```
-
-
+- What if I want to change my password?
 
 
