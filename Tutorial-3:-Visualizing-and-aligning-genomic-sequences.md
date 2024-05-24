@@ -122,6 +122,7 @@ Let's break down this command:
 * `-o`: stands for output, so here you will type the name/path to your input file 
 * `-F` is an option recommended by the manual, to make sure that gaps and insertions are not ignored
 
-4. 
+4. Visualize your alignment on [Aliview](https://ormbunkar.se/aliview/)
+
 
 
