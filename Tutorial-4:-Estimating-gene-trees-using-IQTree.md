@@ -24,11 +24,17 @@ Let’s learn how use both, by following the steps below:
 3. Copy and paste your sequence in the white box at the top of the page - or use the `browse` button to import your sequence file. 
 4. Now it’s time to choose your options! For this project, we will select the following: 
 * On **Sequence type**, select what type of alignment you have: `DNA` (nucleotides), `codon` or `protein`
+
+![Screenshot 2024-05-30 at 2 38 26 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/d593f8d0-19ce-45ef-a558-6ff63e3c7c1c)
+
 * On **Substitution model**, we will leave the default option `Auto` - which allows IQtree to automatically select the best-fitting substitution model for your data
+
+![Screenshot 2024-05-30 at 2 35 33 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/4d434787-df01-4d58-b100-f52aa65c21bf)
+
 * On **Branch Support Model**, we will select `None` for bootstrap analysis and `No` for SH-aLRT branch test
   * these tests are for providing statistical support for the tree topology, but we are only interested in the topology itself, so we won’t need them 😊
 
-
+![Screenshot 2024-05-30 at 5 27 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/37e356cd-f622-4318-baad-aee479e00283)
 
 
 ## 🍄‍🟫 Using IQTree on command-line
