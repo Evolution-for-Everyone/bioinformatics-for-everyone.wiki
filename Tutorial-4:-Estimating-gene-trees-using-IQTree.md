@@ -21,8 +21,8 @@ Let’s learn how use both, by following the steps below:
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
 2. Copy and paste your sequence in the white box at the top of the page - or use the `browse` button to import your sequence file. 
-3. Now it’s time to choose your options! <br>
-For that, follow the IQtree web tutorial: http://www.iqtree.org/doc/Web-Server-Tutorial
+3. Now it’s time to choose your options!
+For that, follow the [IQtree web tutorial ](http://www.iqtree.org/doc/Web-Server-Tutorial)
 
 ## 🍄‍🟫 Using IQTree on command-line
 
