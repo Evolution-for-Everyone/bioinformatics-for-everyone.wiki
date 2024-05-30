@@ -36,6 +36,11 @@ Let’s learn how use both, by following the steps below:
 
 ![Screenshot 2024-05-30 at 5 27 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/37e356cd-f622-4318-baad-aee479e00283)
 
+5. Type your email at the bottom (if you'd like to get notified) and then hit **Submit**!
+6. You will be taken to the `Analysis Results` tab, where you will see your jobs running and their status at the top left bar. <br>
+When the status is shown as **Success** in green, it means your results are ready! <br>
+Then, you can select the white box beside your job and click on `Download selected jobs` at the bottom left.
+
 
 ## 🍄‍🟫 Using IQTree on command-line
 
