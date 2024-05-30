@@ -26,6 +26,8 @@ Let’s learn how use both, by following the steps below:
 * On **Sequence type**, select what type of alignment you have: `DNA` (nucleotides), `codon` or `protein`
 * On **Substitution model**, we will leave the default option `Auto` - which allows IQtree to automatically select the best-fitting substitution model for your data
 * On **Branch Support Model**, we will select `None` for bootstrap analysis and `No` for SH-aLRT branch test
+  * these tests are for providing statistical support for the tree topology, but we are only interested in the topology itself, so we won’t need them 😊
+
 
 
 
