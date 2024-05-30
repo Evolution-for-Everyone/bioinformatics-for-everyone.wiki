@@ -17,10 +17,10 @@ IQtree has a web version and a command-line version. <br>
 Let’s learn how use both, by following the steps below:
 
 
-## 1. Using IQTree web version 
+## 🍄‍🟫 Using IQTree web version 
 
-* Access the IQtree web server: 
+1. Access the IQtree web server: 
 
-## 2. Using IQTree on command-line
+## 🍄‍🟫 Using IQTree on command-line
 
-## 3. Labelling gene trees
+## 🍄‍🟫 Labelling gene trees
