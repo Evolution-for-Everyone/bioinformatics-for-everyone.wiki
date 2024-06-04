@@ -44,4 +44,18 @@ Then, you can select the white box beside your job and click on `Download select
 
 ## 🍄‍🟫 Using IQTree on command-line
 
+1. Access the lab server (see instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
+2. Activate the IQtree environment with `source activate iqtree`
+3. Run IQtree with the following command: 
+```
+iqtree -s sequence_alignment -st sequence_type -m model -pre output_file_prefix -nt number_threads
+```
+Remember to replace the options on this command by your own! Let's see what each option means:
+* `-s` path to your sequence alignment
+* `st` DNA, AA, or codon (depending on the type of sequence you are using)
+* `-m` model selection - allows you to specify which model IQTree should use to estimate the tree. <br>
+If you would like IQtree to select the best model, just use `-m TEST` or `-m MFP` (this last option seems to be more recommended now)
+* `pre` prefix of your output file - write down how you would like your output files to be named (no need to specify a file extension, because which output file will have a different one)
+* `nt` specifies the number of CPU cores, which you can increase to make the analysis go faster. You can use `-nt AUTO` to allow IQtree to determine the best number of cores given your data and computer
+
 ## 🍄‍🟫 Labelling gene trees
