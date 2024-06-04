@@ -10,7 +10,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 ## 🌳 IQtree - a program to estimate phylogenetic trees
 
-* One of the most popular and widely used programs to estimate phylogenetic trees is IQTree. <br>
+* One of the most popular and widely used programs to estimate phylogenetic trees is [IQtree](http://www.iqtree.org/). <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
 
 📍IQtree has a web version and a command-line version. Let’s learn how use both, by following the steps below:
@@ -85,7 +85,17 @@ The main output of IQtree is a tree file in the `newick` format - **but what is 
 2. Now, let's look at the tree using a more user friendly approach 😊 <br>
 Download **[FigTree](http://tree.bio.ed.ac.uk/software/figtree/)** to your computer 
 
-3. Open Figtree, go to the options at the top of your screen and click on `File > Open` and navigate to your tree file (FOXP2.treefile), then select it and click on `Open`. Your newick tree will load on the screen and you should see something like this:
+3. Open FigTree, go to the options at the top of your screen and click on `File > Open` and navigate to your tree file (FOXP2.treefile), then select it and click on `Open`. Your newick tree will load on the screen and you should see something like this:
 
 ![Screenshot 2024-06-04 at 3 45 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/d9d3c394-5fe5-404c-af72-67b4e7917ce5)
 
+4. FigTree has a menu at the left with a lot of different options
+* If you expand the `Tip labels` section, for example, you will find options to increase the font type and size of the leaf names on your tree.
+* Another cool section is `Appearance`, where you can change the width of the branches. 
+* There are also many options at the top bar, which allow to change the color of branches, nodes or leafs, and rename the leafs. <br>
+
+📍 Now, explore the options of FigTree and make your tree prettier! Do the following tasks: <br>
+* Change the color of the branches 
+* Make the branch thicker - `Appearance > Line Weight`
+* Rename the species - select `Taxa` at the top menu, then select the leaf and click on `Annotate` and write down the new name
+Once you are done, click on `File > Export PNG`.
