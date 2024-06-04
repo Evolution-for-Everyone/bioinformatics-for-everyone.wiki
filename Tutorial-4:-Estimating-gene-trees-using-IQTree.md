@@ -6,15 +6,14 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 > [!NOTE]
 > This changes a bit how we interpret a gene tree: it will most likely represent the evolutionary history of that particular gene - which means that sometimes it will disagree with the regular phylogenetic trees, or species trees. <br>
 
-Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
+📍Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
 
 ## 🌳 IQtree - a program to estimate phylogenetic trees
 
 * One of the most popular and widely used programs to estimate phylogenetic trees is IQTree. <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
 
-IQtree has a web version and a command-line version. <br>
-Let’s learn how use both, by following the steps below:
+📍IQtree has a web version and a command-line version. Let’s learn how use both, by following the steps below:
 
 
 ## 🌻 Using IQTree web version 
@@ -45,8 +44,9 @@ Then, you can select the white box beside your job and click on `Download select
 ## 🌻 Using IQTree on command-line
 
 1. Access the lab server (see instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
-2. Navigate to the folder where you stored your sequence alignments
-* You should have one or more files in that folder that correspond to your nucleotide, protein and codon alignments. Those are the files you will use to generate the trees 
+2. Navigate to the folder where you stored your sequence alignments <br> 
+You should have one or more files in that folder that correspond to your nucleotide, protein and codon alignments. <br>
+**Those are the files you will use to generate the trees!**
 3. Activate the IQtree environment with `source activate iqtree`
 4. Run IQtree with the following command, replacing each option according to your own data: 
 ```
@@ -62,9 +62,16 @@ If you would like IQtree to select the best model, just use `-m TEST` or `-m MFP
 
 Here is an **example** of how the command will look for your data:
 ```
-iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m TEST -pre FOXP2 -nt 4
+iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m MFP -pre FOXP2 -nt AUTO
 ```
-5. After running IQtree, list all the output files on your folder using `ls FOXP2*` (=lists all files that start with FOXP2)
 
-## 🌻 Visualizing gene trees
-1. 
+5. After running IQtree, list all the output files on your folder using `ls FOXP2*` (=lists all files that start with FOXP2)
+* There should be a file ending with `.treefile` - download it to your computer using `scp` or `Filezilla`. <br>
+**This file is your main result: contains the phylogenetic tree that was estimated by IQtree!**
+
+📍Now let's move on to the next part of the tutorial and take a look at your tree!
+
+## 🌻 Visualizing IQtree gene trees
+
+The main output of IQtree is a tree file in the `newick` format - **but what is the newick format?** <br>
+Let's find that out by opening our `.treefile` on the terminal using `cat FOXP2.treefile`
