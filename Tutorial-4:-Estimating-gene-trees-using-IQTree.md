@@ -64,6 +64,7 @@ Here is an **example** of how the command will look for your data:
 ```
 iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m MFP -pre FOXP2 -nt AUTO
 ```
+📍To learn more about the command line options of IQtree and how to use them, visit this link: http://www.iqtree.org/doc/Command-Reference
 
 5. After running IQtree, list all the output files on your folder using `ls FOXP2*` (=lists all files that start with FOXP2)
 * There should be a file ending with `.treefile` - download it to your computer using `scp` or `Filezilla`. <br>
@@ -77,5 +78,14 @@ The main output of IQtree is a tree file in the `newick` format - **but what is 
 
 1. Open your `.treefile` on the terminal using `cat FOXP2.treefile`. You should see something like this:
 
+```
+(NM_212435.1_323-2467:0.0646339334,((NM_014491.4_557-2704:0.0025344249,XM_054687043.2_337-2613:0.0014022172):0.0196793068,(((NM_001205569.3_1-2238:0.0189337982,(XM_019925131.2_314-2584:0.0053703994,XM_036862984.1_730-2931:0.0083157654):0.0130501620):0.0061924234,XM_038439870.1_389-2602:0.0329259681):0.0027640605,XM_023760067.1_254-2446:0.0485376216):0.0026152117):0.0056417332,(XM_004382567.2_1-2250:0.0225517894,XM_023544567.1_404-2617:0.0163154299):0.0081864833);
+```
+
 2. Now, let's look at the tree using a more user friendly approach 😊 <br>
 Download **[FigTree](http://tree.bio.ed.ac.uk/software/figtree/)** to your computer 
+
+3. Open Figtree, go to the options at the top of your screen and click on `File > Open` and navigate to your tree file (FOXP2.treefile), then select it and click on `Open`. Your newick tree will load on the screen and you should see something like this:
+
+![Screenshot 2024-06-04 at 3 45 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/d9d3c394-5fe5-404c-af72-67b4e7917ce5)
+
