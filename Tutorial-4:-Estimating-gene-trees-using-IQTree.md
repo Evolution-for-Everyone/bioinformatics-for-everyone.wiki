@@ -95,7 +95,8 @@ Download **[FigTree](http://tree.bio.ed.ac.uk/software/figtree/)** to your compu
 * There are also many options at the top bar, which allow to change the color of branches, nodes or leafs, and rename the leafs. <br>
 
 📍 Now, explore the options of FigTree and make your tree prettier! Do the following tasks: <br>
-* Change the color of the branches 
-* Make the branch thicker - `Appearance > Line Weight`
-* Rename the species - select `Taxa` at the top menu, then select the leaf and click on `Annotate` and write down the new name
+* Adjust the tree layout to your preference using the sliding options on `Tree Layout`
+* Make the branches thicker - `Appearance > Line Weight`
+* Change the colour of 3 branches (you can choose which ones) - at the top menu under `Selection Mode` select `Clade`, then select the branch, click on `Colour` and select the new color
+* Rename the species - at the top menu under `Selection Mode` select `Taxa`, then select the leaf and click on `Annotate` and write down the new name
 Once you are done, click on `File > Export PNG`.
