@@ -75,4 +75,7 @@ iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m MFP -pre FOXP2 -nt AUTO
 
 The main output of IQtree is a tree file in the `newick` format - **but what is the newick format?** <br> Let's find out!
 
-1. Open our `.treefile` on the terminal using `cat FOXP2.treefile`
+1. Open your `.treefile` on the terminal using `cat FOXP2.treefile`. You should see something like this:
+
+2. Now, let's look at the tree using a more user friendly approach 😊 <br>
+Download **[FigTree](http://tree.bio.ed.ac.uk/software/figtree/)** to your computer 
