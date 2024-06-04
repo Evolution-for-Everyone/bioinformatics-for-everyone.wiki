@@ -1,4 +1,4 @@
-## 🍄 What are gene trees?
+## 🌳 What are gene trees?
 
 Gene trees, just like regular phylogenetic trees, represent a hypothesis about the evolution of a particular group of living beings. <br>
 However, while phylogenetic trees are usually made using hundreds or thousands of genes, along with phenotypic characters, **gene trees are made from the alignment of only  one gene**. 
@@ -8,7 +8,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
 
-## 🍄 IQtree - a program to estimate phylogenetic trees
+## 🌳 IQtree - a program to estimate phylogenetic trees
 
 * One of the most popular and widely used programs to estimate phylogenetic trees is IQTree. <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
@@ -17,11 +17,11 @@ IQtree has a web version and a command-line version. <br>
 Let’s learn how use both, by following the steps below:
 
 
-## 🍄‍🟫 Using IQTree web version 
+## 🌻 Using IQTree web version 
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
 2. Read the quick start [IQtree web tutorial ](http://www.iqtree.org/doc/Web-Server-Tutorial)
-3. Copy and paste your sequence in the white box at the top of the page - or use the `browse` button to import your sequence file. 
+3. Copy and paste your **sequence alignment** in the white box at the top of the page - or use the `browse` button to import your sequence file. 
 4. Now it’s time to choose your options! For this project, we will select the following: 
 * On **Sequence type**, select what type of alignment you have: `DNA` (nucleotides), `codon` or `protein`
 
@@ -42,15 +42,17 @@ When the status is shown as **Success** in green, it means your results are read
 Then, you can select the white box beside your job and click on `Download selected jobs` at the bottom left.
 
 
-## 🍄‍🟫 Using IQTree on command-line
+## 🌻 Using IQTree on command-line
 
 1. Access the lab server (see instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
-2. Activate the IQtree environment with `source activate iqtree`
-3. Run IQtree with the following command: 
+2. Navigate to the folder where you stored your sequence alignments
+* You should have one or more files in that folder that correspond to your nucleotide, protein and codon alignments. Those are the files you will use to generate the trees 
+3. Activate the IQtree environment with `source activate iqtree`
+4. Run IQtree with the following command, replacing each option according to your own data: 
 ```
 iqtree -s sequence_alignment -st sequence_type -m model -pre output_file_prefix -nt number_threads
 ```
-Remember to replace the options on this command by your own! Let's see what each option means:
+Let's see what each option means:
 * `-s` path to your sequence alignment
 * `st` DNA, AA, or codon (depending on the type of sequence you are using)
 * `-m` model selection - allows you to specify which model IQTree should use to estimate the tree. <br>
@@ -58,4 +60,11 @@ If you would like IQtree to select the best model, just use `-m TEST` or `-m MFP
 * `pre` prefix of your output file - write down how you would like your output files to be named (no need to specify a file extension, because which output file will have a different one)
 * `nt` specifies the number of CPU cores, which you can increase to make the analysis go faster. You can use `-nt AUTO` to allow IQtree to determine the best number of cores given your data and computer
 
-## 🍄‍🟫 Labelling gene trees
+Here is an **example** of how the command will look for your data:
+```
+iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m TEST -pre FOXP2 -nt 4
+```
+5. After running IQtree, list all the output files on your folder using `ls FOXP2*` (=lists all files that start with FOXP2)
+
+## 🌻 Visualizing gene trees
+1. 
