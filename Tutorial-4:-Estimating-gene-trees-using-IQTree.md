@@ -15,7 +15,6 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 📍IQtree has a web version and a command-line version. Let’s learn how use both, by following the steps below:
 
-
 ## 🌻 Using IQTree web version 
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
