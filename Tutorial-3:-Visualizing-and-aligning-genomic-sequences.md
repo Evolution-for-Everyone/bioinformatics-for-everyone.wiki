@@ -126,12 +126,15 @@ Let's break down this command:
 
 ## 4. Visualizing alignments
 
-* There are many cool software where we can visualize and edit multi-species alignments. You can find a list of the most popular ones [here](https://en.wikipedia.org/wiki/List_of_alignment_visualization_software)
+* There are many cool software where we can visualize and edit multi-species alignments. <br>
+You can find a list of the most popular ones [here](https://en.wikipedia.org/wiki/List_of_alignment_visualization_software)
 * Most visualizing software have similar options, so there's not really one that's way better - feel free to choose the one that best suits your preferences 🌸
 * My favourite one is [Aliview](https://ormbunkar.se/aliview/), so on this tutorial we will learn how to set it up and use Aliview for visualizing alignments
 
 ### 🍄 Using Aliview to visualize alignments
 1. Download Aliview from this page: https://ormbunkar.se/aliview/#DOWNLOAD <br>
-Don't forget to select the appropriate download link to your operating system and version.
-2. 
+Don't forget to select the appropriate download link to your operating system and version
+2. After initializing Aliview, go to the top menu and select `File > Open file` and navigate to the alignment you want to open. <br>
+You will see something like this:
+
 
