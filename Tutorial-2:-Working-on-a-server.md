@@ -58,8 +58,32 @@ None of these passwords will show when you type them, so make sure to just type 
 
 ## Transferring files from the server to your computer
 
-[work in progress - don't do this part yet]
+* When you are working on server, all the information and files you produce will be stored on the server - not on your personal computer. <br>
+* So anytime you want to look at your results on your computer using your programs, you will need to transfer them from the server first. <br>
+* There are two ways of doing that: via command line or using a software with a graphic interface (in our case, **Filezilla**). Let's look at both of them below:
 
-scp /file/to/send username@remote:/where/to/put
+### 🍄 Transferring files via command line
+
+We can use the `scp` command on the terminal to transfer files from the server to our computer. For that: <br>
+1. Open a terminal session on your computer
+2. Type `scp`, then the full path of the file of the file on your server (including username and server name at the beginning), followed by the full path of the folder where you want to place the file on your computer
+
+```
+scp username@server_name:/path/to/remote/file /path/to/local/destination
+```
+📍Hint: you can use `pwd` at the server and the destination folder to find out the full path!
+
+3. Now go to your destination folder on your computer and use `ls` to check if your file transfer was successful 🌸
+
+### 🍄 Transferring files with Filezilla
+
+Filezilla is a software you can download to your computer, that allows you to manually transfer files from the server to your computer using drag and drop and clickable options. This can be very useful when you have a lot of stuff to transfer and you are not feeling like writing code 😁 <br>
+Let's get started:
+
+1. Download [Filezilla](https://filezilla-project.org/) by clicking on `Quick download links > Download Filezilla Client` 
+2. Open Filezilla on your applications, and type on the top bar: the server's name, your username, password, and server port (go back to the Awarnach session of this tutorial to find our server's login info)
+![Screenshot 2024-06-05 at 12 51 59 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99941072-66f3-469a-8924-4e82b29d9fec)
+
+
 
 
