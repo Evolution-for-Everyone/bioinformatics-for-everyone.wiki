@@ -82,8 +82,11 @@ Let's get started:
 
 1. Download [Filezilla](https://filezilla-project.org/) by clicking on `Quick download links > Download Filezilla Client` 
 2. Open Filezilla on your applications, and type on the top bar: the server's name, your username, password, and server port (go back to the [Awarnach](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server#-the-awarnach-server) session of this tutorial to find our server's login info)
+3. Then, click on `Quick connect` and you should see your server's folders show on right side of your screen, like this: 
 
 ![Screenshot 2024-06-05 at 12 51 59 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99941072-66f3-469a-8924-4e82b29d9fec)
+
+4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
 
 
