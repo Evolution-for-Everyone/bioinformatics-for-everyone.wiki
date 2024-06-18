@@ -16,7 +16,9 @@ for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/
 For example, if your file names all have _codon_aligned.fasta, you can write `"*_codon_aligned.fasta"`. <br> 
 The `*` at the beginning stands for "anything", so this expression will capture anything that ends with _codon_aligned.fasta.  
 * `-st CODON/AA/DNA` -> choose either CODON, AA or DNA, depending on what your sequence type is
-* `${i:N:(${#i}-N-N)}_codon` -> replace N1 with the 
+* `${i:N:(${#i}-N-N)}_codon` -> replace N1 with the number of characters before the common expression (aka _codon_aligned.fasta in this example), and N2 with the number of characters after.
+
+* TEST: for i in $(find path/to/folder -name "*file_name"); do echo ${i:N1:(${#i}-N1-N2)}; done
 
 
 ## 3. Create a script file 
