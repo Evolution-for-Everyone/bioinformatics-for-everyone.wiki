@@ -47,5 +47,5 @@ source activate iqtree
 for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/AA/DNA -m MFP -pre ${i:N1:(${#i}-N1-N2)}_codon -nt AUTO; done
 ```
 
-`qrsh -q queue_name script_name` 
+`qsub -q queue_name script_name` 
 - replace queue_name with `256G` or `old`.
