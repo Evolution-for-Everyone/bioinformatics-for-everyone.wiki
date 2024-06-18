@@ -7,12 +7,14 @@
 - This script will run the analyses one after the other automatically for you
 
 ```bash
-for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/AA/DNA -m MFP -pre ${i:N:(${#i}-N-N)}_codon -nt AUTO; done
+for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/AA/DNA -m MFP -pre ${i:N1:(${#i}-N1-N2)}_codon -nt AUTO; done
 ```
 
 - Adjust the script according to your data, replacing the following: <br>
 * `path/to/folder` -> path to the folder where your input alignments are
 * `"*file_name"` -> a part of your file names that all files have in common. For example, if your file names all have `_codon_aligned.fasta`, you can write "*_codon_aligned.fasta". The `*` at the beginning stands for "anything", so this expression will capture anything that ends with _codon_aligned.fasta.  
+* `-st CODON/AA/DNA` -> choose either CODON, AA or DNA, depending on what your sequence type is
+* `${i:N:(${#i}-N-N)}_codon` -> replace N1 with the 
 
 
 ## 3. Create a script file 
