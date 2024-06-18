@@ -3,6 +3,8 @@
 - Create a folder to run store the results from IQtree, and another folder to store the alignments you will use as input <br> 
 `mkdir codon_trees/alignments`
 
+- Use Filezilla or `scp` to transfer the alignments from your computer to the alignments folder on the server.
+
 ## 2. Create a for loop script
 - This script will run the analyses one after the other automatically for you
 
@@ -29,3 +31,18 @@ The `*` at the beginning stands for "anything", so this expression will capture 
 ## 4. Run the script on the background
 - Use the command `nohup` to run your script on the terminal background: <br>
 `nohup bash iqtree_codon.sh &` 
+
+## 5. Run the script using grid engine [alternative option]
+``` bash 
+#!/bin/bash
+#$ -S /bin/bash
+. /etc/profile
+#$ -o path/to/run/folder
+#$ -e path/to/run/folder
+#$ -M your_email.com
+#$ -m be
+
+cd path/to/run/folder
+source activate iqtree
+for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/AA/DNA -m MFP -pre ${i:N1:(${#i}-N1-N2)}_codon -nt AUTO; done
+```
