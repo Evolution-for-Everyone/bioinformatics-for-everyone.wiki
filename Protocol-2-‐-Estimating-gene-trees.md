@@ -12,7 +12,7 @@ for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/
 
 - Adjust the script according to your data, replacing the following: <br>
 * `path/to/folder` -> path to the folder where your input alignments are
-* `"*file_name"` -> a part of your file names that all files have in common. For example, if your file names all have `_codon_aligned.fasta`, you can write "*_codon_aligned.fasta". The `*` at the beginning stands for "anything", so this expression will capture anything that ends with _codon_aligned.fasta.  
+* `"*file_name"` -> a part of your file names that all files have in common. For example, if your file names all have _codon_aligned.fasta, you can write `"*_codon_aligned.fasta"`. The `*` at the beginning stands for "anything", so this expression will capture anything that ends with _codon_aligned.fasta.  
 * `-st CODON/AA/DNA` -> choose either CODON, AA or DNA, depending on what your sequence type is
 * `${i:N:(${#i}-N-N)}_codon` -> replace N1 with the 
 
