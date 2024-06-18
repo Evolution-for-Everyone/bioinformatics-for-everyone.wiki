@@ -18,7 +18,7 @@ The `*` at the beginning stands for "anything", so this expression will capture 
 * `-st CODON/AA/DNA` -> choose either CODON, AA or DNA, depending on what your sequence type is
 * `${i:N:(${#i}-N-N)}_codon` -> replace N1 with the number of characters before the common expression (aka _codon_aligned.fasta in this example), and N2 with the number of characters after.
 
-* TEST: `for i in $(find path/to/folder -name "*file_name"); do echo ${i:N1:(${#i}-N1-N2)}; done`
+**TEST:** `for i in $(find path/to/folder -name "*file_name"); do echo ${i:N1:(${#i}-N1-N2)}; done`
 
 
 ## 3. Create a script file 
@@ -28,4 +28,4 @@ The `*` at the beginning stands for "anything", so this expression will capture 
 
 ## 4. Run the script on the background
 - Use the command `nohup` to run your script on the terminal background: <br>
-`nohup iqtree_codon.sh &` 
+`nohup bash iqtree_codon.sh &` 
