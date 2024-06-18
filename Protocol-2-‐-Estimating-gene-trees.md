@@ -48,3 +48,4 @@ for i in $(find path/to/folder -name "*file_name"); do iqtree -s ${i} -st CODON/
 ```
 
 `qrsh -q queue_name script_name` 
+- replace queue_name with `256G` or `old`.
