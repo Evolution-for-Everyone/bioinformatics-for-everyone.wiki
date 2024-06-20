@@ -19,7 +19,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
 2. Read the quick start [IQtree web tutorial ](http://www.iqtree.org/doc/Web-Server-Tutorial)
-3. Copy and paste your **sequence alignment** in the white box at the top of the page - or use the `browse` button to import your sequence file. 
+3. Use the `browse` button to import your **sequence alignment** file from your computer. 
 4. Now it’s time to choose your options! For this project, we will select the following: 
 * On **Sequence type**, select what type of alignment you have: `DNA` (nucleotides), `codon` or `protein`
 
