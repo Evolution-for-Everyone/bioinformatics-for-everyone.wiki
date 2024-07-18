@@ -33,7 +33,7 @@ See the infographic below for a brief explanation about the **ω ratio** and rea
 * **Codeml** is a program that allows you to run evolutionary models - more specifically, models of codon and amino acid substitution. 
 * Codeml models use the **ω ratio** to estimate how codon or protein sequences changed through time, and across different lineages of living beings.
 
-**🍁 What can we do with codeml?** <br> 
+### **🍂 What can we do with codeml?** <br> 
 We can use codeml for basically 2 things: hypothesis-testing or model fitting.
 * **On hypothesis testing**, we usually have an alternative hypothesis (a possible explanation to the patterns you saw on the data) and a null hypothesis (what would happen if your explanation is not true). We use codeml's models to ask: does the data allow me to reject the null? 
 * **On model fitting**, we don't have a preexisting hypothesis and we are just trying to learn more about what happened. So we use codeml's models to ask: what does the data (=sequences + trees) tell us about the evolutionary process?
@@ -45,7 +45,7 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 > You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or reading the [PAML Manual](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf). <br>
 > If you prefer an easier to read introduction to PAML, check out this [Beginner's Guide on the Use of PAML to Detect Positive Selection](https://academic.oup.com/mbe/article/40/4/msad041/7140562)
 
-**🍁What types of models does codeml have?** <br> 
+### **🍂 What types of models does codeml have?** <br> 
 Codeml has three types of models: branch models, site models and branch-site models.
 * **Branch models** allow ω to vary only among branches. We used them to find out if some lineages (branches) in a phylogenetic tree evolved differently from others. <br> 
 For example: _I wonder if whales evolved differently from other mammals..._
@@ -57,7 +57,7 @@ For example: _I found out that whales ARE evolving differently from other mammal
 
 ## 🌺 Running codeml on command-line
 
-Before everything, let's access our your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server)) <br>
+Before everything, let's access our your account on the lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server)) <br>
 Now to run codeml, first we will need a codon alignment and a codon tree. So let's do that! <br>
 
 ### 🍂 Creating a codon alignment 
