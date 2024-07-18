@@ -146,6 +146,8 @@ In this tutorial, we are going to work only with 5 options. They are:
 Now let's configure our control file for model M0 by changing these 5 options!
 
 #### **🍁 Setting up the control file for the M0 model**
+
+_1). What is the M0 model?_
 * The **M0 model** is one of the most basic models in codeml, commonly used as a null hypothesis or to explore data you don't know much about.
 * The M0 model is also called "one-ratio", because it calculates **only one ω ratio for all branches and sites on a phylogenetic tree**. In other words, it assumes that all lineages and all codons in their genes are evolving at the same rate (everyone is equal!) <br>
   * ✋ **But, wait...** isn't this assumption kinda unrealistic? I mean what kind of gene would evolve the same for every single species and site on a tree? <br>
@@ -153,6 +155,12 @@ Now let's configure our control file for model M0 by changing these 5 options!
 
 * M0 can be very useful as a **null hypothesis** - i.e., as a reference to be compared with more complex models and decide if they fit the data better or not.
 * Also, by looking at M0's estimate of the ω ratio, we get an idea of how natural selection is acting on that gene, on average (over all sites and lineages). **It's a baseline insight on how that gene is evolving!**
+
+_2). Now let's set up the M0 control file!_
+To specify the M0 model, write the following options on your control file:
+```
+
+```
 
 ### 🍂 Running codeml
 * Activate the paml environment using `source activate paml`
