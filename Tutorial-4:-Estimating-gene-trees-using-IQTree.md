@@ -1,4 +1,4 @@
-## 🌳 What are gene trees?
+## 🌻 What are gene trees?
 
 Gene trees, just like regular phylogenetic trees, represent a hypothesis about the evolution of a particular group of living beings. <br>
 However, while phylogenetic trees are usually made using hundreds or thousands of genes, along with phenotypic characters, **gene trees are made from the alignment of only  one gene**. 
@@ -8,7 +8,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 📍Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
 
-## 🌳 IQtree - a program to estimate phylogenetic trees
+## 🌻 IQtree - a program to estimate phylogenetic trees
 
 * One of the most popular and widely used programs to estimate phylogenetic trees is [IQtree](http://www.iqtree.org/). <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
