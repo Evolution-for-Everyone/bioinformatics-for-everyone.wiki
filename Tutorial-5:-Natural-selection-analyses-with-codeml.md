@@ -142,6 +142,7 @@ In this tutorial, we are going to work only with 5 options. They are:
 3. `outfile` = write here the name you wish to give your codeml output file
 4. `model`= write here the **branch model** you want to run
 5. `NSsites` = and here, the **site model** you want to run
+6. `omega` = write here the initial omega value (
 
 Now let's configure our control file for model M0 by changing these 5 options!
 
@@ -159,7 +160,12 @@ _1). What is the M0 model?_
 _2). Now let's set up the M0 control file!_
 To specify the M0 model, write the following options on your control file:
 ```
-
+seqfile = name_sequence.phy             * Name or path to the alignment file
+treefile = name_tree.tree               * Name or path to the tree file
+outfile = out_M0.txt                    * Name or path to the output file
+model = 0                               * One ω for all branches (M0 and site models)
+NSsites = 0                             * One ω for all sites (M0 and branch model)
+omega = 0.5                             * Initial omega value
 ```
 
 ### 🍂 Running codeml
