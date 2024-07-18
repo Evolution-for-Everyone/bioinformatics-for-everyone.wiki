@@ -50,4 +50,4 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 3. Create a master folder for all your codeml analyses, using `mkdir codeml` (you can replace "codeml" with the name you prefer for your folder) 
 3. Create a folder for your codeml run. This folder will be named after the model you are running! 
    * We will start will model M0, so create your folder using `mkdir codeml_M0`
-4. Now navigate your server folders and find your ** codon alignment** and **codon tree** for the FOXP2 gene. 
+4. Now navigate your server folders and find your **codon alignment** and **codon tree** for the FOXP2 gene. 
