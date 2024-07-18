@@ -8,7 +8,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 📍Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
 
-## 🌻 IQtree - a program to estimate phylogenetic trees
+### ✨ IQtree - a program to estimate phylogenetic trees
 
 * One of the most popular and widely used programs to estimate phylogenetic trees is [IQtree](http://www.iqtree.org/). <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
