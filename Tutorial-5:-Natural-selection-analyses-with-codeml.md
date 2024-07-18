@@ -40,8 +40,8 @@ We can use codeml for basically 2 things: hypothesis-testing or model fitting.
 OBS: when we get support to our alternative hypothesis, we can also use codeml to find more detail about which specific parts of the gene are evolving in a particular way.
 
 > [!TIP]
-> Codeml is part of a program package called **PAML**, that has other cool programs. 
-> You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or reading the [**PAML Manual**](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf).
-> If you prefer an easier introduction to PAML, check out this 
+> Codeml is part of a program package called **PAML**, that has other cool programs. <br>
+> You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or reading the [PAML Manual](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf). <br>
+> If you prefer an easier to read introduction to PAML, check out this [Beginner's Guide on the Use of PAML to Detect Positive Selection](https://academic.oup.com/mbe/article/40/4/msad041/7140562)
 
 ## Running codeml on command-line
