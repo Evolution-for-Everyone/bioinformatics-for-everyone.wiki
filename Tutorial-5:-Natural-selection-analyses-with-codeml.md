@@ -49,8 +49,8 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 Before everything, let's access our your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
 
 ### Creating a codon alignment 
-To run codeml, we will need a codon alignment and a codon tree.
-To generate a codon alignment, we will take our **FOXP2 nucleotide alignment** that we generated with MAFFT (on Tutorial 3) and run it through PRANK. So let's do this!
+To run codeml, we will need a codon alignment and a codon tree. <br>
+To generate a codon alignment, we will take our **FOXP2 nucleotide alignment** that we generated with MAFFT (on [Tutorial 3](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences)) and run it through PRANK. So let's do this!
 * Activate the prank environment with `source activate prank`
 * Run the following command on prank: 
  ```bash
