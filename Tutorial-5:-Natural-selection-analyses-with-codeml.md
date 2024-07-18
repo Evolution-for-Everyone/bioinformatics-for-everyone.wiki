@@ -46,13 +46,26 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 
 ## Running codeml on command-line
 
+Before everything, let's access our your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
+
 ### Creating a codon alignment 
 To run codeml, we will need a codon alignment and a codon tree.
-To generate a codon alignment, we will make 
+To generate a codon alignment, we will take our **FOXP2 nucleotide alignment** that we generated with MAFFT (on Tutorial 3) and run it through PRANK. So let's do this!
+* Activate the prank environment with `source activate prank`
+* Run the following command on prank: 
+ ```bash
+prank -d=input_dna.fasta -o=output_codon -codon -F
+```
+Remember to replace:
+* `input_dna.fasta` with the name or pathway to your nucleotide alignment
+*  `output_codon` with the name you wish to give your output file. Just make sure the name ends with `.phy`!
 
+Here's a real example of how this command would look like: 
+ ```bash
+prank -d=FOXP2_nuc_aligned.fasta -o=FOXP2_codon_aligned.fasta -codon -F
+```
 
 ### Preparing your input files
-1. Access your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
 2. Activate the paml environment using `source activate paml`
 3. Create a master folder for all your codeml analyses, using `mkdir codeml` (you can replace "codeml" with the name you prefer for your folder) 
 3. Create a folder for your codeml run. This folder will be named after the model you are running! 
