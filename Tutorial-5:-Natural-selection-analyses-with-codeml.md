@@ -143,8 +143,13 @@ In this tutorial, we are going to work only with 5 options. They are:
 4. `model`= write here the **branch model** you want to run
 5. `NSsites` = and here, the **site model** you want to run
 
-**Setting up the control file for model 0, or M0**
+Now let's configure our control file for model M0 by changing these 5 options!
 
+**Setting up the control file for the M0 model**
+* The **M0 model** is one of the most basic models in codeml, commonly used as a null hypothesis or to explore data you don't know much about.
+* The M0 model is also called "one-ratio", because it calculates **only one ω ratio for all branches and sites on a phylogenetic tree**. In other words, it assumes that all lineages and all codons in their genes are evolving at the same rate (everyone is equal!) <br>
+
+✋ But, wait... isn't this assumption kinda unrealistic? I mean what kind of gene would evolve the same for every 
 
 
 ### 🍂 Running codeml
