@@ -46,16 +46,18 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 
 ## Running codeml on command-line
 
-### Preparing your input files
+### Creating a codon alignment 
 To run codeml, we will need a codon alignment and a codon tree.
+To generate a codon alignment, we will make 
 
+
+### Preparing your input files
 1. Access your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
 2. Activate the paml environment using `source activate paml`
 3. Create a master folder for all your codeml analyses, using `mkdir codeml` (you can replace "codeml" with the name you prefer for your folder) 
 3. Create a folder for your codeml run. This folder will be named after the model you are running! 
    * We will start will model M0, so create your folder using `mkdir codeml_M0`
 4. Now navigate your server folders and find your **codon alignment** and **codon tree** for the FOXP2 gene. 
-   * If you don't have a codon alignment and tree, follow the steps on [Tutorial 3](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences) and [Tutorial 4](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree) to generate them.
 
 > [!WARNING]
 > It is very important that you use a codon alignment and a codon tree. _If you have a DNA or a protein alignment, codeml will not run!_
