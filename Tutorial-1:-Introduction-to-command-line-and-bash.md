@@ -1,6 +1,3 @@
-Introduction to command line and bash
-===
-
 Opening the terminal
 ---
 
