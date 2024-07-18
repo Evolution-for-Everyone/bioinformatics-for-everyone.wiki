@@ -1,5 +1,4 @@
 ## What are evolutionary models?
-
 On the previous tutorials, we learned how to:
 * extract genomic sequences from online databases
 * make sequence alignments 
@@ -13,7 +12,8 @@ Now, we are going to use our sequence alignments and gene trees as input for an 
 
 **Why are evolutionary models important?**
 
-We use evolutionary models to ask questions and test hypothesis about how a genomic sequence changed through time. Here are some examples of questions we can investigate: 
+We use evolutionary models to ask questions and test hypothesis about how a genomic sequence changed through time. <br>
+Here are some examples of questions we can investigate: 
 * Did brain genes evolve differently in humans than other animals?
 * What genes are evolving faster in our genome?
 * What genes/non-coding sequences are behind the adaptations of marine mammals?
@@ -45,3 +45,9 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 > If you prefer an easier to read introduction to PAML, check out this [Beginner's Guide on the Use of PAML to Detect Positive Selection](https://academic.oup.com/mbe/article/40/4/msad041/7140562)
 
 ## Running codeml on command-line
+1. Access your account on our lab's server (check out the instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
+2. Activate the paml environment using `source activate paml`
+3. Create a master folder for all your codeml analyses, using `mkdir codeml` (you can replace "codeml" with the name you prefer for your folder) 
+3. Create a folder for your codeml run. This folder will be named after the model you are running! 
+   * We will start will model M0, so create your folder using `mkdir codeml_M0`
+4. Now navigate your server folders and find your ** codon alignment** and **codon tree** for the FOXP2 gene. 
