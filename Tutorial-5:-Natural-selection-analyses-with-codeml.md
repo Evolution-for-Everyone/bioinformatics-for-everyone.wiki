@@ -143,6 +143,7 @@ In this tutorial, we are going to work only with 5 options. They are:
 4. `model`= write here the **branch model** you want to run
 5. `NSsites` = and here, the **site model** you want to run
 
+**Setting up the control file for model 0, or M0**
 
 
 
