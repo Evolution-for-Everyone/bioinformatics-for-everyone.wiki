@@ -1,0 +1,47 @@
+## What are evolutionary models?
+
+On the previous tutorials, we learned how to:
+* extract genomic sequences from online databases
+* make sequence alignments 
+* and estimate gene trees
+
+Now, we are going to use our sequence alignments and gene trees as input for an evolutionary model, on a program called codeml. <br>
+
+> [!IMPORTANT]
+> **A model is a representation of a process** - in our case, the evolutionary process! <br>
+> The models on codeml, in particular, are mathematical representations of how a genomic sequence evolved.
+
+**Why are evolutionary models important?**
+
+We use evolutionary models to ask questions and test hypothesis about how a genomic sequence changed through time. Here are some examples of questions we can investigate: 
+* Did brain genes evolve differently in humans than other animals?
+* What genes are evolving faster in our genome?
+* What genes/non-coding sequences are behind the adaptations of marine mammals?
+
+
+## How do we measure evolution on a sequence?
+There are many ways of representing evolution mathematically in a model. <br>
+In molecular evolution (= for genes, proteins etc) one of the most popular ways is using the **omega ratio**, or *ω*.
+
+See the infographic below for a brief explanation about the **ω ratio** and read [these slides](https://drive.google.com/file/d/1ncnQr0jN3sovM9SUYjGnSPND9xjAoe4N/view?usp=sharing) for more details.
+
+![Screenshot 2024-07-17 at 10 36 19 PM](https://github.com/user-attachments/assets/ca800bb4-6c67-457c-8222-27b043c4797f)
+
+## What is codeml?
+
+* **Codeml** is a program that allows you to run evolutionary models - more specifically, models of codon and amino acid substitution. 
+* Codeml models use the **ω ratio** to estimate how codon or protein sequences changed through time, and across different lineages of living beings.
+
+**What can we do with codeml?** <br> 
+We can use codeml for basically 2 things: hypothesis-testing or model fitting.
+* **On hypothesis testing**, we usually have an alternative hypothesis (a possible explanation to the patterns you saw on the data) and a null hypothesis (what would happen if your explanation is not true). We use codeml's models to ask: does the data allow me to reject the null? 
+* **On model fitting**, we don't have a preexisting hypothesis and we are just trying to learn more about what happened. So we use codeml's models to ask: what does the data (=sequences + trees) tell us about the evolutionary process?
+
+OBS: when we get support to our alternative hypothesis, we can also use codeml to find more detail about which specific parts of the gene are evolving in a particular way.
+
+> [!TIP]
+> Codeml is part of a program package called **PAML**, that has other cool programs. 
+> You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or reading the [**PAML Manual**](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf).
+> If you prefer an easier introduction to PAML, check out this 
+
+## Running codeml on command-line
