@@ -1,1 +1,1 @@
-Welcome to the vocal-learning-project wiki!
+Welcome to the **Bioinformatics for Everyone** wiki!
