@@ -119,7 +119,7 @@ Note that you can choose many options at once!
 
 Let's break down this command:
 * `-d`: stands for data, so this is where you will type the path or name to your input file
-* `-o`: stands for output, so here you will type the name/path to your input file 
+* `-o`: stands for output, so here you will type the name/path to your output file 
 * `-F` is an option recommended by the manual, to make sure that gaps and insertions are not ignored
 
 4. Visualize your alignment on the terminal using the `cat alignment_name.fasta` command.
