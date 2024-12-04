@@ -15,5 +15,6 @@ These tutorials are a beginners level introduction to a basic workflow in molecu
 🍄‍🟫 **Exploring Online Resources**
 
 Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related:
+* [BIOS2](https://bios2.usherbrooke.ca/): a community of early career researchers who are exploring and applying modern-day computational and quantitative techniques to address the challenges of biodiversity sciences.
 
 If you are a collaborator, find our project roadmap [here](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/issues/1).
