@@ -95,137 +95,140 @@ The objective of this activity is to use CODEML to evaluate the likelihood of th
 
 4. _Now change and save_ the control file and re-run CODEML for a different fixed value of _ω_. The control file "quick guide" might be helpful here ([quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise1/ex1_control_file_QuickGuide.pdf)). The objective is to compute the likelihood of the example dataset given a fixed value of _ω_. _Change the control file as follows:_
 
-* Change the name of your result file (via `outfile=` in the control file) or you will overwrite your previous results!
+   * Change the name of your result file (via `outfile=` in the control file) or you will overwrite your previous results!
 
-* Change the fixed value for omega by changing the value for `omega=` in the control file. The values for this exercise are provided as comments at the bottom of the example control file that has been provided to you.
+   * Change the fixed value for omega by changing the value for `omega=` in the control file. The values for this exercise are provided as comments at the bottom of the example control file that has been provided to you.
 
-Repeat Step 4 for each value of ω according to the comments of the example control file (e.g., ω = 0.005, 0.01, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 2.0).
+5. Repeat Step 4 for each value of _ω_ according to the comments of the example control file (e.g., _ω_= 0.005, 0.01, 0.05, 0.1, 0.2, 0.4, 0.8, 1.6, 2.0).
 
-Use your favorite spread sheet or statistical package to plot the likelihood score (y-axis) against the fixed value for omega (x-axis). Use a logarithmic scale for the x-axis (do not transform ω). Your figure should look something like this: [ex1 plot template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise1/ex1_plot_template.pdf) (note: the data points have been intentionally omitted from this version of the plot; you need to generate the data for yourself).
+6. Use your favorite spread sheet or statistical package to plot the likelihood score (y-axis) against the fixed value for omega (x-axis). Use a logarithmic scale for the x-axis (do not transform _ω_). Your figure should look something like this: [ex1 plot template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise1/ex1_plot_template.pdf) (note: the data points have been intentionally omitted from this version of the plot; you need to generate the data for yourself).
 
-For help plotting your results see the additional resources on [this page](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/Resources.html).
-From your plot, try to answer this question:
+   * For help plotting your results see the additional resources on [this page](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/Resources.html).
 
-What is the value of ω that will maximize the likelihood score (i.e., the MLE)?
-Now change the control file so that CODEML will use its hill-climbing algorithm to find the MLE; set fix_omega=0 in the control file. Compare the result to your guess from Step 7.
+7. From your plot, try to answer this question:
 
-How good was your estimate of the MLE?
+   * _What is the value of ω that will maximize the likelihood score (i.e., the MLE)?_
 
+8. Now change the control file so that CODEML will use its hill-climbing algorithm to find the MLE; set `fix_omega=0` in the control file. Compare the result to your guess from Step 7.
 
-Exercise 2
-in this exercise you will investigate the sensitivity of ω to the transition/transversion ratio (kappa), and to the assumed codon frequencies (π's). After you collect the required data you will determine which assumptions yield the largest and smallest values of S, and what effect it has on the value of ω.
-
-Concept_plot2
-
-Find the files for Exercise 2 (ex2_codeml.ctl, seqfile.txt) and familiarize yourself with them. It would be best to create a new directory for Exercise 2. When you are ready to run CODEML, delete the ex2_ prefix (the control file must be called codeml.ctl).
-
-Run CODEML using the settings in the control file for Exercise 2. Familiarize yourself with the results ([ex2 HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_HelpFile.pdf)). In addition to the likelihood score you must be able to identify the part of the result file that provides estimates of the following:
-
-Number of synonymous or nonsynonymous sites (S and N))
-
-Synonymous and nonsynonymous rates (dS and dN)
-
-As in Exercise 1, you will need to change and save the control files and re-run CODEML. The control file "quick guide" might be helpful here ([quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_control_file_QuickGuide.pdf)).The objective is to compute the likelihood of the example dataset under different model assumptions. To do this you must:
-
-Change the name of the main result file (via outfile= in the control file) or you will overwrite your previous results
-
-Change the model assumptions about codon frequencies (via CodonFreq=) and kappa (via kappa= and fix_kappa=).
-
-Repeat step 3 for each set of assumptions about codon frequencies and kappa given as comments at the bottom of the example control file, and shown in the figure below.
-
-Concept_plot2
-
-In your favorite spreadsheet program create a table like Table E2 in the slides (see [ex2 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_table_template.pdf)) and fill it in with your results.
-
-Use your table to determine:
-
-Which assumptions yield the largest and smallest values of S?
-What is the effect on ω?
-What model would you choose?
+   * _How good was your estimate of the MLE?_
 
 
-Exercise 3
+## Exercise 2
+in this exercise you will investigate the sensitivity of _ω_ to the transition/transversion ratio (kappa), and to the assumed codon frequencies (_π's_). After you collect the required data you will determine which assumptions yield the largest and smallest values of S, and what effect it has on the value of _ω_.
+
+![Concept_figure2](https://github.com/user-attachments/assets/e185f81c-3b52-4486-b1ec-2b6ba7b055b0)
+
+1. Find the files for Exercise 2 (**ex2_codeml.ctl, seqfile.txt**) and familiarize yourself with them. It would be best to create a new directory for Exercise 2. When you are ready to run CODEML, delete the **ex2_** prefix (the control file must be called **codeml.ctl**).
+
+2. Run CODEML using the settings in the control file for Exercise 2. Familiarize yourself with the results ([ex2 HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_HelpFile.pdf)). In addition to the likelihood score you must be able to identify the part of the result file that provides estimates of the following:
+
+   * Number of synonymous or nonsynonymous sites (S and N)
+
+   * Synonymous and nonsynonymous rates (dS and dN)
+
+3. As in Exercise 1, you will need to _change and save_ the control files and re-run CODEML. The control file "quick guide" might be helpful here ([quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_control_file_QuickGuide.pdf)).The objective is to compute the likelihood of the example dataset under different model assumptions. To do this you must:
+
+   * _Change_ the name of the main result file (via `outfile=` in the control file) or you will overwrite your previous results
+
+   * _Change_ the model assumptions about codon frequencies (via `CodonFreq=`) and kappa (via `kappa=` and `fix_kappa=`).
+
+4. Repeat step 3 for each set of assumptions about codon frequencies and kappa given as comments at the bottom of the example control file, and shown in the figure below.
+
+![Concept_figure2 2](https://github.com/user-attachments/assets/f5872c74-79fb-4d5c-b1b3-7f212b0dd7d2)
+
+5. In your favorite spreadsheet program create a table like **Table E2** in the slides (see [ex2 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise2/ex2_table_template.pdf)) and fill it in with your results.
+
+6. Use your table to determine:
+
+   * _Which assumptions yield the largest and smallest values of S?_
+   * _What is the effect on ω?_
+   * _What model would you choose?_
+
+
+## Exercise 3
 The objective of this exercise is to use three LRTs to evaluate the following possibilities: (1) the mutation rate of Ldh-C has increased relative to Ldh-A, (2) a burst of positive selection for functional divergence occurred following the duplication event that gave rise to Ldh-C, and (3) there was a long term shift in selective constraints following the duplication event that gave rise to Ldh-C.
 
-Obtain the files for Exercise 3 from the course web-site (ex3_codeml.ctl, seqfile.txt, treeH0.txt, treeH1.txt, treeH2.txt, treeH3.txt). The tree files represent different hypotheses denoted H0, H1, H2 & H3 (see diagram below, or download this file [genetree](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/LDH_gene_tree.pdf)). These evolutionary concepts described above are covered by these four precise hypotheses:
+1. Obtain the files for Exercise 3 from the course web-site (**ex3_codeml.ctl, seqfile.txt, treeH0.txt, treeH1.txt, treeH2.txt, treeH3.txt**). The tree files represent different hypotheses denoted H0, H1, H2 & H3 (see diagram below, or download this file [genetree](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/LDH_gene_tree.pdf)). These evolutionary concepts described above are covered by these four precise hypotheses:
 
-H0: Homogeneous selection pressure over the tree (concept = any rate differences are due to changes in mutation rate).
+   * H0: Homogeneous selection pressure over the tree (concept = any rate differences are due to changes in mutation rate).
 
-H1: Episodic change in selection pressure in Ldh-C (concept = only in the branch that immediately follows the gene duplication event).
+   * H1: Episodic change in selection pressure in Ldh-C (concept = only in the branch that immediately follows the gene duplication event).
 
-H2: A long term shift in selection pressure in Ldh-C only (concept = Ldh-C has a novel selection pressure, as compared to its ancestors, whereas Ldh-A remains subject to the ancestral level of selection pressure).
+   * H2: A long term shift in selection pressure in Ldh-C only (concept = Ldh-C has a novel selection pressure, as compared to its ancestors, whereas Ldh-A remains subject to the ancestral level of selection pressure).
 
-H3: A long term shift in selection on both Ldh-C and Ldh-A (concept = both paralogous lineages experience novel selection pressures; i.e., different from each other, and from the ancestor).
+   * H3: A long term shift in selection on both Ldh-C and Ldh-A (concept = both paralogous lineages experience novel selection pressures; i.e., different from each other, and from the ancestor).
 
-genetree
+![LDH_gene_tree](https://github.com/user-attachments/assets/fd5d3ebc-de43-41e1-ba1b-a0fc7bcfbf07)
 
-Run CODEML using the settings in the control file for Exercise 3. Familiarize yourself with the results ([ex3_HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_HelpFile.pdf)). In addition to the likelihood score you must be able to identify the branch-specific estimates of the ω parameter. (In the first run, the branch specific values for ω will all be the same. In later runs there will be differences among some branches).
+2. Run CODEML using the settings in the control file for Exercise 3. Familiarize yourself with the results ([ex3_HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_HelpFile.pdf)). In addition to the likelihood score you must be able to identify the branch-specific estimates of the _ω_ parameter. (In the first run, the branch specific values for _ω_ will all be the same. In later runs there will be differences among some branches).
 
-As in the previous exercises, you will need to change the control file and re-run CODEML. The control file "quick guide" might be helpful here ([quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_control_file_QuickGuide.pdf)).The objective is to compute the likelihood, and estimate ω parameters, under different models of how selection pressure changes in different parts of the tree. Because the relevant model information is contained in the tree file, you will need specify one of several tree files in each analysis, and change the control file so that it reads the required tree file.
+3. As in the previous exercises, you will need to _change the control file_ and re-run CODEML. The control file "quick guide" might be helpful here ([quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_control_file_QuickGuide.pdf)).The objective is to compute the likelihood, and estimate _ω_ parameters, under different models of how selection pressure changes in different parts of the tree. Because the relevant model information is contained in the tree file, you will need specify one of several tree files in each analysis, and change the control file so that it reads the required tree file.
 
-As always, you should change the name of the main result file (via outfile= in the control file) or you will overwrite your previous results.
+   * As always, you should _change_ the name of the main result file (via `outfile=` in the control file) or you will overwrite your previous results.
 
-Change the model assumptions about branch specific ω values by changing the tree files (via treefile= and model=) set within the control file.
+   * _Change_ the model assumptions about branch specific _ω_ values by changing the tree files (via `treefile=` and `model=`) set within the control file.
 
-Repeat step 3 for each of the four tree files that have been provided to you. Again, keep track of your results by using a table like Table E3 shown in the slides (see [ex3 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_table_template.pdf)). In addition, carry out likelihood ratio tests (LRT) of the hypotheses below. See the lecture notes for additional details about LRTs. Use 1 degree of freedom to obtain the P-value for each LRT. (Helpful for computing the P-value: [Chi-Square calculator](https://homepage.divms.uiowa.edu/%7Embognar/applets/chisq.html))
+4. Repeat step 3 for each of the four tree files that have been provided to you. Again, keep track of your results by using a table like **Table E3** shown in the slides (see [ex3 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_table_template.pdf)). In addition, carry out likelihood ratio tests (LRT) of the hypotheses below. See the lecture notes for additional details about LRTs. Use 1 degree of freedom to obtain the _P-_value for each LRT. (Helpful for computing the _P-_value: [Chi-Square calculator](https://homepage.divms.uiowa.edu/%7Embognar/applets/chisq.html))
 
-H0 vs. H1
-H0 vs. H2
-H2 vs. H3
-Use your table of results to determine:
+   * H0 vs. H1
+   * H0 vs. H2
+   * H2 vs. H3
 
-Which model(s) are supported by the data?
+5. Use your table of results to determine:
 
-What biologcial scenario is the best explanation of Ldh gene-family evolution?
+   * Which model(s) are supported by the data?
 
-Is there evidence of positive selection during the history of Ldh evolution?
+   * What biologcial scenario is the best explanation of Ldh gene-family evolution?
 
-Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?
+   * Is there evidence of positive selection during the history of Ldh evolution?
+
+   * Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?
 
 
 
-Exercise 4
-The objective of this exercise is to use a series of LRTs to test for sites evolving under positive selection in the nef gene. If you find significant evidence for positive selection, then identify the involved sites by using empirical Bayes methods.
+## Exercise 4
+The objective of this exercise is to use a series of LRTs to _test for sites_ evolving under positive selection in the nef gene. If you find significant evidence for positive selection, then identify the involved sites by using empirical Bayes methods.
 
-Obtain all the files for Exercise 4 (ex4_codeml.ctl.txt, ex4_seqfile.txt, treeM0.txt, treeM1.txt, treeM2.txt, treeM3.txt, treeM7.txt, treeM8.txt). When you are ready to run CODEML, remember to delete the ex4_ prefix (the control file must be called codeml.ctl).
+1. Obtain all the files for Exercise 4 (**ex4_codeml.ctl.txt, ex4_seqfile.txt, treeM0.txt, treeM1.txt, treeM2.txt, treeM3.txt, treeM7.txt, treeM8.txt**). When you are ready to run CODEML, remember to delete the **ex4_** prefix (the control file must be called **codeml.ct**l).
 
-If you plan to run two or more models at the same time, then create a separate directory for each run and place a copy of the sequence file, and the required control file and tree file in each directory.
+2. If you plan to run two or more models at the same time, then create a separate directory for each run and place a copy of the sequence file, and the required control file and tree file in each directory.
 
-Models_figure
+![Models_figure_v2](https://github.com/user-attachments/assets/5158fe8e-3df3-4246-9c42-24c56eacc9e7)
 
-As in all the previous exercises, you will need to change the control file and re-run CODEML several times. In this case you will be fitting six different codon models (M0, M1a, M2a, M3, M7 & M8) to the example dataset. The control file "[quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_control_file_QuickGuide.pdf)" might be helpful here (quick guide).
+3. As in all the previous exercises, you will need to _change the control file_ and re-run CODEML several times. In this case you will be fitting six different codon models (M0, M1a, M2a, M3, M7 & M8) to the example dataset. The control file "[quick guide](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_control_file_QuickGuide.pdf)" might be helpful here (quick guide).
 
-If you are running your analyses sequentially in the same directory, then you should change the name of the main result file (via outfile= in the control file) or you will overwrite your previous results.
+   * If you are running your analyses sequentially in the same directory, then you should **change the name of the main result file** (via `outfile=` in the control file) or you will overwrite your previous results.
 
-Set the tree file with treefile=. I have supplied tree files pre-loaded with the ML branch lengths for each model (hence you need to set a different tree for each model). This will greatly speed up your analyses, giving you more “beer time”. See the example control file for more details about treefile names\
+   * Set the tree file with `treefile=`. I have supplied tree files pre-loaded with the ML branch lengths for each model (hence you need to set a different tree for each model). This will greatly speed up your analyses, giving you more “beer time”. See the example control file for more details about treefile names.
 
-Set the codon model with NSsites=.
+   * Set the codon model with `NSsites=`.
 
-Fix the value of kappa at the ML estimate with kappa=. Again, this will help speed up the analysis. See the control file for the value of kappa for each model.
+   * Fix the value of kappa at the ML estimate with `kappa=`. Again, this will help speed up the analysis. See the control file for the value of kappa for each model.
 
-For some models you will also need to set the number of categories (ncatG) in the ω distribution:
+   * For some models you will also need to set the number of categories (ncatG) in the _ω_ distribution:
 
-for M3 set ncatG=3
+      * for M3 set `ncatG=3`
 
-for M7 set ncatG=10
+      * for M7 set `ncatG=10`
 
-for M8 set ncatG=10
+      * for M8 set `ncatG=10`
 
-Once the analysis is complete, rename the rst file because subsequent runs will overwrite it!
+   * Once the analysis is complete, rename the rst file because subsequent runs will overwrite it!
 
-Repeat steps for each of the six codon models listed above.
+   * Repeat steps for each of the six codon models listed above.
 
-Keep track of your results ([ex4_HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_HelpFile.pdf)) by using a table like Table E4 shown in the slides (see [ex4 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_table_template.pdf)).
+4. Keep track of your results ([ex4_HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_HelpFile.pdf)) by using a table like **Table E4** shown in the slides (see [ex4 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_table_template.pdf)).
 
-In addition, carry out the following likelihood ratio tests:
+5. In addition, carry out the following likelihood ratio tests:
 
-M0 vs. M3 (4 degrees of freedom)
+   * M0 vs. M3 (4 degrees of freedom)
 
-M1a vs. M2a (2 degrees of freedom)
+   * M1a vs. M2a (2 degrees of freedom)
 
-M7 vs. M8 (2 degrees of freedom)
+   * M7 vs. M8 (2 degrees of freedom)
 
-Lastly, open the rst file generated when you ran model M3 ([ex4_rst-HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_rst_HelpFile.pdf)). Locate the columns of posterior probabilities for each site under the three site-categories of this model. Use these data to produce the plot for the nef gene like the one shown below (your plot will look different than the one shown below).
+6. Lastly, open the rst file generated when you ran model M3 ([ex4_rst-HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_rst_HelpFile.pdf)). Locate the columns of posterior probabilities for each site under the three site-categories of this model. Use these data to produce the plot for the nef gene like the one shown below (your plot will look different than the one shown below).
 
 Posterior_plot
 
