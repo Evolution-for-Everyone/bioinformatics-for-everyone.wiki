@@ -1,5 +1,3 @@
-# Advanced codeml tutorial
-
 By: Joseph Bielawski
 
 
