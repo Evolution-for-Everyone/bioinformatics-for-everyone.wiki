@@ -177,13 +177,13 @@ The objective of this exercise is to use three LRTs to evaluate the following po
 
 5. Use your table of results to determine:
 
-   _* Which model(s) are supported by the data?_
+   * _Which model(s) are supported by the data?_
 
-   _* What biologcial scenario is the best explanation of Ldh gene-family evolution?_
+   * _What biologcial scenario is the best explanation of Ldh gene-family evolution?_
 
-   _* Is there evidence of positive selection during the history of Ldh evolution?_
+   * _Is there evidence of positive selection during the history of Ldh evolution?_
 
-   _* Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?_
+   * _Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?_
 
 
 
@@ -234,9 +234,9 @@ The objective of this exercise is to use a series of LRTs to _test for sites_ ev
 
 7. As a final step, try to synthesize all your results and attempt a biological interpretation of the sort that you would want to publish within an actual research paper. The following two general questions should help get you going. I strongly encourage you to do this last step in collaboration with other workshop students; talk it through!
 
-   _* What biological conclusions are well-supported by these data?_
+   * _What biological conclusions are well-supported by these data?_
 
-   _* What aspects of the results can you interpret according your prior biological knowledge of this, or similar, systems?_
+   * _What aspects of the results can you interpret according your prior biological knowledge of this, or similar, systems?_
 
 8. OPTIONAL: Investigate how much extra computation is required to estimate the branch lengths from the data. (Recall, that I provided previous estimates of the MLEs for branch lengths withing the tree file!)
 
@@ -246,28 +246,27 @@ The objective of this exercise is to use a series of LRTs to _test for sites_ ev
 
    * Now re-run model M0 with `fix_blength = 0` and note how much time it took to finish this run.
 
-   _* What is the effect of tree size on ML based hypothesis testing?_
+   * _What is the effect of tree size on ML based hypothesis testing?_
 
-   _* Do you think branch lengths have a big impact on the likelihood of the data? How about hypothesis testing? Can you think of a way to use `fix_blength = 2` to check?_
+   * _Do you think branch lengths have a big impact on the likelihood of the data? How about hypothesis testing? Can you think of a way to use `fix_blength = 2` to check?_
 
 
 
 
 ## NEXT STEPS...
-Now that you have some experience with codon models, you might want to try out a tutorial covering more advanced topics. The advanced tutorial focuses on detecting episodic adaptive evolution via "Branch-Site Model A".
+Now that you have some experience with codon models, you might want to try out a tutorial covering more advanced topics. The advanced tutorial focuses on **detecting episodic adaptive evolution** via "Branch-Site Model A".
 
-NextSteps_figure
+![NextSteps_figure](https://github.com/user-attachments/assets/586b16a2-1092-4ec7-8795-ef92129bb0a2)
 
-The tutorial also includes additional activities about:
+The tutorial also includes **additional activitie**s about:
 
-identifying and labelling phylogenetic tree branches for input to branch-site codon models
-detecting instabilities in your parameter estimates
-carrying out robustness analyses
-use of smoothed bootstrap aggregation (SBA) to correct for parameter estimate uncertainty and instability in codon models
-The protocols for each activity are published in Protocols in Bioinformatics (UNIT 6.15). This unit also presents recommendations for “best practices” when carrying out a large-scale evolutionary survey for episodic adaptive evolution by using PAML.
+   * identifying and labelling phylogenetic tree branches for input to branch-site codon models
+   * detecting instabilities in your parameter estimates
+   * carrying out robustness analyses
+   * use of smoothed bootstrap aggregation (SBA) to correct for parameter estimate uncertainty and instability in codon models
 
-You can take a look at the PDF file for Protocols in Bioinformatics [UNIT 6.15](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/resources/UNIT6.15.pdf) here: UNIT 6.15
+The protocols for each activity are published in _Protocols in Bioinformatics_ (UNIT 6.15). This unit also presents **recommendations for “best practices” when carrying out a large-scale evolutionary survey** for episodic adaptive evolution by using PAML.
+
+You can take a look at the PDF file for _Protocols in Bioinformatics_ UNIT 6.15 here: [UNIT 6.15](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/resources/UNIT6.15.pdf)
 
 The files required for this “advanced lab” are available via this Bitbucket repository: [repository-link](https://bitbucket.org/EvoWorks/protocol-inference-of-episodic-selection/downloads)
-
-[NOTE: I am updating and moving the archive; the download for the archive might be temporarily disabled.]
