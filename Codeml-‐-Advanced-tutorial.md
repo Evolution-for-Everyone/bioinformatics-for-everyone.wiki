@@ -26,7 +26,7 @@ The tutorial is divided into 4 exercises.
 
 The next section (**Accessing the files**) describes how to access and work with the files required for each of the exercises. You will access the files differently depending on whether you are doing the labs at the workshop or at home independently of the workshop.
 
-**Note** that running the program involves modifying input files and creating output files. It is best practice to (i) create a separate directory for each exercise or real-data analysis that you want to do and (ii) record and save simple-text notes about the motivation and details of each real-data analysis and store them within the directory that created for each analysis. The latter is a kind of “read me” file that you will be glad to have after you have done many analyses on your real data and have begun to forget, or mix up, the details.
+**Note** that running the program involves modifying input files and creating output files. _It is best practice to (i) create a separate directory for each exercise or real-data analysis that you want to do and (ii) record and save simple-text notes about the motivation and details of each real-data analysis and store them within the directory that created for each analysis._ The latter is a kind of “read me” file that you will be glad to have after you have done many analyses on your real data and have begun to forget, or mix up, the details.
 
 Here are the slides for the PAML learning activity: [2024_slides](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/resources/pamlDEMO_2024.pdf)
 
@@ -38,7 +38,8 @@ This [page](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/Resources.html) has
 
 ## Accessing the files
 
-**1. If you are doing the lab AT THE WORKSHOP**: On the virtual machines we will be using in the 2022 workshop, there will be a symlink in your home directory named "moledata" that takes you to the course data files. There you will find directories for the various labs (e.g., MSAlab, revbayes, PamlLab, etc.).
+### **1. If you are doing the lab AT THE WORKSHOP**: 
+On the virtual machines we will be using in the 2022 workshop, there will be a symlink in your home directory named "moledata" that takes you to the course data files. There you will find directories for the various labs (e.g., MSAlab, revbayes, PamlLab, etc.).
 
 To view the list of labs type:
 
@@ -64,7 +65,8 @@ To _copy_ the files required for exercise 1 just type:
 Now you are ready to do exercise 1 within `~/PAML_ex1`
 
 
-**2. Renaming files:** For all exercises you will need to rename the control file by removing the exercise (exN) prefix. You can do this by using the `cp` command.
+### **2. Renaming files:** 
+For all exercises you will need to rename the control file by removing the exercise (exN) prefix. You can do this by using the `cp` command.
 
 Here is an example for exercise 1:
 
@@ -74,14 +76,15 @@ WARNING: Re-running PAML within a directory will overwrite all files within that
 
 
 
-**3. If you are doing the lab INDEPNDENTLY of the workshop:** You can do this lab by downloading all the necessary files from an archive [here](https://bitbucket.org/EvoWorks/protocol-paml-lab-at-mbl-workshop/downloads/), or you can download the files individually for each exercise as you need them [here](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/PAML_Lab_files.html).
+### **3. If you are doing the lab INDEPNDENTLY of the workshop:** 
+You can do this lab by downloading all the necessary files from an archive [here](https://bitbucket.org/EvoWorks/protocol-paml-lab-at-mbl-workshop/downloads/), or you can download the files individually for each exercise as you need them [here](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/PAML_Lab_files.html).
 
-Either way, it is still `"best practice" to run each exercise in a separate working directory that you will create (e.g., `PAML_ex1`), and work with copies of the required files within that directory.`
+Either way, it is still _"best practice" to run each exercise in a separate working directory that you will create (e.g., `PAML_ex1`), and work with copies of the required files within that directory._
 
 
 
 ## Exercise 1
-The objective of this activity is to use CODEML to evaluate the likelihood of the GstD1 sequences for a variety of ω values. Plot log-likelihood scores against the values of ω and determine the maximum likelihood estimate of ω. Check your finding by running CODEML’s hill-climbing algorithm.
+The objective of this activity is to use CODEML to evaluate the likelihood of the GstD1 sequences for a variety of _ω_ values. Plot log-likelihood scores against the values of _ω_ and determine the maximum likelihood estimate of _ω_. Check your finding by running CODEML’s hill-climbing algorithm.
 
 ![Concept_figure1](https://github.com/user-attachments/assets/869cb3c5-5530-488f-8ebd-4f0e7cf027af)
 
@@ -167,7 +170,7 @@ The objective of this exercise is to use three LRTs to evaluate the following po
 
    * _Change_ the model assumptions about branch specific _ω_ values by changing the tree files (via `treefile=` and `model=`) set within the control file.
 
-4. Repeat step 3 for each of the four tree files that have been provided to you. Again, keep track of your results by using a table like **Table E3** shown in the slides (see [ex3 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_table_template.pdf)). In addition, carry out likelihood ratio tests (LRT) of the hypotheses below. See the lecture notes for additional details about LRTs. Use 1 degree of freedom to obtain the _P-_value for each LRT. (Helpful for computing the _P-_value: [Chi-Square calculator](https://homepage.divms.uiowa.edu/%7Embognar/applets/chisq.html))
+4. Repeat step 3 for each of the four tree files that have been provided to you. Again, keep track of your results by using a table like **Table E3** shown in the slides (see [ex3 table template.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise3/ex3_table_template.pdf)). In addition, carry out likelihood ratio tests (LRT) of the hypotheses below. See the lecture notes for additional details about LRTs. Use 1 degree of freedom to obtain the _P_-value for each LRT. (Helpful for computing the _P_-value: [Chi-Square calculator](https://homepage.divms.uiowa.edu/%7Embognar/applets/chisq.html))
 
    * H0 vs. H1
    * H0 vs. H2
