@@ -177,13 +177,13 @@ The objective of this exercise is to use three LRTs to evaluate the following po
 
 5. Use your table of results to determine:
 
-   * Which model(s) are supported by the data?
+   _* Which model(s) are supported by the data?_
 
-   * What biologcial scenario is the best explanation of Ldh gene-family evolution?
+   _* What biologcial scenario is the best explanation of Ldh gene-family evolution?_
 
-   * Is there evidence of positive selection during the history of Ldh evolution?
+   _* Is there evidence of positive selection during the history of Ldh evolution?_
 
-   * Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?
+   _* Are there any scenarios in which Ldh could have evolved by positive selection that would be undetectable by these LRTs?_
 
 
 
@@ -228,32 +228,32 @@ The objective of this exercise is to use a series of LRTs to _test for sites_ ev
 
    * M7 vs. M8 (2 degrees of freedom)
 
-6. Lastly, open the rst file generated when you ran model M3 ([ex4_rst-HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_rst_HelpFile.pdf)). Locate the columns of posterior probabilities for each site under the three site-categories of this model. Use these data to produce the plot for the nef gene like the one shown below (your plot will look different than the one shown below).
+6. Lastly, open the rst file generated when you ran model M3 ([ex4_rst-HelpFile.pdf](http://awarnach.mathstat.dal.ca/%7Ejoeb/PAML_lab/exercise4/ex4_rst_HelpFile.pdf)). Locate the columns of posterior probabilities for each site under the three site-categories of this model. Use these data to produce the plot for the nef gene like the one shown below (_your plot will look different than the one shown below_).
 
-Posterior_plot
+![Posteriors_v3](https://github.com/user-attachments/assets/8d137e0b-2650-44cb-9910-9216e66f37d4)
 
-As a final step, try to synthesize all your results and attempt a biological interpretation of the sort that you would want to publish within an actual research paper. The following two general questions should help get you going. I strongly encourage you to do this last step in collaboration with other workshop students; talk it through!
+7. As a final step, try to synthesize all your results and attempt a biological interpretation of the sort that you would want to publish within an actual research paper. The following two general questions should help get you going. I strongly encourage you to do this last step in collaboration with other workshop students; talk it through!
 
-What biological conclusions are well-supported by these data?
+   _* What biological conclusions are well-supported by these data?_
 
-What aspects of the results can you interpret according your prior biological knowledge of this, or similar, systems?
+   _* What aspects of the results can you interpret according your prior biological knowledge of this, or similar, systems?_
 
-OPTIONAL: Investigate how much extra computation is required to estimate the branch lengths from the data. (Recall, that I provided previous estimates of the MLEs for branch lengths withing the tree file!)
+8. OPTIONAL: Investigate how much extra computation is required to estimate the branch lengths from the data. (Recall, that I provided previous estimates of the MLEs for branch lengths withing the tree file!)
 
-Re-run model M0 as before (you did this in step 3 above), but this time note how quickly the program took to finish.
+   * Re-run model M0 as before (you did this in step 3 above), but this time note how quickly the program took to finish.
 
-Now change the control file for model M0. Set fix_blength = 0 The value 0 means that branch lengths in the tree file will be ignored and they will be estimated via maximum likelihood.
+   * Now change the control file for model M0. Set `fix_blength = 0` The value 0 means that branch lengths in the tree file will be ignored and they will be estimated via maximum likelihood.
 
-Now re-run model M0 with fix_blength = 0 and note how much time it took to finish this run.
+   * Now re-run model M0 with `fix_blength = 0` and note how much time it took to finish this run.
 
-What is the effect of tree size on ML based hypothesis testing?
+   _* What is the effect of tree size on ML based hypothesis testing?_
 
-Do you think branch lengths have a big impact on the likelihood of the data? How about hypothesis testing? Can you think of a way to use fix_blength = 2 to check?
-
-
+   _* Do you think branch lengths have a big impact on the likelihood of the data? How about hypothesis testing? Can you think of a way to use `fix_blength = 2` to check?_
 
 
-NEXT STEPS...
+
+
+## NEXT STEPS...
 Now that you have some experience with codon models, you might want to try out a tutorial covering more advanced topics. The advanced tutorial focuses on detecting episodic adaptive evolution via "Branch-Site Model A".
 
 NextSteps_figure
