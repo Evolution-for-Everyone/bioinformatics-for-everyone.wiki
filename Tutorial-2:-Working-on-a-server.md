@@ -54,7 +54,9 @@ Connection to awarnach.mathstat.dal.ca closed.
 **What if I want to change my password?** <br>
 You can change your server password at anytime entering the command `passwd` on the terminal prompt. <br>
 It will ask you first to type the current password, then the new one. <br>
-None of these passwords will show when you type them, so make sure to just type one time and press enter!
+
+> [!WARNING]
+>None of these passwords will show when you type them, so make sure to just type one time and press enter!
 
 ## Transferring files from the server to your computer
 
