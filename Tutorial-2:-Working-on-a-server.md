@@ -58,7 +58,7 @@ It will ask you first to type the current password, then the new one. <br>
 > [!WARNING]
 >None of these passwords will show when you type them, so make sure to just type one time and press enter!
 
-## Transferring files from the server to your computer
+## 3. Transferring files from the server to your computer
 
 * When you are working on server, all the information and files you produce will be stored on the server - not on your personal computer. <br>
 * So anytime you want to look at your results on your computer using your programs, you will need to transfer them from the server first. <br>
@@ -66,15 +66,28 @@ It will ask you first to type the current password, then the new one. <br>
 
 ### 🍄 Transferring files via command line
 
-We can use the `scp` command on the terminal to transfer files from the server to our computer. For that: <br>
-1. Open a terminal session on your computer
-2. Type `scp`, then the full path of the file of the file on your server (including username and server name at the beginning), followed by the full path of the folder where you want to place the file on your computer
+We can use the `scp` command on the terminal to transfer files from the server to our computer and vice-versa. <br>
+For that, follow the steps below:
 
-```
-scp username@server_name:/path/to/remote/file /path/to/local/destination
-```
-📍Hint: you can use `pwd` at the server and the destination folder to find out the full path!
+1. Open a terminal session _on your computer_
+2. Now let's test the scp command on two different cases: <br> 
+In each case, copy the command and edit it, replacing the place holders with the actual paths in your local and remote. 
 
+* **Transferring from remote (server) to local (your computer)** 
+```
+scp username@server_name:/path/to/remote/file /path/to/local/destination/folder
+```
+
+* **Transferring from local (your computer) to remote (server)** 
+```
+scp /path/to/local/file remote_username@10.10.0.2:/path/to/remote/destination/folder
+```
+
+> [!TIP]
+> you can use `pwd` at the server and the destination folder to find out the full path!
+
+**Transferring from to local (your computer) to remote (server)**
+1. Open a terminal session 
 3. Now go to your destination folder on your computer and use `ls` to check if your file transfer was successful 🌸
 
 ### 🍄 Transferring files with Filezilla
@@ -83,13 +96,13 @@ Filezilla is a software you can download to your computer, that allows you to ma
 Let's get started:
 
 1. Download [Filezilla](https://filezilla-project.org/) by clicking on `Quick download links > Download Filezilla Client` 
-2. Open Filezilla on your applications, and type on the top bar: the server's name, your username, password, and server port (go back to the [Awarnach](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server#-the-awarnach-server) session of this tutorial to find our server's login info)
+2. Open Filezilla on your applications, and type on the top bar: the server's name (host), your username, password, and server port (go back to the [Awarnach](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server#-the-awarnach-server) session of this tutorial to find our server's login info)
 3. Then, click on `Quick connect` and you should see your server's folders show on right side of your screen, like this: 
 
 ![Screenshot 2024-06-05 at 12 51 59 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99941072-66f3-469a-8924-4e82b29d9fec)
 
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
-
-
+## 4. Making your server life easier
+Would you like to learn tricks to 
 
