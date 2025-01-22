@@ -104,5 +104,5 @@ Let's get started:
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
 ## 4. Making your server life easier
-Would you like to learn tricks to 
+[IN PROGRESS] 
 
