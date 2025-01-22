@@ -45,10 +45,12 @@ Follow the steps below:
  
 4. Use the search bar or the sliding menu to locate the group you are interested in (in this case, Placental mammals should work). <br>
 Then, select the species you want to download by clicking on the empty box beside their names. <br>
-Finally, click on Download > RefSeq Transcripts (FASTA) > One sequence per gene to get a FASTA file containing all your sequences of interest
+Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene` to get a FASTA file containing all your sequences of interest.
 
 ![Screenshot 2024-05-22 at 12 50 07 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/2e40e2e8-dc9f-487e-85fa-eeebedd158c6)
 
+5. Save the sequence file in a folder on your computer.
+_Suggestion_: create a folder named `tutorial_3` in your Documents, Google Drive (or whatever platform you use to work). 
 
 ## 3. Building multi-species alignments
 Once we have extracted the gene sequences from the NCBI database, we need to align them. <br>
@@ -66,12 +68,12 @@ Then, we will also learn how to use PRANK on command line 😊
 ### 🍄 Using MAFFT online 
 
 1. Access the MAFFT online server website: https://mafft.cbrc.jp/alignment/server/
-2. Copy and paste your entire sequence file into the white box or upload it using the `Chose file` button.
-3. Select your output formatting options
+2. Copy and paste your entire sequence file into the white box or upload it from your computer folder using the `Chose file` button.
+3. Select your output formatting options:
 
 ![Screenshot 2024-05-22 at 10 47 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/52a2f08b-faf7-437c-886a-34fb99d7f541)
 
-4. Select the aligning strategy + other advanced options
+4. Select the aligning strategy + other advanced options:
 * Since we are going to work with relatively small datasets (less than 200 sequences), the strategies E-INS-i, L-INS-i or G-INS-i should work.
 * When we don't know much about the data, or we are working with a lot of different genes, we usually select the default options, that should work well for almost everything.
 
@@ -79,23 +81,25 @@ Then, we will also learn how to use PRANK on command line 😊
 
 5. Hit submit!
 
-6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. Hit that button to download the alignment in FASTA format.
+6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. Hit that button to download the alignment in FASTA format, and save it in your `tutorial 3` folder
 
 ***
 
 ### 🍄 Using MAFFT on command line
 
-1. Go on your terminal, and log in on our lab's server
-2. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
+1. On your computer, use `scp -r` or **Filezilla** to transfer your local Tutorial 3 folder to the server (remote) <br> 
+2. Go on your terminal, and log in on our lab's server
+3. Navigate to your Tutorial 3 folder using `cd`
+4. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
 _Very important! Without this, MAFFT won't work!_
-3. Run MAFFT by using this command `mafft --options input > output` <br>
+5. Run MAFFT by using this command `mafft --options input > output` <br>
 
-Let's break down this command:
+But first, let's break down the command:
 * `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
 * `input`: the name or path to your unaligned sequence file
 * `output`: the name or path to your output file (i.e., your alignment when it's ready)
 
-Here's an example of a real mafft command:
+Here's an example of a real mafft command - you can copy and paste it, replacing the place holders as usual:
 ```
 mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
 ```
