@@ -75,7 +75,7 @@ In each case, copy the command and edit it, replacing the place holders with the
 
 * **Transferring from remote (server) to local (your computer)** 
 ```
-scp username@server_name:_/path/to/remote/file_ _/path/to/local/destination/folder_
+scp username@server_name:/path/to/remote/file /path/to/local/destination/folder
 ```
 
 * **Transferring from local (your computer) to remote (server)** 
