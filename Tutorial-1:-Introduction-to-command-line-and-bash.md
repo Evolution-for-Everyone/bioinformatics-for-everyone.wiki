@@ -3,12 +3,11 @@ Opening the terminal
 
 ➡️ **What is the terminal?**
 - The terminal is a text-based interface where you communicate with your computer by typing commands. 
-- In the Linux/Unix and MacOS sytems, the terminal uses a computer language called **bash**
+- In the Linux/Unix and MacOS sytems, the terminal uses a programming language called **bash**
 - You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
 
-> [!NOTE]
-> **Then what is so special about the terminal?** <br>
-> It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
+🍄 **Then what is so special about the terminal?** <br>
+It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
 
 Locate the **terminal** in the list of apps in your computer and open it! The icon looks like a black box with a `<` and a `-` <br>
 For an example, here's the terminal on my desktop:
