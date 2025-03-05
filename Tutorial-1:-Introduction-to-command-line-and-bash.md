@@ -216,23 +216,7 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 > * Are you in the right folder? 
 > * Did you type the right pathways for the input options?
 > * Did you spell everything right? No typos?
-
-**Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
-For example, let's say you are running the `mv README.txt tutorial_1` command inside the folder `data`. 
-You will get an error like this: 
-
-```bash
-mv: rename README.txt to tutorial_1: No such file or directory
-```
-
-That is because of two things: 
-* the file README.txt is inside the folder `tutorial_1`, not `data`. So the computer tells you: **I can't find your file!**
-* in your folder structure, there's no `tutorial_1` folder inside `data` - it's actually the opposite! So the computer tells you: **I can't find your folder!**
-
-Your folder structure is: `sandbox/tutorial_1/data` <br>
-> The same way that, if you click through your computer, you will never find a file on a folder it doesn't belong to... <br>
-> ...if you tell the computer the wrong path on the command line it will not understand!
-
+> **Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
 
 ## **🌺 Installing software**
 
@@ -259,22 +243,6 @@ sudo apt-get install git-all
 > You can use `git --version` to find out what version of Git you have installed
 
 
-
-
-
-* But what if I want to create a directory inside a directory? <br>
-We can use the `-p` option of `mkdir`, which allows to create a folder with multiple subfolders
-Use the command below to create a folder named tutorial_1, and a subfolder named data:
-
-```bash
-mkdir -p tutorial_1/data/
-```
-
-> [!TIP]
-> **How do I go back to the folder right before this one?** <br> 
-> * Use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
-> * And if you just type `cd` at any time, it will take you back to your home page.
-
 ### 🍄 **Pro-tips! Did you know...**
 
 _You can type a command in a folder to be executed somewhere else!_
@@ -295,12 +263,4 @@ You just have to enter this command:
 ```bash
 mv README.txt README_tutorial_1.txt 
 # the first name is the original name of the file, and the second is the new name
-```
-
-🍂 **Move a file** 
-
-Now we'll move our `README.txt` file to the `tutorial_1` folder now, using this command:
-
-```bash
-mv README.txt tutorial_1
 ```
