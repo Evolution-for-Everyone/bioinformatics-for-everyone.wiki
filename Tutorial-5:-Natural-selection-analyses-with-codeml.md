@@ -1,3 +1,6 @@
+## Learning goals
+* [What are evolutionary models?]
+
 ## 🌺 What are evolutionary models?
 On the previous tutorials, we learned how to:
 * extract genomic sequences from online databases
