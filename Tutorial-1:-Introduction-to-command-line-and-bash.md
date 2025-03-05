@@ -7,9 +7,9 @@
 * [Challenge: creating a folder structure](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-challenge---creating-a-folder-structure)
 * [Installing software](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-installing-software)
 
-## 🌺 Opening the terminal
+## 1. Opening the terminal
 
-🍂 **What is the terminal?**
+🍄 **What is the terminal?**
 - The terminal is a text-based interface where you communicate with your computer by typing commands. 
 - In the Linux/Unix and MacOS sytems, the terminal uses a programming language called **bash**
 - You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
@@ -19,7 +19,7 @@
 
 Many programs we use for analysis in evolutionary biology don't have a _graphic interface_ - that means they don't have an app, a screen or clickable icons, and we have to interact with them using only programming language.  
 
-🍂 **What does the terminal look like?**
+🍄 **What does the terminal look like?**
 
 → **For MacOS/Linux users**
 * Locate the **terminal** in the list of apps in your computer and open it! 
@@ -36,7 +36,7 @@ For an example, here's the terminal on my desktop:
 * For that, follow [this written tutorial](https://learn.microsoft.com/en-us/windows/wsl/install), or this [video tutorial](https://www.youtube.com/watch?v=sUsTQTJFmjs&ab_channel=ProgrammingKnowledge)
 
 
-## 🌺 **The structure of the terminal**
+## 2. The structure of the terminal
 
 Every time you open your terminal, you will see the following information at the top left corner:
 
@@ -48,7 +48,7 @@ user_name@computer_name:directory_path$ # if you are using Linux/Unix
 > [!IMPORTANT]
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
 
-🦋 **Now let's break down the elements of the prompt:**
+🍄 **Now let's break down the elements of the prompt:**
 * `user_name` and `computer_name` are the names you set up for yourself and your computer <br>
 For example, my user name is `letixa` and my computer name is `eujenio`. You can set them to anything you want! 
     
@@ -62,10 +62,10 @@ For example, my user name is `letixa` and my computer name is `eujenio`. You can
 This is to indicate which environment you are in - we will see more details about that in the future
 
 
-## 🌺 Using bash in the  terminal
+## 3. Using bash in the  terminal
 
 > [!IMPORTANT]
-> ### 🍄 **List of commands**
+> ### **List of commands**
 >
 > * `pwd` Print current directory: shows the directory you are in right now
 > * `cd` Change directory: moves to a different directory through the path you indicate
@@ -76,7 +76,7 @@ This is to indicate which environment you are in - we will see more details abou
 
 ### 🍄 **Moving between different directories**
 
-🍂 **First, let's find out where we are** (aka our working directory) <br>
+**🐞 First, let's find out where we are** (aka our working directory) <br>
 Type `pwd` in your prompt, then hit Enter <br>
 You should see a line of words separated by slashes show up in the next line, similar to the example below:
     
@@ -88,7 +88,7 @@ You should see a line of words separated by slashes show up in the next line, si
 **This line represents the complete pathway to the directory (folder) you are currently in.** <br>
 In my case, I am in my home directory, located at `/Users/letixa`. <br>
 
-**🍂 What files inside my home directory?** _We can use `ls` to find out! <br>_
+**🐞 What files inside my home directory?** _We can use `ls` to find out! <br>_
 Type `ls` in your prompt, then hit Enter
 The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
     
@@ -101,7 +101,7 @@ Downloads               Music                   zsh-syntax-highlighting
 Google Drive            Pictures
 ```
 
-🍂 **Now let's go to the directory where we want to work!** <br> 
+**🐞 Now let's go to the directory where we want to work!** <br> 
 Choose a folder in your home to start organizing all files for the Bioinformatics for Everyone tutorials. <br>
 Then, navigate to that folder using `cd` followed by the folder name. <br>
 For example, I want to go to my Google Drive directory, which is inside my home directory:
@@ -113,7 +113,7 @@ For example, I want to go to my Google Drive directory, which is inside my home 
     
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`).
 
-🍂 **But what if I want to go to a folder that's not where I currently am?** <br>
+**🐞 But what if I want to go to a folder that's not where I currently am?** <br>
 For that, you need to use `cd` along with _the complete path to that folder starting from your current location_, like this:
 
 ```bash
@@ -135,7 +135,7 @@ If I had just used `cd bioinformatics-for-everyone`, it wouldn't work, because t
 
 _Now that you are in the right location to store your tutorials, let's start making some folders to keep things organized!_
 
-🍂 **Create a master directory** <br>
+**🐞 Create a master directory** <br>
 First, we'll make a master folder to contain everything related to our tutorials. <br>
 For that, enter the `mkdir` command followed by the name you wish to give your folder, like this:
 ```bash
@@ -160,7 +160,7 @@ and list what inside of it using `ls. You should get an empty line, because the 
 (base) letixa@eugenio tutorials_2025 % 
 ```
 
-🍂 **Create a README file** 
+**🐞 Create a README file** 
 
 Next, let's use the command `nano` to create a README.txt file inside your master folder
 
@@ -175,13 +175,13 @@ Now, let's enter `ls` to see what's inside your sandbox folder. You should see a
 README.txt
 ```
 
-## **🌺 Challenge - creating a folder structure**
+## 4. Challenge - creating a folder structure
 _Every bioinformatician needs to be organized!_ <br>
 On this challenge, we will create folders for each of our tutorials, and some subfolders within them. <br>
 In each step, try to type the command by yourself first, then click on the toggle to check. <br>
 (Before starting, make sure you are inside the `tutorials_2025` folder)
 
-🍂 Create a directory named `sandbox` <br>
+🐞 Create a directory named `sandbox` <br>
 A sandbox is a place where we can test everything without compromising our analysis. It's always good to have one!
 
 <details>
@@ -193,7 +193,7 @@ A sandbox is a place where we can test everything without compromising our analy
  ```
 </details>
 
-🍂 Create one directory for each of our tutorials you would like to run. <br>
+🐞 Create one directory for each of our tutorials you would like to run. <br>
 Suggestion of name: `tutorial_1`, `tutorial_2`, etc (always use `_` instead of spaces, because spaces don't go well in the terminal)
 
 <details>
@@ -221,7 +221,7 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 > * Did you spell everything right? No typos?
 > **Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
 
-## **🌺 Installing software**
+## 5. Installing software
 
 To end this tutorial, we will install two software packages that will be very important in our future works (and they're good to have overall). Copy and paste the commands below on your terminal to install **Homebrew** and **Git**.
 
