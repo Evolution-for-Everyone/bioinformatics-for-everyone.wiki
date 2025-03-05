@@ -1,5 +1,13 @@
 ## Learning goals
-* [What are evolutionary models?]
+* [What are evolutionary models?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-what-are-evolutionary-models)
+* [How do we measure evolution on a sequence](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-how-do-we-measure-evolution-on-a-sequence)
+* [What is codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-what-is-codeml)
+* [Running codeml on command-line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-running-codeml-on-command-line)
+* [Creating a codon alignment](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-creating-a-codon-alignment)
+* [Creating a codon tree](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-creating-a-codon-tree)
+* [Preparing your input files](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-preparing-your-input-files)
+* [Writing the control file](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-writing-the-control-file)
+* [Running codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml#-running-codeml)
 
 ## 🌺 What are evolutionary models?
 On the previous tutorials, we learned how to:
