@@ -1,10 +1,10 @@
 ## Learning goals
 * [Opening the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#1-opening-the-terminal)
-* [Using bash in the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash/_edit#2-using-bash-in-the--terminal)
-* [Moving to a different directory](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash/_edit#-moving-to-a-different-directory) 
-* [Creating and moving directories](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash/_edit#-creating-and-moving-directories)
+* [Using bash in the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#2-using-bash-in-the--terminal)
+* [Moving to a different directory](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-moving-to-a-different-directory) 
+* [Creating and moving directories](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash-creating-and-moving-directories)
 * [Pro-tips! Did you know...](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash/_edit#-creating-and-moving-directories)
-* [Installing software](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash/_edit#3-installing-software)
+* [Installing software](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1%3A-Introduction-to-command-line-and-bash-installing-software)
 
 ## 1. Opening the terminal
 
