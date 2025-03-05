@@ -44,7 +44,8 @@ We will download the coding sequences of FOXP2 for each one of these species fro
 There are two main ways of downloading gene sequences from NCBI: 
 * using a graphic interface on their website or 
 * the command-line prompt on your terminal. <br>
-Let's practice these two ways:
+
+We will practice these two ways below:
 
 **🐞 Downloading gene sequences from NCBI Datasets**
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
