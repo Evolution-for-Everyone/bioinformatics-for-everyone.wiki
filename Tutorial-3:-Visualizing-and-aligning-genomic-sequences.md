@@ -41,11 +41,14 @@ We will use the following species:
 We will download the coding sequences of FOXP2 for each one of these species from the most widely used database of genomic sequences: **[NCBI](https://www.ncbi.nlm.nih.gov/)**. <br>
 
 ### 🍄 Downloading a set of gene sequences from NCBI
-There are two main ways of downloading gene sequences from NCBI: using a graphic interface on their website or the command-line prompt on your terminal.
+There are two main ways of downloading gene sequences from NCBI: 
+* using a graphic interface on their website or 
+* the command-line prompt on your terminal. <br>
+Let's practice these two ways:
 
-For that, let's follow the steps below:
+**🐞 Downloading gene sequences from NCBI Datasets**
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
-2. Search for your gene of interest on the search bar
+2. Search for FOXP2 on the search bar
 3. Access the new Orthologs visualizing tool (it's way easier to search!)
 
 ![Screenshot 2024-05-22 at 12 43 47 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/91b11fcc-f0e5-454f-961b-c78467fcb74b)
