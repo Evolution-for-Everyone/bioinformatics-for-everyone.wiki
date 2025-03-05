@@ -9,7 +9,8 @@
 
 ## 1. What do genomic sequences look like on my computer?
 
-A genomic sequence could be a gene, a protein or a non-coding element (like a regulatory region) - any sequence that has been extracted from a genome!
+A genomic sequence is any sequence that has been extracted from a genome. <br>
+🐞 It could be a gene, a protein or a non-coding element (like a regulatory region)
 
 These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is **FASTA** <br>
 
@@ -17,23 +18,15 @@ These DNA sequences are often saved as a text file that can have multiple format
 > A FASTA file is made up of two elements:
 > * header: a line at the beginning of the sequence that tells you information about it. The header is formed by the symbol `>` followed by a > line of text.
 > * sequence: the actual sequence of nucleotides or amino acids that make up that gene, protein, or non-coding element. The sequence starts on > the line immediately below, and usually there's a line break every 60-80 characters. 
-
-```
->XM_019925131.2:314-2584 PREDICTED: Tursiops truncatus forkhead box P2 (FOXP2), mRNA
-ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
-GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT
-```
+> ```
+> >XM_019925131.2:314-2584 PREDICTED: Tursiops truncatus forkhead box P2 (FOXP2), mRNA`
+> ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA`
+> GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCTGAAGTAAGCACAGT`
+> ```
 
 ## 2. Downloading genomic sequences
-On our project, we will analyze the coding sequences of genes potentially involved in cognition, and compare how they evolved between vocal learning and non-vocal learning mammals.  
-We will get these sequences directly from the whole genomes of each species, which were extracted from the **NCBI Genome database**. <br>
-
-> [!TIP]
-> You can also use the **NCBI Nucleotide database** to download the sequences for individual genes you wish to work with! <br>
-
-### 🍄 **Let's practice!** 
-
-Download the sequences for the gene FOXP2 for the following species: 
+Throughout our tutorials, we will analyze the coding sequences of the FOXP2 gene, and compare how this gene has evolved between mammals that are capable of vocal learning (like us!) and those that are not. <br>
+We will use the following species:
 * Human (_Homo sapiens_)
 * Chimpanzee (_Pan troglodytes_)
 * Cow (_Bos taurus_)
@@ -45,7 +38,12 @@ Download the sequences for the gene FOXP2 for the following species:
 * African elephant (_Loxodonta africana_)
 * Manatee (_Trichechus manatus latirostris_)
 
-Follow the steps below:
+We will download the coding sequences of FOXP2 for each one of these species from the most widely used database of genomic sequences: **[NCBI](https://www.ncbi.nlm.nih.gov/)**. <br>
+
+### 🍄 Downloading a set of gene sequences from NCBI
+There are two main ways of downloading gene sequences from NCBI: using a graphic interface on their website or the command-line prompt on your terminal.
+
+For that, let's follow the steps below:
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
 2. Search for your gene of interest on the search bar
 3. Access the new Orthologs visualizing tool (it's way easier to search!)
