@@ -76,9 +76,9 @@ This is to indicate which environment you are in - we will see more details abou
 
 ### 🍄 **Moving between different directories**
 
-🍂 **First, let's find out where we are** (aka our working directory)
-* Type `pwd` in your prompt, then hit Enter
-* You should see a line of words separated by slashes show up in the next line, similar to the example below:
+🍂 **First, let's find out where we are** (aka our working directory) <br>
+Type `pwd` in your prompt, then hit Enter <br>
+You should see a line of words separated by slashes show up in the next line, similar to the example below:
     
 ```bash
 (base) letixa@eugenio ~ % pwd   
@@ -88,10 +88,9 @@ This is to indicate which environment you are in - we will see more details abou
 **This line represents the complete pathway to the directory (folder) you are currently in.** <br>
 In my case, I am in my home directory, located at `/Users/letixa`. <br>
 
-**🍂 What files inside my home directory? <br>**
-   _We can use `ls` to find out! <br>_
-* Type `ls` in your prompt, then hit Enter
-* The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
+**🍂 What files inside my home directory?** _We can use `ls` to find out! <br>_
+Type `ls` in your prompt, then hit Enter
+The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
     
 ```bash
 (base) letixa@eugenio ~ % ls
@@ -103,8 +102,8 @@ Google Drive            Pictures
 ```
 
 🍂 **Now let's go to the directory where we want to work!** <br> 
-* Choose a folder in your home to start organizing all files for the Bioinformatics for Everyone tutorials. 
-* Then, navigate to that folder using `cd` followed by the folder name. <br>
+Choose a folder in your home to start organizing all files for the Bioinformatics for Everyone tutorials. <br>
+Then, navigate to that folder using `cd` followed by the folder name. <br>
 For example, I want to go to my Google Drive directory, which is inside my home directory:
     
 ```bash
@@ -115,7 +114,7 @@ For example, I want to go to my Google Drive directory, which is inside my home 
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`).
 
 🍂 **But what if I want to go to a folder that's not where I currently am?** <br>
-* For that, you need to use `cd` along with **the complete path to that folder starting from your current location**, like this:
+For that, you need to use `cd` along with _the complete path to that folder starting from your current location_, like this:
 
 ```bash
 (base) letixa@eugenio ~ % cd Google\ Drive/My\ Drive/evolution4everyone/bioinformatics-for-everyone
@@ -136,22 +135,25 @@ If I had just used `cd bioinformatics-for-everyone`, it wouldn't work, because t
 
 _Now that you are in the right location to store your tutorials, let's start making some folders to keep things organized!_
 
-🍂 **Create a master directory**
-* First, we'll make a master folder to contain everything related to our tutorials.
-* For that, let's use the `mkdir` command followed by the name you wish to give your folder, then hit Enter.
-For example:
+🍂 **Create a master directory** <br>
+First, we'll make a master folder to contain everything related to our tutorials. <br>
+For that, enter the `mkdir` command followed by the name you wish to give your folder, like this:
 ```bash
 mkdir tutorials_2025
 ```
-* Now type `ls`, to check if the folder folder was created. You should see it showing up in your screen like this:
+Now type `ls`, to check if the folder folder was created. You should see it showing up in your screen like this:
 ```bash
 (base) letixa@eugenio bioinformatics-for-everyone % ls
 tutorials_2025
 ```
 You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!
 
-* Let's go inside our `tutorials_2025` directory by using `cd sandbox`
-* And let's list what inside of it using `ls` - you should get an empty line, because the folder is empty
+Now go inside our `tutorials_2025` directory by using: 
+
+```bash
+cd sandbox
+```
+and list what inside of it using `ls. You should get an empty line, because the folder is empty:
 
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
@@ -160,14 +162,14 @@ You may have other folders in there as well - as long as you see the name of the
 
 🍂 **Create a README file** 
 
-* Let's use the command `nano` to create a README.txt file inside your master folder
+Next, let's use the command `nano` to create a README.txt file inside your master folder
 
 ```bash
 nano README.txt
 ```
-* Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025) 
-* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name.
-* Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
+Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
+Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name. <br>
+Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
 README.txt
