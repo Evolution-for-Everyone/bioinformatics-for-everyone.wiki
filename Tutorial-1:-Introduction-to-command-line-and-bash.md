@@ -26,7 +26,8 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
 * The terminal icon looks like a black box with a `<` and a `-` <br>
 For an example, here's the terminal on my desktop:
 
-![Screenshot 2024-05-14 at 8 12 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/361ae623-e9ff-46e3-bc01-7bcf6e01f9c7)
+![BA9A72A1-630D-42B8-976A-2B3839DDCEFA_1_201_a (6)](https://github.com/user-attachments/assets/d2915b87-28f6-4d86-a832-48a271a52f2a)
+
 
 → **For Windows users**
 * The Windows native terminal does not work with **bash**, so it's not suitable for our needs. 
@@ -72,7 +73,7 @@ This is to indicate which environment you are in - we will see more details abou
 > * `mv` Move: move or rename files or directories
 > * `nano`: text editor, for creating and editing text files
 
-### 🍄 **Moving to a different directory**
+### 🍄 **Moving between different directories**
 
 🍂 **First, let's find out where we are** (aka our working directory)
 * Type `pwd` in your prompt, then hit Enter
@@ -100,87 +101,113 @@ Downloads               Music                   zsh-syntax-highlighting
 Google Drive            Pictures
 ```
 
-🍂 **Now let's go to the directory where we would like to store all of our project's files!** <br> 
-* I want to go to my Google Drive directory, which is inside my home directory. <br>
-* For that, let's use `cd` followed by the folder name: 
+🍂 **Now let's go to the directory where we will store our tutorial files!** <br> 
+* Choose a folder in your home to organize all files for the Bioinformatics for Everyone tutorials. 
+* Then, navigate to that folder using `cd` followed by the folder name. <br>
+For example, I want to go to my Google Drive directory, which is inside my home directory:
     
 ```bash
-(base) letixa@eugenio ~ % cd Google\ Drive 
+(base) letixa@eugenio ~ % cd Google\ Drive #replace google drive with the name of the folder you chose
 (base) letixa@eugenio Google Drive %  
 ```
     
-Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
+Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`).
 
-🍂 **But what if I want to go to a specific folder inside my Google Drive?** <br>
-For that, I just need to use `cd` along with the complete path to that folder, like this:
+🍂 **But what if I want to go to a folder that's not where I currently am?** <br>
+* For that, you need to use `cd` along with **the complete path to that folder starting from your current location**, like this:
 
 ```bash
-cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning 
+(base) letixa@eugenio ~ % cd Google\ Drive/My\ Drive/evolution4everyone/bioinformatics-for-everyone
+(base) letixa@eugenio bioinformatics-for-everyone % 
 ```
+If I had just used `cd bioinformatics-for-everyone`, it wouldn't work, because there's no such folder in my home directory (where I was). <br>
+
 > [!NOTE]
-> **Remember:** you can check if you are in the right folder by looking at the name on the prompt. <br>
-> Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
+> **And here we get to an important terminal lesson: <br>**
+> A command on the terminal only works if your are running it from the correct location!
+> That basically means that:
+> * if the file/folder targeted by your command is located where you are, you can just type `[command] [space] [name of file/folder]`
+> * **however**, if your target is in a different location, your command needs to inform the path to that file or folder, so you should type `[command] [space] [path to file/folder]`
+> We will see many examples of this later!
 
-🍂 **Oh, no! I went too far! How do I go back to the folder right before this one?** <br> 
-Just use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
-And if you just type `cd` at any time, it will take you back to your home page 😊
 
+### **🍄 Creating directories and files**
 
-### **🍄 Creating and moving directories**
+_Now that you are in the right location to store your tutorials, let's start making some folders to keep things organized!_
 
-🍂 **Create a sandbox directory**
-(a sandbox is a place where we can test everything without compromising our analysis) 
+🍂 **Create a master directory**
+* First, we'll make a master folder to contain everything related to our tutorials.
+* For that, let's use the `mkdir` command followed by the name you wish to give your folder, then hit Enter.
+For example:
+```bash
+mkdir tutorials_2025
+```
+* Now type `ls`, to check if the folder folder was created. You should see it showing up in your screen like this:
+```bash
+(base) letixa@eugenio bioinformatics-for-everyone % ls
+tutorials_2025
+```
+You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!
+
+* Let's go inside our `tutorials_2025` directory by using `cd sandbox`
+* And let's list what inside of it using `ls` - you should get an empty line, because the folder is empty
 
 ```bash
-mkdir sandbox  # use this to create a folder named sandbox
-```
-Let's go inside our sandbox directory by using `cd sandbox`
-
-But what if I want to create a directory inside a directory? <br>
-We can use the `-p` option of `mkdir`, which allows to create a folder with multiple subfolders
-
-```bash
-mkdir -p tutorial_1/data/
-# this will create a folder named tutorial_1, and a subfolder named data
+(base) letixa@eugenio tutorials_2025 % ls
+(base) letixa@eugenio tutorials_2025 % 
 ```
 
-🍂 **Create a file** 
+🍂 **Create a README file** 
 
-Let's use the command `nano` to create a README.txt file for your sandbox folder
+* Let's use the command `nano` to create a README.txt file inside your master folder
 
 ```bash
 nano README.txt
 ```
-Write down the content of the file, then use `Ctrl + X` to exit and save the file name
-
-🍂 **Move a file** 
-
-We'll move our `README.txt` file to the `tutorial_1` folder now, using this command:
-
+* Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025) 
+* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name.
+* Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
 ```bash
-mv README.txt tutorial_1
+(base) letixa@eugenio tutorials_2025 % ls
+README.txt
 ```
 
-### 🍄 **Pro-tips! Did you know...**
+## **🌺 Challenge: Creating a folder structure for the next tutorials**
+_Every bioinformatician needs to be organized!_ <br>
+On this challenge, we will create folders for each of our tutorials, and some subfolders within them. <br>
+In each step, try to type the command by yourself first, then click on the toggle to check. <br>
+(Before starting, make sure you are inside the `tutorials_2025` folder)
 
-_You can type a command in a folder to be executed somewhere else!_
+🍂 Create a directory named `sandbox` <br>
+A sandbox is a place where we can test everything without compromising our analysis. It's always good to have one!
 
-For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
-Imagine you want to move `README.txt` to `tutorial_1` like before, but you are at your home page in your computer. <br>
-No worries! Just give the whole path from the home page, like in the command below:
+<details>
 
-```bash
-mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
-```
-
-_You can also use `mv` to rename a file!_
-
-Let's say you want to change README.txt to README_tutorial_1.txt <br>
-You just have to enter this command:
+<summary>Click to check command</summary>
 
 ```bash
-mv README.txt README_tutorial_1.txt 
-# the first name is the original name of the file, and the second is the new name
+   mkdir sandbox
+ ```
+</details>
+
+🍂 Create one directory for each of our tutorials you would like to run. <br>
+Suggestion of name: `tutorial_1`, `tutorial_2`, etc (always use `_` instead of spaces, because spaces don't go well in the terminal)
+
+<details>
+
+<summary>Click to check command</summary>
+
+You can create all folders at once, like this:
+```bash
+   mkdir tutorial_1 tutorial_2 tutorial_3 tutorial_4 tutorial_5 tutorial_6
+ ```
+</details>
+
+* Now when you list the content of your master folder, you should see something like this:
+```bash 
+(base) letixa@eugenio tutorials_2025 % ls
+README.txt tutorial_1 tutorial_3 tutorial_5
+sandbox    tutorial_2 tutorial_4 tutorial_6
 ```
 
 > [!WARNING]
@@ -231,4 +258,49 @@ sudo apt-get install git-all
 > [!NOTE]
 > You can use `git --version` to find out what version of Git you have installed
 
-## **🌺 Creating a folder structure for the next tutorials**
+
+
+
+
+* But what if I want to create a directory inside a directory? <br>
+We can use the `-p` option of `mkdir`, which allows to create a folder with multiple subfolders
+Use the command below to create a folder named tutorial_1, and a subfolder named data:
+
+```bash
+mkdir -p tutorial_1/data/
+```
+
+> [!TIP]
+> **How do I go back to the folder right before this one?** <br> 
+> * Use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
+> * And if you just type `cd` at any time, it will take you back to your home page.
+
+### 🍄 **Pro-tips! Did you know...**
+
+_You can type a command in a folder to be executed somewhere else!_
+
+For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
+Imagine you want to move `README.txt` to `tutorial_1` like before, but you are at your home page in your computer. <br>
+No worries! Just give the whole path from the home page, like in the command below:
+
+```bash
+mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
+```
+
+_You can also use `mv` to rename a file!_
+
+Let's say you want to change README.txt to README_tutorial_1.txt <br>
+You just have to enter this command:
+
+```bash
+mv README.txt README_tutorial_1.txt 
+# the first name is the original name of the file, and the second is the new name
+```
+
+🍂 **Move a file** 
+
+Now we'll move our `README.txt` file to the `tutorial_1` folder now, using this command:
+
+```bash
+mv README.txt tutorial_1
+```
