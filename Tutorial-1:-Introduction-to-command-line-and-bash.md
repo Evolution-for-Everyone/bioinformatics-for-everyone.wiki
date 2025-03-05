@@ -1,3 +1,6 @@
+## Learning goals
+
+
 ## 1. Opening the terminal
 
 ➡️ **What is the terminal?**
