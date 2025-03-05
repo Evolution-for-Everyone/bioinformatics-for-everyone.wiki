@@ -220,47 +220,26 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 
 ## **🌺 Installing software**
 
+To end this tutorial, we will install two software packages that will be very important in our future works (and they're good to have overall). Copy and paste the commands below on your terminal to install **Homebrew** and **Git**.
+
 → **Homebrew**: package manager for MacOS
 - We'll follow the instructions on the [this page](https://brew.sh/) to install Homebrew
 - It will make it easier for us to install all sorts of other software and packages!
 
 → **Git**: repository manager
+* Git helps us keep track of the changes we make in our files across time, and it's great for collaborative work.
 
-**For MacOS:** 
+**How to install Git on MacOS:** 
 
 ```bash
 brew install git 
 # This command uses homebrew to install git on your computer
 ```
-**For Linux/Unix:** 
+**How to install Git on Linux/Unix:** 
 ```bash
 sudo apt-get install git-all
 # Linux has a native function called apt-get install 
 # that you can use to get a lot of programs
 ```
-
 > [!NOTE]
 > You can use `git --version` to find out what version of Git you have installed
-
-
-### 🍄 **Pro-tips! Did you know...**
-
-_You can type a command in a folder to be executed somewhere else!_
-
-For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
-Imagine you want to move `README.txt` to `tutorial_1` like before, but you are at your home page in your computer. <br>
-No worries! Just give the whole path from the home page, like in the command below:
-
-```bash
-mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
-```
-
-_You can also use `mv` to rename a file!_
-
-Let's say you want to change README.txt to README_tutorial_1.txt <br>
-You just have to enter this command:
-
-```bash
-mv README.txt README_tutorial_1.txt 
-# the first name is the original name of the file, and the second is the new name
-```
