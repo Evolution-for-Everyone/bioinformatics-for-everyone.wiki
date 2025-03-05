@@ -25,20 +25,20 @@ These DNA sequences are often saved as a text file that can have multiple format
 > ```
 
 ## 2. Downloading genomic sequences
-Throughout our tutorials, we will analyze the coding sequences of the FOXP2 gene, and compare how this gene has evolved between mammals that are capable of vocal learning (like us!) and those that are not. <br>
-We will use the following species:
-* Human (_Homo sapiens_)
-* Chimpanzee (_Pan troglodytes_)
-* Cow (_Bos taurus_)
-* Bottlenose dolphin (_Tursiops truncatus_)
-* Blue whale (_Balenoptera musculus_)
-* Mouse (_Mus musculus_)
-* Dog (_Canis lupus familiaris_)
-* Little brown bat (_Myotis lucifugus_)
-* African elephant (_Loxodonta africana_)
-* Manatee (_Trichechus manatus latirostris_)
+Throughout our tutorials, we will analyze the coding sequences of the **FOXP2 gene**, and investigate how this gene evolved between mammals that are capable of vocal learning (like us!). <br>
+We will download the coding sequences of FOXP2 from the most widely used database of genomic sequences: **[NCBI](https://www.ncbi.nlm.nih.gov/)**. <br>
 
-We will download the coding sequences of FOXP2 for each one of these species from the most widely used database of genomic sequences: **[NCBI](https://www.ncbi.nlm.nih.gov/)**. <br>
+🐞 To download our FOXP2 sequences, we need to know the names of the species and the accession numbers of each sequence. 
+* Human (_Homo sapiens_) | NM_014491.4
+* Chimpanzee (_Pan troglodytes_) | XM_063813769.1
+* Cow (_Bos taurus_) | NM_001205569.3
+* Bottlenose dolphin (_Tursiops truncatus_) | XM_019925131.2
+* Killer whale (_Orcinus orca_) | XM_049715204.1
+* Harbor Seal (_Phoca vitulina_) | XM_032401732.1
+* Dog (_Canis lupus familiaris_) | XM_038439870.1
+* Little brown bat (_Myotis lucifugus_) | XM_023760067.1
+* African elephant (_Loxodonta africana_) | XM_023544567.1
+* Manatee (_Trichechus manatus latirostris_) | XM_004382567.2
 
 ### 🍄 Downloading a set of gene sequences from NCBI
 There are two main ways of downloading gene sequences from NCBI: 
@@ -47,7 +47,7 @@ There are two main ways of downloading gene sequences from NCBI:
 
 We will practice these two ways below:
 
-**🐞 Downloading gene sequences from NCBI Datasets**
+**🐞 Downloading sequences from NCBI Nucleotide**
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
 2. Search for FOXP2 on the search bar
 3. Access the new Orthologs visualizing tool (it's way easier to search!)
@@ -60,11 +60,29 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 
 ![Screenshot 2024-05-22 at 12 50 07 AM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/2e40e2e8-dc9f-487e-85fa-eeebedd158c6)
 
-5. Save the sequence file in a folder on your computer.
-_Suggestion_: create a folder named `tutorial_3` in your Documents, Google Drive (or whatever platform you use to work). 
+5. Save the sequence file in the `tutorial_3` folder on your computer.
+
+6. Rename the file to something specific that makes sense to you, such as: `FOXP2_mammals.fasta`
+
+**🐞 Downloading gene sequences using command-line**
+
+1. Access the lab server (for a reminder, please check this tutorial)
+
+2. Activate the environment where `ncbi_datasets` is installed by running:
+```bash
+source activate ncbi_datasets
+```
+3. On your terminal, run the following command:
+```bash
+datasets download gene accession NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_032401732.1 XM_038439870.1 XM_023760067.1 XM_023544567.1 XM_004382567.2 --include cds
+```
+4. Listing the contents of your folder (`ls`), you will see `ncbi_dataset.zip`. Unzip this file using:
+```bash
+unzip ncbi_dataset.zip
+```
 
 ## 3. Building multi-species alignments
-Once we have extracted the gene sequences from the NCBI database, we need to align them. <br>
+Once we have extracted the gene sequences from NCBI, we need to align them. <br>
 
 > [!IMPORTANT] 
 > But what does aligning mean? <br>
