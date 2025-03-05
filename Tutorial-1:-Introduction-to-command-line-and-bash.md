@@ -74,37 +74,39 @@ This is to indicate which environment you are in - we will see more details abou
 
 ### 🍄 **Moving to a different directory**
 
-🍂 **First, let's find out where we are** (aka our working directory) using `pwd`
+🍂 **First, let's find out where we are** (aka our working directory)
+* Type `pwd` in your prompt, then hit Enter
+* You should see a line of words separated by slashes show up in the next line, similar to the example below:
     
 ```bash
-(base) leticiamagpali@eujenio ~ % pwd
-/Users/leticiamagpali
+(base) letixa@eugenio ~ % pwd   
+/Users/letixa
 ```
     
-In this case, I am in my home directory. I wonder what's inside it?
-We can use `ls` to find out!
+**This line represents the complete pathway to the directory (folder) you are currently in.** <br>
+In my case, I am in my home directory, located at `/Users/letixa`. <br>
+
+**🍂 What files inside my home directory? <br>**
+   _We can use `ls` to find out! <br>_
+* Type `ls` in your prompt, then hit Enter
+* The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
     
 ```bash
-(base) leticiamagpali@eujenio ~ % ls
-Applications/
-Desktop/
-Documents/
-Downloads/
-Google Drive@
-Library/
-Movies/
-Music/
-Pictures/
-Public/
+(base) letixa@eugenio ~ % ls
+Applications            Library                 Public
+Desktop                 Mesquite_Support_Files  Zotero
+Documents               Movies                  src
+Downloads               Music                   zsh-syntax-highlighting
+Google Drive            Pictures
 ```
 
 🍂 **Now let's go to the directory where we would like to store all of our project's files!** <br> 
-I want to go to my Google Drive directory, which is inside my home directory. <br>
-For that, let's use `cd` followed by the folder name: 
+* I want to go to my Google Drive directory, which is inside my home directory. <br>
+* For that, let's use `cd` followed by the folder name: 
     
 ```bash
-(base) leticiamagpali@eujenio ~ % cd Google\ Drive 
-(base) leticiamagpali@eujenio Google Drive %
+(base) letixa@eugenio ~ % cd Google\ Drive 
+(base) letixa@eugenio Google Drive %  
 ```
     
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
