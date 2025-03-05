@@ -1,3 +1,7 @@
+## Learning goals
+* [What are gene trees?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-what-are-gene-trees)
+* [IQtree - a program to estimate phylogenetic trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-iqtree---a-program-to-estimate-phylogenetic-trees)
+
 ## 🌻 What are gene trees?
 
 Gene trees, just like regular phylogenetic trees, represent a hypothesis about the evolution of a particular group of living beings. <br>
@@ -8,14 +12,14 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 📍Similar to gene trees, we can also use a protein alignment to make protein trees, and a codon alignment to make codon trees.
 
-### ✨ IQtree - a program to estimate phylogenetic trees
+## 🌻 IQtree - a program to estimate phylogenetic trees
 
 * One of the most popular and widely used programs to estimate phylogenetic trees is [IQtree](http://www.iqtree.org/). <br>
 * We can use IQtree to estimate gene, protein and codon trees, **that will inform us about the evolution of a sequence alignment and be used as input for evolutionary models.** <br> 
 
 📍IQtree has a web version and a command-line version. Let’s learn how use both, by following the steps below:
 
-## 🌻 Using IQTree web version 
+### 🌻 Using IQTree web version 
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
 2. Read the quick start [IQtree web tutorial ](http://www.iqtree.org/doc/Web-Server-Tutorial)
