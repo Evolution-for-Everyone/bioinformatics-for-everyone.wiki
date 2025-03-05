@@ -100,7 +100,7 @@ scp /path/to/local/file remote_username@10.10.0.2:/path/to/remote/destination/fo
 
 ### 🍄 Transferring files with Filezilla
 
-Filezilla is a software you can download to your computer, that allows you to manually transfer files from the server to your computer using drag and drop and clickable options. This can be very useful when you have a lot of stuff to transfer and you are not feeling like writing code 😁 <br>
+Filezilla is a software you can download to your computer, that allows you to manually transfer files from the server to your computer using drag and drop and clickable options. This can be very useful when you have a lot of stuff to transfer and you are not feeling like writing code. <br>
 Let's get started:
 
 1. Download [Filezilla](https://filezilla-project.org/) by clicking on `Quick download links > Download Filezilla Client` 
@@ -111,6 +111,7 @@ Let's get started:
 
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
-## 4. Making your server life easier
-[IN PROGRESS] 
+## 4. Challenge - transferring your master folder to the server
+Remember the master folder you created on Tutorial 1? Your task now is to transfer it to your server home folder! <br>
+You can use `scp` or Filezilla, whichever one you prefer! <br>
 
