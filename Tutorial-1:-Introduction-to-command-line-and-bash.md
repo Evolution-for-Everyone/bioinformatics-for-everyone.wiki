@@ -101,8 +101,8 @@ Downloads               Music                   zsh-syntax-highlighting
 Google Drive            Pictures
 ```
 
-🍂 **Now let's go to the directory where we will store our tutorial files!** <br> 
-* Choose a folder in your home to organize all files for the Bioinformatics for Everyone tutorials. 
+🍂 **Now let's go to the directory where we want to work!** <br> 
+* Choose a folder in your home to start organizing all files for the Bioinformatics for Everyone tutorials. 
 * Then, navigate to that folder using `cd` followed by the folder name. <br>
 For example, I want to go to my Google Drive directory, which is inside my home directory:
     
