@@ -6,23 +6,34 @@
 * [Pro-tips! Did you know...](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#pro-tips-did-you-know)
 * [Installing software](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#3-installing-software)
 
-## 1. Opening the terminal
+## 🌺 Opening the terminal
 
-➡️ **What is the terminal?**
+🍂 **What is the terminal?**
 - The terminal is a text-based interface where you communicate with your computer by typing commands. 
 - In the Linux/Unix and MacOS sytems, the terminal uses a programming language called **bash**
 - You can use the terminal to do anything you normally do in your computer, like creating and manipulating files and folders, and running programs. 
 
-🍄 **Then what is so special about the terminal?** <br>
-It allows you to run a lot of programs that don't have a graphic interface! (= they don't have an application, a screen and butons etc) 
+> **What's so special about the terminal?** <br>
+> It allows you to run a lot of programs that don't have a graphic interface! 
 
-Locate the **terminal** in the list of apps in your computer and open it! The icon looks like a black box with a `<` and a `-` <br>
-For an example, here's the terminal on my desktop:
+Many programs we use for analysis in evolutionary biology don't have a _graphic interface_ - that means they don't have an app, a screen or clickable icons, and we have to interact with them using only programming language.  
+
+🍂 **What does the terminal look like?**
+
+→ **For MacOS/Linux users**
+* Locate the **terminal** in the list of apps in your computer and open it! 
+* The icon looks like a black box with a `<` and a `-` <br>
+* For an example, here's the terminal on my desktop:
 
 ![Screenshot 2024-05-14 at 8 12 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/361ae623-e9ff-46e3-bc01-7bcf6e01f9c7)
 
+→ **For Windows users**
+* The Windows native terminal does not work with **bash**, so it's not suitable for our needs. 
+* When working with Windows computers, we need to install the Linux system to get access to the terminal. 
+* For that, follow [this written tutorial](https://learn.microsoft.com/en-us/windows/wsl/install), or this [video tutorial](https://www.youtube.com/watch?v=sUsTQTJFmjs&ab_channel=ProgrammingKnowledge)
 
-➡️ **The structure of the terminal**
+
+## 🌺 **The structure of the terminal**
 
 - Every time you open your terminal, you will see the following information at the top left corner:
 
