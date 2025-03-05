@@ -47,7 +47,7 @@ When the status is shown as **Success** in green, it means your results are read
 Then, you can select the white box beside your job and click on `Download selected jobs` at the bottom left.
 
 
-## 🌻 Using IQTree on command-line
+## 🌻 Using IQtree on command-line
 
 1. Access the lab server (see instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
 2. Navigate to the folder where you stored your sequence alignments <br> 
