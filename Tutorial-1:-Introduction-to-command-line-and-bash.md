@@ -47,7 +47,7 @@ For an example, here's the terminal on my desktop:
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
 
 🦋 **Now let's break down the elements of the prompt:**
-* `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings <br>
+* `user_name` and `computer_name` are the names you set up for yourself and your computer <br>
 For example, my user name is `letixa` and my computer name is `eujenio`. You can set them to anything you want! 
     
 * `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
