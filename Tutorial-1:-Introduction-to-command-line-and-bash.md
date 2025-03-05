@@ -143,9 +143,9 @@ We'll move our `README.txt` file to the `tutorial_1` folder now, using this comm
 mv README.txt tutorial_1
 ```
 
-### **Pro-tips! Did you know...**
+### 🍄 **Pro-tips! Did you know...**
 
-🍄 _You can type a command in a folder to be executed somewhere else!_
+_You can type a command in a folder to be executed somewhere else!_
 
 For that, you just need to specify the complete path to the input files (or at least the partial path, relative to where you are) <br>
 Imagine you want to move `README.txt` to `tutorial_1` like before, but you are at your home page in your computer. <br>
@@ -155,7 +155,7 @@ No worries! Just give the whole path from the home page, like in the command bel
 mv /Users/leticiamagpali/Desktop/vocal_learning/sandbox/README.txt /Users/leticiamagpali/Desktop/vocal_learning/sandbox/tutorial_1
 ```
 
-🍄 _You can also use `mv` to rename a file!_
+_You can also use `mv` to rename a file!_
 
 Let's say you want to change README.txt to README_tutorial_1.txt <br>
 You just have to enter this command:
