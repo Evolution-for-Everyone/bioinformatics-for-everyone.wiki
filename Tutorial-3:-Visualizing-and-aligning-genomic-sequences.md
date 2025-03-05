@@ -95,10 +95,10 @@ Once we have extracted the gene sequences from NCBI, we need to align them. <br>
 > Basically, we will line up the similar parts of a sequence across the different species, and this will allow us to compare them. <br>
 > In an alignment, each position (each letter) is considered as descended from a common ancestral sequence.
 
-There are many different software to build multi-species alignments. Here we are going to learn about two very popular ones:[MAFFT](https://mafft.cbrc.jp/alignment/server/) and [PRANK](http://wasabiapp.org/software/prank/#Translated_alignment_and_codon_alignment)
+🍄 There are many different software to build multi-species alignments. Here we are going to learn about two very popular ones: [MAFFT](https://mafft.cbrc.jp/alignment/server/) and [PRANK](http://wasabiapp.org/software/prank/#Translated_alignment_and_codon_alignment)
 
-MAFFT is available online and in command-line version, and we will learn how to use both of them! 
-Then, we will also learn how to use PRANK on command line 😊
+MAFFT is available online and in command-line version, and we will learn how to use both of them! <br>
+Then, we will also learn how to use PRANK on command line.
 
 ### 🍄 Using MAFFT online 
 
@@ -116,38 +116,47 @@ Then, we will also learn how to use PRANK on command line 😊
 
 5. Hit submit!
 
-6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. Hit that button to download the alignment in FASTA format, and save it in your `tutorial 3` folder
+6. Once the alignment is done, you should get a results page with a button at the top that says `FASTA`. <br>
+Hit that button to download the alignment in FASTA format, and **save it in your `tutorial 3` folder with a meaningful name.** 
+* for example, `FOXP2_nuc_aligned_mafft.fasta` 
 
 ***
 
 ### 🍄 Using MAFFT on command line
 
-1. On your computer, use `scp -r` or **Filezilla** to transfer your local Tutorial 3 folder to the server (remote) <br> 
-2. Go on your terminal, and log in on our lab's server
-3. Navigate to your Tutorial 3 folder using `cd`
-4. Activate the conda environment where MAFFT is installed by typing: `source activate mafft` <br>
+1. Go on your terminal, and log in on our lab's server
+2. Navigate to your Tutorial 3 folder using `cd`
+3. Activate the conda environment where MAFFT is installed by entering: 
+```bash 
+source activate mafft
+``` 
 _Very important! Without this, MAFFT won't work!_
-5. Run MAFFT by using this command `mafft --options input > output` <br>
 
-But first, let's break down the command:
+4. Let's run MAFFT! 
+For that, we will build a command with this format: `mafft --options [input] > [output]` <br>
+
+🐞 **Let's break down the command:**
 * `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
 * `input`: the name or path to your unaligned sequence file
 * `output`: the name or path to your output file (i.e., your alignment when it's ready)
 
-Here's an example of a real mafft command - you can copy and paste it, replacing the place holders as usual:
+Here's an example of a real MAFFT command that you can copy and paste to align your sequence: <br>
 ```
-mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_unaligned.fasta > FOXP2_aligned.fasta
+mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_mammals.fasta > FOXP2_nuc_aligned_mafft.fasta
 ```
-Note that you can choose many options at once!
-**And don't forget:** if your input alignment is not inside the folder where you are running MAFFT, you need to pass the path, and not just the alignment's name.
 
-4. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what the options I set up in my MAFFT command above, and what they mean.
+`FOXP2_mammals.fasta` is your **unaligned** sequence downloaded from NCBI. <br>
+`FOXP2_nuc_aligned_mafft.fasta` is the name I chose for my output, but you can choose any name (just make sure it ends with `.fasta`)
 
-5. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
+🍄 _If you want to build your own custom command:_
 
-6. Run your command on the terminal and watch the magic happen!
+5. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what are the options I set up in my MAFFT command above, and what they mean.
 
-***
+6. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
+
+7. Run your command on the terminal and watch the magic happen!
+
+
 
 ### 🍄 Using PRANK on command line
 
