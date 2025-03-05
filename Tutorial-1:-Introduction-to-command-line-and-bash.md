@@ -45,7 +45,7 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
 > [!IMPORTANT]
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
 
-🍄 **Now let's break down the elements of the prompt:**
+🦋 **Now let's break down the elements of the prompt:**
 * `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings <br>
 For example, in my case, my user name is letixa and my computer name is eujenio. You can set them to anything you want 
     
@@ -59,7 +59,7 @@ For example, in my case, my user name is letixa and my computer name is eujenio.
 This is to indicate which environment you are in - we will see more details about that in the future
 
 
-## 2. Using bash in the  terminal
+## 🌺 Using bash in the  terminal
 
 > [!IMPORTANT]
 > ### 🍄 **List of commands**
@@ -73,7 +73,7 @@ This is to indicate which environment you are in - we will see more details abou
 
 ### 🍄 **Moving to a different directory**
 
-➡️ **First, let's find out where we are** (aka our working directory) using `pwd`
+🍂 **First, let's find out where we are** (aka our working directory) using `pwd`
     
 ```bash
 (base) leticiamagpali@eujenio ~ % pwd
@@ -97,7 +97,7 @@ Pictures/
 Public/
 ```
 
-➡️ **Now let's go to the directory where we would like to store all of our project's files!** <br> 
+🍂 **Now let's go to the directory where we would like to store all of our project's files!** <br> 
 I want to go to my Google Drive directory, which is inside my home directory. <br>
 For that, let's use `cd` followed by the folder name: 
     
@@ -108,7 +108,7 @@ For that, let's use `cd` followed by the folder name:
     
 Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`)
 
-➡️ **But what if I want to go to a specific folder inside my Google Drive?** <br>
+🍂 **But what if I want to go to a specific folder inside my Google Drive?** <br>
 For that, I just need to use `cd` along with the complete path to that folder, like this:
 
 ```bash
@@ -118,14 +118,14 @@ cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning
 > **Remember:** you can check if you are in the right folder by looking at the name on the prompt. <br>
 > Mine says ``leticiamagpali@eujenio vocal_learning %``, so I know I'm in the right place!
 
-➡️ **Oh, no! I went too far! How do I go back to the folder right before this one?** <br> 
+🍂 **Oh, no! I went too far! How do I go back to the folder right before this one?** <br> 
 Just use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
 And if you just type `cd` at any time, it will take you back to your home page 😊
 
 
 ### **🍄 Creating and moving directories**
 
-➡️ **Create a sandbox directory**
+🍂 **Create a sandbox directory**
 (a sandbox is a place where we can test everything without compromising our analysis) 
 
 ```bash
@@ -141,7 +141,7 @@ mkdir -p tutorial_1/data/
 # this will create a folder named tutorial_1, and a subfolder named data
 ```
 
-➡️ **Create a file** 
+🍂 **Create a file** 
 
 Let's use the command `nano` to create a README.txt file for your sandbox folder
 
@@ -150,7 +150,7 @@ nano README.txt
 ```
 Write down the content of the file, then use `Ctrl + X` to exit and save the file name
 
-➡️ **Move a file** 
+🍂 **Move a file** 
 
 We'll move our `README.txt` file to the `tutorial_1` folder now, using this command:
 
@@ -180,7 +180,7 @@ mv README.txt README_tutorial_1.txt
 # the first name is the original name of the file, and the second is the new name
 ```
 
-> [!IMPORTANT]
+> [!WARNING]
 > **Got an error after typing a command?** <br>
 > Here's a few things you can check before telling your computer to go to %@#! 
 > * Are you in the right folder? 
@@ -204,13 +204,13 @@ Your folder structure is: `sandbox/tutorial_1/data` <br>
 > ...if you tell the computer the wrong path on the command line it will not understand!
 
 
-## **3. Installing software**
+## **🌺 Installing software**
 
-➡️ **Homebrew**: package manager for MacOS
+→ **Homebrew**: package manager for MacOS
 - We'll follow the instructions on the [this page](https://brew.sh/) to install Homebrew
 - It will make it easier for us to install all sorts of other software and packages!
 
-➡️ **Git**: repository manager
+→ **Git**: repository manager
 
 **For MacOS:** 
 
@@ -225,6 +225,7 @@ sudo apt-get install git-all
 # that you can use to get a lot of programs
 ```
 
-📍 **Note**: you can use `git --version` to find out what version of Git you have installed
+> [!NOTE]
+> You can use `git --version` to find out what version of Git you have installed
 
-## **4. Creating**
+## **🌺 Creating a folder structure for the next tutorials**
