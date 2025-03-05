@@ -1,3 +1,8 @@
+## Learning goals
+* [Server? What is that?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#1-server-what-is-that)
+* [Accessing a server](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#2-accessing-a-server)
+* [Transferring files between the server and your computer] 
+
 ## 1. Server? What is that?
 
 Like many bioinformatics labs, our lab has a cluster server - which is just a collection of computers working together, sitting in a room somewhere (in our case, Joe's office!) and centralizing all the data, information and software for our lab's research projects. 
@@ -58,7 +63,7 @@ It will ask you first to type the current password, then the new one. <br>
 > [!WARNING]
 >None of these passwords will show when you type them, so make sure to just type one time and press enter!
 
-## 3. Transferring files from the server to your computer
+## 3. Transferring files between the server and your computer
 
 * When you are working on server, all the information and files you produce will be stored on the server - not on your personal computer. <br>
 * So anytime you want to look at your results on your computer using your programs, you will need to transfer them from the server first. <br>
