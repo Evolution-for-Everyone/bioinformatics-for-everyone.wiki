@@ -1,9 +1,10 @@
 ## Learning goals
-* [Opening the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#1-opening-the-terminal)
-* [Using bash in the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#2-using-bash-in-the--terminal)
-* [Moving to a different directory](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-moving-to-a-different-directory) 
-* [Creating and moving directories](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-creating-and-moving-directories)
-* [Pro-tips! Did you know...](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#pro-tips-did-you-know)
+* [Opening the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-opening-the-terminal)
+* [The structure of the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-the-structure-of-the-terminal)
+* [Using bash in the terminal](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-using-bash-in-the--terminal)
+* [Moving between different directories](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-moving-between-different-directories) 
+* [Creating directories and files](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-creating-directories-and-files)
+* [Challenge: creating a folder structure](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#-challenge-creating-a-folder-structure)
 * [Installing software](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash#3-installing-software)
 
 ## 🌺 Opening the terminal
@@ -37,12 +38,12 @@ For an example, here's the terminal on my desktop:
 
 ## 🌺 **The structure of the terminal**
 
-- Every time you open your terminal, you will see the following information at the top left corner:
+Every time you open your terminal, you will see the following information at the top left corner:
 
 ``` bash
-    user_name@computer_name directory_name % # if you are using MacOS
+user_name@computer_name directory_name % # if you are using MacOS
     
-    user_name@computer_name:directory_path$ # if you are using Linux/Unix
+user_name@computer_name:directory_path$ # if you are using Linux/Unix
 ```
 > [!IMPORTANT]
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
@@ -172,7 +173,7 @@ nano README.txt
 README.txt
 ```
 
-## **🌺 Challenge: Creating a folder structure for the next tutorials**
+## **🌺 Challenge - creating a folder structure**
 _Every bioinformatician needs to be organized!_ <br>
 On this challenge, we will create folders for each of our tutorials, and some subfolders within them. <br>
 In each step, try to type the command by yourself first, then click on the toggle to check. <br>
