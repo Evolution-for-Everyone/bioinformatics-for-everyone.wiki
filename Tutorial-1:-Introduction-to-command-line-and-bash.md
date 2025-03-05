@@ -151,7 +151,7 @@ You may have other folders in there as well - as long as you see the name of the
 Now go inside our `tutorials_2025` directory by using: 
 
 ```bash
-cd sandbox
+cd tutorials_2025
 ```
 and list what inside of it using `ls. You should get an empty line, because the folder is empty:
 
