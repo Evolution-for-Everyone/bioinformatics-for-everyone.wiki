@@ -22,8 +22,9 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
 
 → **For MacOS/Linux users**
 * Locate the **terminal** in the list of apps in your computer and open it! 
-* The icon looks like a black box with a `<` and a `-` <br>
-* For an example, here's the terminal on my desktop:
+* Or use the search option by pressing the F4 key (which should have an eyeglass 🔍 icon) and then typing `terminal` into the search box 
+* The terminal icon looks like a black box with a `<` and a `-` <br>
+For an example, here's the terminal on my desktop:
 
 ![Screenshot 2024-05-14 at 8 12 07 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/361ae623-e9ff-46e3-bc01-7bcf6e01f9c7)
 
@@ -47,7 +48,7 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
 
 🦋 **Now let's break down the elements of the prompt:**
 * `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings <br>
-For example, in my case, my user name is letixa and my computer name is eujenio. You can set them to anything you want 
+For example, my user name is `letixa` and my computer name is `eujenio`. You can set them to anything you want! 
     
 * `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
    * some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
