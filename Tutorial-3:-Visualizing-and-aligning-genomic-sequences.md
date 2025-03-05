@@ -40,14 +40,13 @@ We will download the coding sequences of FOXP2 from the most widely used databas
 * African elephant (_Loxodonta africana_) | XM_023544567.1
 * Manatee (_Trichechus manatus latirostris_) | XM_004382567.2
 
-### 🍄 Downloading a set of gene sequences from NCBI
-There are two main ways of downloading gene sequences from NCBI: 
+🐞 There are two main ways of downloading gene sequences from NCBI: 
 * using a graphic interface on their website or 
 * the command-line prompt on your terminal. <br>
 
-We will practice these two ways below:
+We will practice both ways!
 
-**🐞 Downloading sequences from NCBI Nucleotide**
+### 🍄 Downloading sequences from NCBI Nucleotide
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
 2. Search for FOXP2 on the search bar
 3. Access the new Orthologs visualizing tool (it's way easier to search!)
@@ -64,7 +63,8 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 
 6. Rename the file to something specific that makes sense to you, such as: `FOXP2_mammals.fasta`
 
-**🐞 Downloading gene sequences using command-line**
+
+### 🍄 Downloading sequences using command-line
 
 1. Access the lab server (for a reminder, please check this tutorial)
 
@@ -72,6 +72,12 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 ```bash
 source activate ncbi_datasets
 ```
+3. Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
+```bash
+(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone$ cd tutorials_2025/tutorial_3/
+(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone/tutorials_2025/tutorial_3$
+```
+
 3. On your terminal, run the following command:
 ```bash
 datasets download gene accession NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_032401732.1 XM_038439870.1 XM_023760067.1 XM_023544567.1 XM_004382567.2 --include cds
