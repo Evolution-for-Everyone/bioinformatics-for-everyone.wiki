@@ -42,17 +42,22 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
     
     user_name@computer_name:directory_path$ # if you are using Linux/Unix
 ```
+For example:
 
-- Now let's break down what each part of that information means:
-    - `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings
-    
-    -  `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
-        -  some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
-        -  when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**
+<img width="596" alt="Screenshot 2025-03-05 at 10 31 56 AM" src="https://github.com/user-attachments/assets/bb6ae195-1ca3-4925-a729-08d1fdf13011" />
 
-    - The `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command
+
+🍄 Now let's break down what each part of that information means:
+* `user_name` and `computer_name` are the names you set up for yourself and your computer in the system settings <br>
+For example, in my case, my user name is letixa and my computer name is eugenio. You can set them to anything you want 
     
-    - What about the `(base)` that shows on my screenshot? This is to indicate which environment you are in - we will see more details about that in the future
+* `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
+   * some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
+   * when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**
+
+* The `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command
+    
+* What about the `(base)` that shows on my screenshot? This is to indicate which environment you are in - we will see more details about that in the future
 
 
 ## 2. Using bash in the  terminal
