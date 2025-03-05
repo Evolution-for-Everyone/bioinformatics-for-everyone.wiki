@@ -1,3 +1,12 @@
+## Learning goals
+* [What do genomic sequences look like on my computer?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#1-what-do-genomic-sequences-look-like-on-my-computer)
+* [Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#2-downloading-genomic-sequences)
+* [Building multispecies alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#3-building-multi-species-alignments)
+* [Using MAFFT online](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-mafft-online)
+* [Using MAFFT on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-mafft-on-command-line)
+* [Using PRANK on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-prank-on-command-line)
+* [Visualizing alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#4-visualizing-alignments)
+
 ## 1. What do genomic sequences look like on my computer?
 
 A genomic sequence could be a gene, a protein or a non-coding element (like a regulatory region) - any sequence that has been extracted from a genome!
