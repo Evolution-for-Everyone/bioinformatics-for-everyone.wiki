@@ -1,5 +1,4 @@
-Opening the terminal
----
+## 1. Opening the terminal
 
 ➡️ **What is the terminal?**
 - The terminal is a text-based interface where you communicate with your computer by typing commands. 
@@ -37,8 +36,8 @@ For an example, here's the terminal on my desktop:
     - What about the `(base)` that shows on my screenshot? This is to indicate which environment you are in - we will see more details about that in the future
 
 
-Using bash in the  terminal
----
+## 2. Using bash in the  terminal
+
 > [!IMPORTANT]
 > ### 🍄 **List of commands**
 >
@@ -49,7 +48,7 @@ Using bash in the  terminal
 > * `mv` Move: move or rename files or directories
 > * `nano`: text editor, for creating and editing text files
 
-### **1. Moving to a different directory**
+### 🍄 **Moving to a different directory**
 
 ➡️ **First, let's find out where we are** (aka our working directory) using `pwd`
     
@@ -100,10 +99,8 @@ cd My\ Drive/PhD_Letícia/research_project/chapter2_genes/vocal_learning
 Just use the option `cd ../` - in this case, `..` literally means "the folder right before this one" <br>
 And if you just type `cd` at any time, it will take you back to your home page 😊
 
----
 
-
-### **2. Creating and moving directories**
+### **🍄 Creating and moving directories**
 
 ➡️ **Create a sandbox directory**
 (a sandbox is a place where we can test everything without compromising our analysis) 
@@ -137,7 +134,6 @@ We'll move our `README.txt` file to the `tutorial_1` folder now, using this comm
 ```bash
 mv README.txt tutorial_1
 ```
---- 
 
 ### **Pro-tips! Did you know...**
 
@@ -184,9 +180,8 @@ Your folder structure is: `sandbox/tutorial_1/data` <br>
 > The same way that, if you click through your computer, you will never find a file on a folder it doesn't belong to... <br>
 > ...if you tell the computer the wrong path on the command line it will not understand!
 
----
 
-### **3. Installing software**
+## **3. Installing software**
 
 ➡️ **Homebrew**: package manager for MacOS
 - We'll follow the instructions on the [this page](https://brew.sh/) to install Homebrew
