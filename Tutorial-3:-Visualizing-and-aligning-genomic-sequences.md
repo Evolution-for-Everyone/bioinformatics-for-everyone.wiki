@@ -44,7 +44,8 @@ We will download the coding sequences of FOXP2 from the most widely used databas
 * using a graphic interface on their website or 
 * the command-line prompt on your terminal. <br>
 
-We will practice both ways!
+We will start nice and easy, with the graphic interface. <br>
+To learn about the command-line version (which is important if you are interested in working with coding sequences), follow tutorial 3.1.
 
 ### 🍄 Downloading sequences from NCBI Nucleotide
 1. Go to the NCBI Nucleotide website: https://www.ncbi.nlm.nih.gov/nucleotide
@@ -63,63 +64,6 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 
 6. Rename the file to something specific that makes sense to you, such as: `FOXP2_mammals.fasta`
 
-### Pause for a deep breath
-
-Brace yourself: take a deep breath, because things will get a little more complicated - but it's nothing you can't master with practice! <br>
-
-Simply put, there's a difference between getting _any data set_ and getting **a good data set you can actually work on**. <br>
-To get a simple data set just for practice and learning, you can absolutely use the steps I described above. <br>
-But to do real life analysis like what you'll learn in tutorial 5, you need a set of coding sequences. And unfortunately, getting it is not that simple because NCBI hasn't built an option for that yet in their platform. <br>
-
-### 🍄 Downloading sequences using command-line
-
-https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/ortholog-get-one-isoform/
-
-1. Access the lab server (for a reminder, please check this tutorial)
-
-2. Activate the environment where `ncbi_datasets` is installed by running:
-```bash
-source activate ncbi_datasets
-```
-3. Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
-```bash
-(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone$ cd tutorials_2025/tutorial_3/
-(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone/tutorials_2025/tutorial_3$
-```
-
-4. 
-```bash
-datasets summary gene accession NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_032401732.1 XM_038439870.1 XM_023760067.1 XM_023544567.1 XM_004382567.2 --report product --as-json-lines > foxp2_orthologs.jsonl
-```
-
-5. 
-```bash
-dataformat tsv gene-product \
---inputfile foxp2_orthologs.jsonl \
---fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
-```
-
-6. 
-```bash
-tail -n +2 transcript_protein.tsv | \
-cut -f1 | \
-sort -u | \
-while read GENE_IDS; do
-	LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \
-	sort -t$'\t' -nr -k7 | \
-	head -n1 | \
-	cut -f4,6 | \
-	tr '\t' '\n'); 
-	printf "$LONGEST\n" >> longest.list; 
-done
-````
-7. 
-```bash
-datasets download gene accession \
---inputfile longest.list \
---fasta-filter-file longest.list \
---filename longest.zip
-```
 
 ## 3. Building multi-species alignments
 Once we have extracted the gene sequences from NCBI, we need to align them. <br>
