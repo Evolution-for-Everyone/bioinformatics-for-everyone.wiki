@@ -73,6 +73,8 @@ But to do real life analysis like what you'll learn in tutorial 5, you need a se
 
 ### 🍄 Downloading sequences using command-line
 
+https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/ortholog-get-one-isoform/
+
 1. Access the lab server (for a reminder, please check this tutorial)
 
 2. Activate the environment where `ncbi_datasets` is installed by running:
