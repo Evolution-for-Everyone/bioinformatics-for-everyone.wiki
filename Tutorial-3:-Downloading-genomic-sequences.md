@@ -69,7 +69,7 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 5. Your downloaded sequence file should have a name like: `FOXP2_refseq_transcript.fasta`. Save it in the `tutorial_3` folder on your computer. 
 
 ---
-### ☀️ Pause for a deep breath
+### 🍄 Pause for a deep breath
 
 Brace yourself: take a deep breath, because things will get a little more complicated - but it's nothing you can't master with practice!
 <img src="https://github.com/user-attachments/assets/7f2c1553-314d-478b-9b30-3ff36d9df453" width="300">
@@ -83,34 +83,32 @@ This is currently the best way to download a set of **coding sequences**, which 
 
 This part of the tutorial was adapted from NCBI's own tutorial: [Get one protein per gene from a set of orthologs](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/ortholog-get-one-isoform/). Feel free to check it out for more details!
 
-1️⃣ Access our lab server, Awarnach (for a reminder, please check Tutorial 2)
+⒈ Access our lab server, Awarnach (for a reminder, please check Tutorial 2)
 
-2️⃣ Activate the environment where `ncbi_datasets` is installed by running:
+⒉ Activate the environment where `ncbi_datasets` is installed by running:
 ```bash
 source activate ncbi_datasets
 ```
-3️⃣ Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
+⒊ Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
 ```bash
 (ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone$ cd tutorials_2025/tutorial_3/
 (ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone/tutorials_2025/tutorial_3$
 ```
 > [!NOTE]
-> **🐛 Pause to explain the next steps🐛** <br>
+> **Pause to explain the next steps** <br>
 > * Because many genes undergo alternative splicing, they have multiple transcript variants (mRNA isoforms). 
 > * They all come from the same gene, but their coding sequences and sizes can be different.
 > * In most comparative genomic studies, we only need one sequence per gene - so it's our job to "choose" the most representative transcript to include in our data set.
 > * The overall convention is to select the longest transcript, which will most likely contain the entire coding sequence of that gene.
 
 🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
-For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️) <br>
+For each step below, just copy and paste the commands on your terminal (_but make sure to read and understand what they are doing_) <br>
 
-<div style="display: block; text-align: center; margin-left: auto; margin-right: auto">
-    <img src="https://i.pinimg.com/originals/5d/4c/97/5d4c979dda3066f16e56bad62efa6367.gif" width="300">
-    <p style="margin-left: 20px;">_This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF._**❤️ YOU GOT THIS!!**</p>
-</div>
+This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF. **YOU GOT THIS!!**
 
+<img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
-4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
+⒋ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
 For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
 The output of this command is a `json` file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
 
@@ -120,7 +118,15 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 --report product --as-json-lines > foxp2_orthologs.jsonl
 ```
 
-5️⃣ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). <br>
+<details>
+
+<summary>🐱 Well done! Click to unlock celebratory cat #1</summary>
+
+<img src="https://i.pinimg.com/originals/61/79/3d/61793d8588130c2ea05abb955326c5d3.gif" width="200">
+
+</details>
+
+⒌ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). <br>
 The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 ```bash
 dataformat tsv gene-product \
@@ -128,7 +134,15 @@ dataformat tsv gene-product \
 --fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
 ```
 
-6️⃣ Now we will use a `bash` script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
+<details>
+
+<summary>🐱 Great work! Click to unlock celebratory cat #2</summary>
+
+<img src="https://i.pinimg.com/originals/e1/c6/82/e1c6829221cf788ca7384af54b9b94ee.gif" width="300">
+
+</details>
+
+⒍ Now we will use a `bash` script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
 _(don't get scared! In front of each line, you will find a comment - starting with `#` explaining what it does)_
 
 ```bash
@@ -156,7 +170,15 @@ while read GENE_IDS; do                  # starts a loop that reads each unique 
 done
 ````
 
-7️⃣ Finally, it's time to download the longest transcripts (AKA your data set)! <br>
+<details>
+
+<summary>🐱 Almost there! Click to unlock celebratory cat #3</summary>
+
+<img src="https://i.pinimg.com/originals/40/45/1e/40451ec95d906f7c739cf21038dca0b6.gif" width="300">
+
+</details>
+
+⒎ Finally, it's time to download the longest transcripts (AKA your data set)! <br>
 The code below will take the list of longest transcripts (longest.list) and search the NCBI database for them! <br>
 The results will come out as a `zip` file called `longest.zip`.
 
@@ -166,4 +188,4 @@ datasets download gene accession \
 --fasta-filter-file longest.list \
 --filename longest.zip
 ```
-8️⃣ Now it's time to look at our downloaded sequences! For that, let's unzip 
+ Now it's time to look at our downloaded sequences! For that, let's unzip 
