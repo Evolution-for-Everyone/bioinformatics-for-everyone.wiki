@@ -1,11 +1,6 @@
 ## Learning goals
 * [What do genomic sequences look like on my computer?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#1-what-do-genomic-sequences-look-like-on-my-computer)
 * [Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#2-downloading-genomic-sequences)
-* [Building multispecies alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#3-building-multi-species-alignments)
-* [Using MAFFT online](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-mafft-online)
-* [Using MAFFT on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-mafft-on-command-line)
-* [Using PRANK on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#-using-prank-on-command-line)
-* [Visualizing alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#4-visualizing-alignments)
 
 ## 1. What do genomic sequences look like on my computer?
 
@@ -110,8 +105,8 @@ This part can be challenging for beginners, so every step you complete you will 
 <img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
 ⒋ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
-For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
-The output of this command is a `json` file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
+For that, we take the accession numbers of our sequences and use them as input in the ncbi_datasets command below. <br> 
+The output of this command is a json file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
 
 ```bash
 datasets summary gene accession \
@@ -127,8 +122,7 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 </details>
 
-⒌ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). <br>
-The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
+⒌ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (symbol), the species (tax-name) and size of the sequence (transcript-length). The output of this command is a tsv file, `transcript_protein.tsv`, that we will use as input in the next command.
 ```bash
 dataformat tsv gene-product \
 --inputfile foxp2_orthologs.jsonl \
@@ -143,18 +137,18 @@ dataformat tsv gene-product \
 
 </details>
 
-⒍ Now we will use a `bash` script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
+⒍ Now we will use a bash script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
 _(don't get scared! In front of each line, you will find a comment - starting with `#` explaining what it does)_
 
 ```bash
-tail -n +2 transcript_protein.tsv | \    # removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
+tail -n +2 transcript_protein.tsv | \    # removes the first line (header) from the file and passes the rest to the next command
 cut -f1 | \                              # extracts the first column from the file, that contains gene IDs
-sort -u | \                              # sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
+sort -u | \                              # sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once
 
 while read GENE_IDS; do                  # starts a loop that reads each unique gene ID one by one into the variable GENE_IDS                                         
 
         LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \ 
-                                         # searches for lines where the first column matches the gene ID. 
+                                         # searches for lines where the first column matches the gene ID 
                                          # -w ensures an exact word match, 
                                          # ^$GENE_IDS ensures it matches at the beginning of the line.
 
@@ -164,7 +158,7 @@ while read GENE_IDS; do                  # starts a loop that reads each unique 
                                       
 	head -n1 | \                     # selects the top row (the transcript with the longest protein sequence)
 	cut -f4,6 | \                    # Extracts column 4 (transcript ID) and column 6 (protein ID)
-	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store.
+	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store
 
 	printf "$LONGEST\n" >> longest.list; 
                                          # Adds (>>) the transcript ID and protein ID of the longest transcript 
@@ -182,7 +176,7 @@ done
 
 ⒎ Finally, it's time to download the longest transcripts (AKA your data set)! <br>
 The code below will take the list of longest transcripts (longest.list) and search the NCBI database for them! <br>
-The results will come out as a `zip` file called `longest.zip`.
+The results will come out as a zip file called `longest.zip`.
 
 ```bash
 datasets download gene accession \
