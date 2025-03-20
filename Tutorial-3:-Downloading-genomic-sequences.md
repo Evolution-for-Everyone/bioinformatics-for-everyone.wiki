@@ -72,6 +72,7 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 ### 🍄 Pause for a deep breath
 
 Brace yourself: take a deep breath, because things will get a little more complicated - but it's nothing you can't master with practice!
+
 <img src="https://github.com/user-attachments/assets/7f2c1553-314d-478b-9b30-3ff36d9df453" width="300">
 
 ---
@@ -150,23 +151,24 @@ tail -n +2 transcript_protein.tsv | \    # removes the first line (header) from 
 cut -f1 | \                              # extracts the first column from the file, that contains gene IDs
 sort -u | \                              # sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
 
+while read GENE_IDS; do                  # starts a loop that reads each unique gene ID one by one into the variable GENE_IDS                                         
 
+        LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \ 
+                                         # searches for lines where the first column matches the gene ID. 
+                                         # -w ensures an exact word match, 
+                                         # ^$GENE_IDS ensures it matches at the beginning of the line.
 
-while read GENE_IDS; do                  # starts a loop that reads each unique gene ID one by one into the variable GENE_IDS
-	LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \ # searches for lines where the first column matches the gene ID. 
-                                                                  # -w ensures an exact word match, 
-                                                                  # ^$GENE_IDS ensures it matches at the beginning of the line.
-
-	sort -t$'\t' -nr -k7 | \          # Sorts the filtered lines numerically (-n), 
-                                          # in descending order (-r), based on column 7 (which shows the protein length!) 
-                                          # -t$'\t' specifies that the separator is a tab (\t)   
+	sort -t$'\t' -nr -k7 | \         # Sorts the filtered lines numerically (-n), 
+                                         # in descending order (-r), based on column 7 (which shows the protein length!) 
+                                         # -t$'\t' specifies that the separator is a tab (\t)   
                                       
-	head -n1 | \                      # selects the top row (the transcript with the longest protein sequence)
-	cut -f4,6 | \                     # Extracts column 4 (transcript ID) and column 6 (protein ID)
-	tr '\t' '\n');                    # Converts the tab-separated values into newline-separated values, making them easier to store.
+	head -n1 | \                     # selects the top row (the transcript with the longest protein sequence)
+	cut -f4,6 | \                    # Extracts column 4 (transcript ID) and column 6 (protein ID)
+	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store.
 
-	printf "$LONGEST\n" >> longest.list; # Adds (>>) the transcript ID and protein ID of the longest transcript 
-                                             # for the current gene to a file called longest.list
+	printf "$LONGEST\n" >> longest.list; 
+                                         # Adds (>>) the transcript ID and protein ID of the longest transcript 
+                                         # for the current gene to a file called longest.list
 done
 ````
 
