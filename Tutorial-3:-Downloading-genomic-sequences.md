@@ -84,13 +84,13 @@ This is currently the best way to download a set of **coding sequences**, which 
 
 This part of the tutorial was adapted from NCBI's own tutorial: [Get one protein per gene from a set of orthologs](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/ortholog-get-one-isoform/). Feel free to check it out for more details!
 
-1. Access our lab server, Awarnach (for a reminder, please check Tutorial 2)
+1️⃣ Access our lab server, Awarnach (for a reminder, please check Tutorial 2)
 
-2. Activate the environment where `ncbi_datasets` is installed by running:
+2️⃣ Activate the environment where `ncbi_datasets` is installed by running:
 ```bash
 source activate ncbi_datasets
 ```
-3. Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
+3️⃣ Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
 ```bash
 (ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone$ cd tutorials_2025/tutorial_3/
 (ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone/tutorials_2025/tutorial_3$
@@ -105,7 +105,7 @@ source activate ncbi_datasets
 🐞 We will now learn **how to download only the largest transcript** of FOXP2 for each species! <br>
 For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️)
 
-4. First, we will recover metadata information (such as sequence size!!) about the FOXP2 sequences we are interested in. <br>
+4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
 For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
 
 ```bash
@@ -116,7 +116,7 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 The output of this command is a `json` file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
 
-5. With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). 
+5️⃣ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). 
 ```bash
 dataformat tsv gene-product \
 --inputfile foxp2_orthologs.jsonl \
@@ -125,7 +125,7 @@ dataformat tsv gene-product \
 
 The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 
-6. Now we will use a `bash` script to locate the largest transcripts. 
+6️⃣ Now we will use a `bash` script to locate the largest transcripts. 
 
 * This one is a little longer, so let's break it down line by line:
      * `tail -n +2 transcript_protein.tsv` removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
@@ -153,7 +153,8 @@ while read GENE_IDS; do
 	printf "$LONGEST\n" >> longest.list; 
 done
 ````
-7. 
+
+7️⃣  
 ```bash
 datasets download gene accession \
 --inputfile longest.list \
