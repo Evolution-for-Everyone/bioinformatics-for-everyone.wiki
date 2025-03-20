@@ -105,7 +105,9 @@ source activate ncbi_datasets
 🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
 For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️) <br>
 
-_This part can be challenging for beginners, so every step you complete you will unlock a celebratory animal GIF ❤️ YOU GOT THIS!!_
+_This part can be challenging for beginners, so every step you complete you will unlock a celebratory animal GIF_ <br>
+**❤️ YOU GOT THIS!!**
+<img src="https://i.pinimg.com/originals/5d/4c/97/5d4c979dda3066f16e56bad62efa6367.gif" width="300">
 
 4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
 For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
