@@ -127,17 +127,18 @@ The output of this command is a `tsv` file, `transcript_protein.tsv`, that we wi
 
 6️⃣ Now we will use a `bash` script to locate the largest transcripts. 
 
-* This one is a little longer, so let's break it down line by line:
-     * `tail -n +2 transcript_protein.tsv` removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
-     * `cut -f1` extracts the first column from the file, that contains gene IDs.
-     * `sort -u` sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
-     * `while read GENE_IDS; do` starts a loop that reads each unique gene ID one by one and stores them into the variable GENE_IDS
+> [!NOTE]
+> * This one is a little longer, so let's break it down line by line:
+>      * `tail -n +2 transcript_protein.tsv` removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
+>      * `cut -f1` extracts the first column from the file, that contains gene IDs.
+>      * `sort -u` sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
+>      * `while read GENE_IDS; do` starts a loop that reads each unique gene ID one by one and stores them into the variable GENE_IDS
 
-* Now everything that's between `while` and `done` is a code to find the longest transcript for each gene:
-     * `grep -w "^$GENE_IDS" transcript_protein.tsv` searches for lines where the first column matches the gene ID
-         * `-w` ensures an exact word match,
-         * `^$GENE_IDS` ensures it matches at the beginning of the line.
-     * 
+> * Now everything that's between `while` and `done` is a code to find the longest transcript for each gene:
+>      * `grep -w "^$GENE_IDS" transcript_protein.tsv` searches for lines where the first column matches the gene ID
+>          * `-w` ensures an exact word match,
+>          * `^$GENE_IDS` ensures it matches at the beginning of the line.
+>      * `sort -t$'\t' -nr -k7`
 
 
 ```bash
