@@ -125,33 +125,26 @@ dataformat tsv gene-product \
 
 The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 
-6️⃣ Now we will use a `bash` script to locate the largest transcripts. 
-
-> [!NOTE]
-> * This one is a little longer, so let's break it down line by line:
->      * `tail -n +2 transcript_protein.tsv` removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
->      * `cut -f1` extracts the first column from the file, that contains gene IDs.
->      * `sort -u` sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
->      * `while read GENE_IDS; do` starts a loop that reads each unique gene ID one by one and stores them into the variable GENE_IDS
-
-> * Now everything that's between `while` and `done` is a code to find the longest transcript for each gene:
->      * `grep -w "^$GENE_IDS" transcript_protein.tsv` searches for lines where the first column matches the gene ID
->          * `-w` ensures an exact word match,
->          * `^$GENE_IDS` ensures it matches at the beginning of the line.
->      * `sort -t$'\t' -nr -k7`
-
+6️⃣ Now we will use a `bash` script to locate the largest transcripts and save their accession numbers (don't get scared! There's an explanation of the code below:)
 
 ```bash
-tail -n +2 transcript_protein.tsv | \
-cut -f1 | \
-sort -u | \
-while read GENE_IDS; do
-	LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \
-	sort -t$'\t' -nr -k7 | \
-	head -n1 | \
-	cut -f4,6 | \
-	tr '\t' '\n'); 
-	printf "$LONGEST\n" >> longest.list; 
+tail -n +2 transcript_protein.tsv | \    # removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
+cut -f1 | \                              # extracts the first column from the file, that contains gene IDs
+sort -u | \                              # sorts the gene IDs alphabetically and removes duplicates, so each gene ID appears only once.
+
+
+
+while read GENE_IDS; do                  # starts a loop that reads each unique gene ID one by one into the variable GENE_IDS
+	LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \ # searches for lines where the first column matches the gene ID. 
+                                                                  # -w ensures an exact word match, 
+                                                                  # ^$GENE_IDS ensures it matches at the beginning of the line.
+	sort -t$'\t' -nr -k7 | \         # Sorts the filtered lines numerically (-n), 
+                                         # in descending order (-r), based on column 7 (which shows the protein length!) 
+                                         # -t$'\t' specifies that the separator is a tab (\t)                                       
+	head -n1 | \                     # selects the top row (the transcript with the longest protein sequence)
+	cut -f4,6 | \                    # Extracts column 4 (transcript ID) and column 6 (protein ID)
+	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store.
+	printf "$LONGEST\n" >> longest.list; # Adds (>>) the transcript ID and protein ID of the longest transcript for the current gene to a file called longest.list.
 done
 ````
 
