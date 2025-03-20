@@ -72,6 +72,7 @@ Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene
 ### ☀️ Pause for a deep breath
 
 Brace yourself: take a deep breath, because things will get a little more complicated - but it's nothing you can't master with practice!
+
 <img src="https://github.com/user-attachments/assets/7f2c1553-314d-478b-9b30-3ff36d9df453" width="300">
 
 ---
