@@ -103,7 +103,9 @@ source activate ncbi_datasets
 > * The overall convention is to select the longest transcript, which will most likely contain the entire coding sequence of that gene.
 
 🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
-For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️)
+For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️) <br>
+
+_This part can be challenging for beginners, so every step you complete you will unlock a celebratory animal GIF ❤️ YOU GOT THIS!!_
 
 4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
 For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
@@ -138,13 +140,13 @@ while read GENE_IDS; do                  # starts a loop that reads each unique 
                                                                   # -w ensures an exact word match, 
                                                                   # ^$GENE_IDS ensures it matches at the beginning of the line.
 
-	sort -t$'\t' -nr -k7 | \         # Sorts the filtered lines numerically (-n), 
-                                         # in descending order (-r), based on column 7 (which shows the protein length!) 
-                                         # -t$'\t' specifies that the separator is a tab (\t)   
+	sort -t$'\t' -nr -k7 | \          # Sorts the filtered lines numerically (-n), 
+                                          # in descending order (-r), based on column 7 (which shows the protein length!) 
+                                          # -t$'\t' specifies that the separator is a tab (\t)   
                                       
-	head -n1 | \                     # selects the top row (the transcript with the longest protein sequence)
-	cut -f4,6 | \                    # Extracts column 4 (transcript ID) and column 6 (protein ID)
-	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store.
+	head -n1 | \                      # selects the top row (the transcript with the longest protein sequence)
+	cut -f4,6 | \                     # Extracts column 4 (transcript ID) and column 6 (protein ID)
+	tr '\t' '\n');                    # Converts the tab-separated values into newline-separated values, making them easier to store.
 
 	printf "$LONGEST\n" >> longest.list; # Adds (>>) the transcript ID and protein ID of the longest transcript 
                                              # for the current gene to a file called longest.list
