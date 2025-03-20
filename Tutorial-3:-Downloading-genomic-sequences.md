@@ -100,9 +100,9 @@ source activate ncbi_datasets
 > * Because many genes undergo alternative splicing, they have multiple transcript variants (mRNA isoforms). 
 > * They all come from the same gene, but their coding sequences and sizes can be different.
 > * In most comparative genomic studies, we only need one sequence per gene - so it's our job to "choose" the most representative transcript to include in our data set.
-> * The overall convention is to select the largest transcript, which will most likely contain the entire coding sequence of that gene.
+> * The overall convention is to select the longest transcript, which will most likely contain the entire coding sequence of that gene.
 
-🐞 We will now learn **how to download only the largest transcript** of FOXP2 for each species! <br>
+🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
 For each step below, just copy and paste the commands on your terminal (‼️ but make sure to read and understand what they are doing ‼️)
 
 4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
@@ -125,7 +125,8 @@ dataformat tsv gene-product \
 
 The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 
-6️⃣ Now we will use a `bash` script to locate the largest transcripts and save their accession numbers (don't get scared! There's an explanation of the code below:)
+6️⃣ Now we will use a `bash` script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
+_(don't get scared! In front of each line, you will find a comment - starting with `#` explaining what it does)_
 
 ```bash
 tail -n +2 transcript_protein.tsv | \    # removes the first line (header) from the file `transcript_protein.tsv` and passes the rest to the next command.
@@ -138,20 +139,28 @@ while read GENE_IDS; do                  # starts a loop that reads each unique 
 	LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \ # searches for lines where the first column matches the gene ID. 
                                                                   # -w ensures an exact word match, 
                                                                   # ^$GENE_IDS ensures it matches at the beginning of the line.
+
 	sort -t$'\t' -nr -k7 | \         # Sorts the filtered lines numerically (-n), 
                                          # in descending order (-r), based on column 7 (which shows the protein length!) 
-                                         # -t$'\t' specifies that the separator is a tab (\t)                                       
+                                         # -t$'\t' specifies that the separator is a tab (\t)   
+                                      
 	head -n1 | \                     # selects the top row (the transcript with the longest protein sequence)
 	cut -f4,6 | \                    # Extracts column 4 (transcript ID) and column 6 (protein ID)
 	tr '\t' '\n');                   # Converts the tab-separated values into newline-separated values, making them easier to store.
-	printf "$LONGEST\n" >> longest.list; # Adds (>>) the transcript ID and protein ID of the longest transcript for the current gene to a file called longest.list.
+
+	printf "$LONGEST\n" >> longest.list; # Adds (>>) the transcript ID and protein ID of the longest transcript 
+                                             # for the current gene to a file called longest.list
 done
 ````
 
-7️⃣  
+7️⃣ Finally, it's time to download the longest transcripts (AKA your data set)! <br>
+The code below will take the list of longest transcripts (longest.list) and search the NCBI database for them! <br>
+The results will come out as a `zip` file called `longest.zip`.
+
 ```bash
 datasets download gene accession \
 --inputfile longest.list \
 --fasta-filter-file longest.list \
 --filename longest.zip
 ```
+8️⃣ Now it's time to look at our downloaded sequences! For that, let's unzip 
