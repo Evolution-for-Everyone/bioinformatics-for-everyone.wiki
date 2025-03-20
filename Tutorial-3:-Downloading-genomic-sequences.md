@@ -107,6 +107,7 @@ For each step below, just copy and paste the commands on your terminal (‼️ b
 
 4️⃣ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
 For that, we take the accession numbers of our sequences and use them as input in the `ncbi_datasets` command below. <br> 
+The output of this command is a `json` file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
 
 ```bash
 datasets summary gene accession \
@@ -114,16 +115,13 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 --report product --as-json-lines > foxp2_orthologs.jsonl
 ```
 
-The output of this command is a `json` file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
-
-5️⃣ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). 
+5️⃣ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (`symbol`), the species (`tax-name`) and size of the sequence (`transcript-length`). <br>
+The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 ```bash
 dataformat tsv gene-product \
 --inputfile foxp2_orthologs.jsonl \
 --fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
 ```
-
-The output of this command is a `tsv` file, `transcript_protein.tsv`, that we will use as input in the next command.
 
 6️⃣ Now we will use a `bash` script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
 _(don't get scared! In front of each line, you will find a comment - starting with `#` explaining what it does)_
