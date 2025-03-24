@@ -197,6 +197,11 @@ README - BIOINFORMATICS TUTORIALS 2025
 ```
 The only thing written on your file is the title - so that's what the terminal will show!
 
+>[!NOTE]
+> To take this lesson further, try writing the content of your README file! \
+> Use the same steps detailed above to open the `nano` file editor, then type down what you want and save the file. \
+> For more information on how to write a README file, check this webpage: https://www.makeareadme.com/
+
 ***
 
 ### 🍄 Changing and moving files
