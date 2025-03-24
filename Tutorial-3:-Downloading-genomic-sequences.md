@@ -22,7 +22,7 @@ These DNA sequences are often saved as a text file that can have multiple format
 ## 2. Downloading genomic sequences
 
 In our tutorials, we will analyze the coding sequences of the **FOXP2 gene**. 
-* Our goal is to investigate how FOXP2 evolved between mammals that are capable of vocal learning (like us!). 
+* Our goal is to investigate how FOXP2 evolved in mammals that are capable of vocal learning (like us!). 
 * For that, first we need to obtain **our data set**: a collection of FOXP2 sequences for different mammal species. 
 * We will download these sequences from **[NCBI](https://www.ncbi.nlm.nih.gov/)**, one of the most widely used genomic databases.
 
