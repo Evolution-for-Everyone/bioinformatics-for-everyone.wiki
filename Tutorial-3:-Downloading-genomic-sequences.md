@@ -54,9 +54,9 @@ Then, we will learn about the command-line version, which is **essential** if yo
 3. Access the new **Orthologs** visualizing tool (it's way easier to search!)
 <img src="https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/91b11fcc-f0e5-454f-961b-c78467fcb74b" width="800">
  
-4. Use the option **Search the Taxonomy Tree** to filter for the group you are interested in (in this case, Placental mammals should work). <br>
-Then, select the species you want to download by clicking on the empty white box beside their names. <br>
-Finally, click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene` to get a FASTA file containing all your sequences of interest.
+4. Use the option **Search the Taxonomy Tree** to filter for the group you are interested in (in this case, Placental mammals should work).
+* select the species you want to download by clicking on the empty white box beside their names. <br>
+* click on `Download > RefSeq Transcripts (FASTA) > One sequence per gene` to get a FASTA file containing all your sequences of interest.
 
 <img src="https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/2e40e2e8-dc9f-487e-85fa-eeebedd158c6" width="800">
 
