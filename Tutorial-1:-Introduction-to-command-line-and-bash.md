@@ -9,32 +9,34 @@
 
 ## 1. Opening the terminal
 
-🍄 **What is the terminal?**
-- The terminal is a text-based interface where you communicate with your computer by typing commands. 
-- In Linux/Unix and MacOS systems, the terminal uses a programming language called **bash**.
-- You can use the terminal to do anything you normally do in your computer! (for example, running programs, creating, editing and accessing files and folders)
+🍄 **What is the terminal?**\
+The terminal is a text-based interface where you communicate with your computer by typing commands. \
+In Linux and MacOS systems, the terminal uses a programming language called **bash**. \
+You can use the terminal to do anything you normally do in your computer! (for example, running programs, creating, editing and accessing files and folders.)
 
-> **What's so special about the terminal?** <br>
+> [!TIP]
+> _What's so special about the terminal?_ \
 > It allows you to run a lot of programs that don't have a graphic interface! 
 
 Many programs we use for analysis in evolutionary biology don't have a _graphic interface_ - that means they don't have an app, a screen or clickable icons, and we have to interact with them using only programming language.  
 
-🍄 **What does the terminal look like?**
+🍄 **Where do I find the terminal?**\
+The terminal looks just like another app on your computer - but it will change slightly depending on the operating system you are on (Linux, MacOS or Windows). Follow the instructions below according to your system:
 
 → **For MacOS/Linux users**
-* Locate the **terminal** in the list of apps in your computer and open it! 
-* Or use the search option by pressing the F4 key (which should have an eyeglass 🔍 icon) and then typing `terminal` into the search box 
-* The terminal icon looks like a black box with a `<` and a `-` <br>
-For an example, here's the terminal on my desktop:
-
-![BA9A72A1-630D-42B8-976A-2B3839DDCEFA_1_201_a (6)](https://github.com/user-attachments/assets/d2915b87-28f6-4d86-a832-48a271a52f2a)
-
+* You can locate the **terminal** in the list of apps in your computer, 
+* or using the search option by pressing the F4 key (which should have an eyeglass 🔍 icon) and then typing `terminal` into the search box. 
+* The terminal icon looks like a black box with a `<` and a `-`, like this:
+<img src="https://github.com/user-attachments/assets/8c8aa650-9fb9-4275-a871-a96ea0fa190a" width="200">
 
 → **For Windows users**
 * The Windows native terminal does not work with **bash**, so it's not suitable for our needs. 
 * When working with Windows computers, we need to install the Linux system to get access to the terminal. 
 * For that, follow [this written tutorial](https://learn.microsoft.com/en-us/windows/wsl/install), or this [video tutorial](https://www.youtube.com/watch?v=sUsTQTJFmjs&ab_channel=ProgrammingKnowledge)
 
+🐞 Once you have located the terminal on your computer, go ahead and open it! It should look like a black window with some text at the top, like this:
+
+![Screenshot 2025-03-21 at 5 02 34 PM](https://github.com/user-attachments/assets/d1ca03b0-288d-47b1-879f-471da901e82b)
 
 ## 2. The structure of the terminal
 
@@ -45,21 +47,22 @@ user_name@computer_name directory_name % # if you are using MacOS
     
 user_name@computer_name:directory_path$ # if you are using Linux/Unix
 ```
-> [!IMPORTANT]
+> [!TIP]
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
 
 🍄 **Now let's break down the elements of the prompt:**
-* `user_name` and `computer_name` are the names you set up for yourself and your computer <br>
-For example, my user name is `letixa` and my computer name is `eujenio`. You can set them to anything you want! 
-    
-* `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
-   * some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
-   * when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**
 
-* The `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command
+1️⃣ `user_name` and `computer_name` are the names you set up for yourself and your computer \
+For example, my user name is letixa and my computer name is eujenio. You can set them to anything you want! 
     
-* What about the `(base)` that shows on my screenshot? <br>
-This is to indicate which environment you are in - we will see more details about that in the future
+2️⃣ `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
+* some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
+* when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**.
+
+3️⃣ `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command.
+    
+_What about the `(base)` that shows on my screenshot?_ \
+This is to indicate which environment you are in - we will see more details about that in the future.
 
 
 ## 3. Using bash in the  terminal
