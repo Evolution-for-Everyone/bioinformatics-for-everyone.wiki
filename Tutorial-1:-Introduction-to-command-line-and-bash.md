@@ -24,7 +24,7 @@ Many programs we use for analysis in evolutionary biology don't have a _graphic 
 The terminal looks just like another app on your computer - but it will change slightly depending on the operating system you are on (Linux, MacOS or Windows). Follow the instructions below according to your system:
 
 → **For MacOS/Linux users**
-* You can locate the **terminal** in the list of apps in your computer, 
+* You can locate the **terminal** in the list of apps (launchpad) of your computer, 
 * or using the search option by pressing the F4 key (which should have an eyeglass 🔍 icon) and then typing `terminal` into the search box. 
 * The terminal icon looks like a black box with a `<` and a `-`, like this:
 <img src="https://github.com/user-attachments/assets/8c8aa650-9fb9-4275-a871-a96ea0fa190a" width="200">
