@@ -170,22 +170,56 @@ and list what inside of it using `ls`. You should get an empty line, because the
 (base) letixa@eugenio tutorials_2025 % 
 ```
 
-**🐞 Create a README file** 
-
-Next, let's use the command `nano` to create a README.txt file inside your master folder
+**🐞 Create a README file** \
+Next, let's use the command `nano` to create a README.txt file inside your master folder:
 
 ```bash
 nano README.txt
 ```
-Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
-Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name. <br>
+As soon as you enter this command, you should see an *empty black screen*. It's all good! This is how an empty document looks on your terminal. You can type anything on it and it will be saved as a text file! So let's do it:
+
+* Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
+* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name. <br>
+
 Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
 README.txt
 ```
 
-## 4. Challenge - creating a folder structure
+**🐞 What if I want to see what's written on my file?** \
+To take a look at any text file, we can use the command `cat`, followed by the file name. \
+Type `cat README.txt` on your terminal and hit `Enter`. The terminal will display the content of your file, like this:
+
+```bash
+(base) letixa@eugenio tutorials_2025 % cat README.txt 
+README - BIOINFORMATICS TUTORIALS 2025
+```
+The only thing written on your file is the title - so that's what the terminal will show!
+
+### 🍄 Changing and moving files
+
+_Can I change the name and location of a file?_ \
+Yes you can! The `mv` command allows you to do both. Let's check it out:
+
+** 🐞 Renaming a file:** \
+Let's assume you wanted to change the name of your README file to `README_tutorials.txt`, to make it more specific. You can do that by entering `mv` followed by the old name, then the new name, like this:
+
+```bash
+mv README.txt README_tutorials.txt
+```
+And, to check if the command worked, let's use `ls`: 
+
+```bash
+(base) letixa@eugenio tutorials_2025 % ls
+README_tutorials.txt
+```
+Looks good!
+
+** 🐞 Moving a file:**
+
+
+## 4. Challenge: creating a folder structure
 _Every bioinformatician needs to be organized!_ <br>
 On this challenge, we will create folders for each of our tutorials, and some subfolders within them. <br>
 In each step, try to type the command by yourself first, then click on the toggle to check. <br>
