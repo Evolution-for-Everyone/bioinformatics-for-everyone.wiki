@@ -133,7 +133,7 @@ In this example, I went to the directory `work`, which is inside `Documents`. If
 cd: no such file or directory: work
 ```
 
-In this error, the computer is saying "there's nothing called work here". Because you are typing the command from your home, and your work directory is not directly inside home (it is inside home > Documents).
+In this error, the computer is saying "there's nothing called work here". Because you are typing the command from your home, and your work directory is not inside home (it is inside home > Documents).
 
 > [!TIP]
 > **And here we get to an important terminal lesson: <br>**
