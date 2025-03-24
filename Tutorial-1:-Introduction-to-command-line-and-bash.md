@@ -173,7 +173,7 @@ and list what inside of it using `ls`. You should get an empty line, because the
 ```
 
 **🐞 Create a README file** \
-Next, let's use the command `nano` to create a README.txt file inside your master folder:
+Next, let's use the command `nano` to create a `README.txt` file inside your master folder:
 
 ```bash
 nano README.txt
