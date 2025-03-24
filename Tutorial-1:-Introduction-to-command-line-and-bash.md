@@ -179,13 +179,15 @@ nano README.txt
 As soon as you enter this command, you should see an *empty black screen*. It's all good! This is how an empty document looks on your terminal. You can type anything on it and it will be saved as a text file! So let's do it:
 
 * Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
-* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file name. <br>
+* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file. <br>
 
 Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
 README.txt
 ```
+You can come back to re-edit this file at any time, by entering `nano README.txt`, typing new lines below the title and then saving the document. \
+To learn more about the `nano` command and how to use it, check out this [video tutorial](https://www.youtube.com/watch?v=g2PU--TctAM&ab_channel=SavvyNik)!
 
 **🐞 What if I want to see what's written on my file?** \
 To take a look at any text file, we can use the command `cat`, followed by the file name. \
@@ -199,7 +201,6 @@ The only thing written on your file is the title - so that's what the terminal w
 
 >[!NOTE]
 > To take this lesson further, try writing the content of your README file! \
-> Use the same steps detailed above to open the `nano` file editor, then type down what you want and save the file. \
 > For more information on how to write a README file, check this webpage: https://www.makeareadme.com/
 
 ***
