@@ -140,6 +140,7 @@ In this error, the computer is saying "there's nothing called work here". Becaus
 > * if the file or folder targeted by your command is located where you are, you can just type `[command] [space] [name of file/folder]`
 > * **however**, if your target is in a different location, your command needs to inform the path to that file or folder, so you should type `[command] [space] [path to file/folder]`. We will see many examples of this later!
 
+***
 
 ### **🍄 Creating directories and files**
 
@@ -195,6 +196,8 @@ Type `cat README.txt` on your terminal and hit `Enter`. The terminal will displa
 README - BIOINFORMATICS TUTORIALS 2025
 ```
 The only thing written on your file is the title - so that's what the terminal will show!
+
+***
 
 ### 🍄 Changing and moving files
 
