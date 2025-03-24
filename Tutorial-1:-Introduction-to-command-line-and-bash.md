@@ -286,7 +286,8 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 > Here's a few things you can check before telling your computer to go to %@#! 
 > * Are you in the right folder? 
 > * Did you type the right pathways for the input options?
-> * Did you spell everything right? No typos? \
+> * Did you spell everything right? No typos?
+> 
 > **Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
 
 ## 5. Installing software
@@ -313,4 +314,4 @@ sudo apt-get install git-all
 # that you can use to get a lot of programs
 ```
 > [!NOTE]
-> You can use `git --version` to find out what version of Git you have installed
+> You can use `git --version` to find out what version of Git you have installed.
