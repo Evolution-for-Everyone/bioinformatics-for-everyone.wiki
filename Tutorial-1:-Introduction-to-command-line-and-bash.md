@@ -124,7 +124,7 @@ You need to use `cd` along with _the complete path to that folder starting from 
 (base) letixa@eugenio ~ % cd Documents/work
 (base) letixa@eugenio work % 
 ```
-In this example, I went to the directory _work_, which is inside _Documents_. If I had just used `cd work`, I would get an error like this:
+In this example, I went to the directory `work`, which is inside `Documents`. If I had just used `cd work`, I would get an error like this:
 
 ```bash
 (base) letixa@eugenio ~ % cd work
