@@ -105,7 +105,7 @@ For each step below, just copy and paste the commands on your terminal (_but mak
 
 ⒋ We will use the `datasets summary` command to recover metadata about the FOXP2 sequences we are interested in. \
 We will use the accession numbers of our 10 sequences (from the beginning of the tutorial) as input. \ 
-This command prints out a data report that we will save as a json file, `foxp2_orthologs.jsonl`.
+This command prints out a data report in the json-lines format: `foxp2_orthologs.jsonl`.
 
 ```bash
 datasets summary gene accession \
@@ -129,9 +129,10 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 </details>
 
-⒌ With this command, we will make a table showing all the relevant information about our sequences, including gene name (symbol), the species (tax-name) and size of the sequence (transcript-length). The output of this command is a tsv file, `transcript_protein.tsv`, that we will use as input in the next command.
+⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. Note that the `--fields` option is specifying all the information we want for the table.
+
 ```bash
-dataformat tsv gene-product \
+dataformat tsv gene-product \ 
 --inputfile foxp2_orthologs.jsonl \
 --fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
 ```
