@@ -181,7 +181,7 @@ nano README.txt
 As soon as you enter this command, you should see an *empty black screen*. It's all good! This is how an empty document looks on your terminal. You can type anything on it and it will be saved as a text file! So let's do it:
 
 * Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
-* Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file. <br>
+* Then use `Ctrl + X`, followed by Y and Enter to exit and save the file. <br>
 
 Now, let's enter `ls` to see what's inside your `tutorials_2025` folder. You should see a result like this:
 ```bash
@@ -193,7 +193,7 @@ To learn more about the `nano` command and how to use it, check out this [video 
 
 **🐞 What if I want to see what's written on my file?** \
 To take a look at any text file, we can use the command `cat`, followed by the file name. \
-Type `cat README.txt` on your terminal and hit `Enter`. The terminal will display the content of your file, like this:
+Type `cat README.txt` on your terminal and hit Enter. The terminal will display the content of your file, like this:
 
 ```bash
 (base) letixa@eugenio tutorials_2025 % cat README.txt 
