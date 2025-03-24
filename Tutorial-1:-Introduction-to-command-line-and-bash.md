@@ -243,7 +243,7 @@ Success!
 
 ## 4. Challenge: creating a folder structure
 _Every bioinformatician needs to be organized!_ <br>
-On this challenge, we will create folders for each of our tutorials, and some subfolders within them. <br>
+For this challenge, we will create folders and subfolders for each of our tutorials. <br>
 In each step, try to type the command by yourself first, then click on the toggle to check. <br>
 (Before starting, make sure you are inside the `tutorials_2025` folder)
 
