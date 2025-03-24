@@ -183,7 +183,7 @@ As soon as you enter this command, you should see an *empty black screen*. It's 
 * Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
 * Then use `Ctrl + X`, followed by `Y` and `Enter` to exit and save the file. <br>
 
-Now, let's enter `ls` to see what's inside your sandbox folder. You should see a result like this:
+Now, let's enter `ls` to see what's inside your `tutorials_2025` folder. You should see a result like this:
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
 README.txt
