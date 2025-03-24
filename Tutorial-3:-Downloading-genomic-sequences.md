@@ -84,10 +84,9 @@ This part of the tutorial was adapted from NCBI's own tutorial: [Get one protein
 ```bash
 source activate ncbi_datasets
 ```
-⒊ Navigate to your `tutorial_3` folder using `cd` followed the pathway to the folder, like this:
+⒊ Navigate to your `tutorial_3` folder using `cd` followed by the pathway to the folder:
 ```bash
-(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone$ cd tutorials_2025/tutorial_3/
-(ncbi_datasets) leticiamagpali@awarnach:~/bioinfo4everyone/tutorials_2025/tutorial_3$
+cd tutorials_2025/tutorial_3/
 ```
 > [!NOTE]
 > **Pause to explain the next steps** <br>
