@@ -98,7 +98,8 @@ cd tutorials_2025/tutorial_3/
 🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
 For each step below, just copy and paste the commands on your terminal (_but make sure to read and understand what they are doing_) <br>
 
-This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF. **YOU GOT THIS!!**
+🐛 This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF. \
+**YOU GOT THIS!!**
 
 <img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
