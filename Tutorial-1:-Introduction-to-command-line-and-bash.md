@@ -243,8 +243,8 @@ Success!
 
 ## 4. Challenge: creating a folder structure
 _Every bioinformatician needs to be organized!_ <br>
-For this challenge, we will create folders and subfolders for each of our tutorials. <br>
-In each step, try to type the command by yourself first, then click on the toggle to check. <br>
+In this challenge, we will create folders to store data, notes and exercises for our tutorials. <br>
+Try to type the command by yourself first, then click on the toggle to check. <br>
 (Before starting, make sure you are inside the `tutorials_2025` folder)
 
 🐞 Create a directory named `sandbox` <br>
@@ -259,7 +259,7 @@ A sandbox is a place where we can test everything without compromising our analy
  ```
 </details>
 
-🐞 Create one directory for each of our tutorials you would like to run. <br>
+🐞 Create one directory for each tutorial. <br>
 Suggestion of name: `tutorial_1`, `tutorial_2`, etc (always use `_` instead of spaces, because spaces don't go well in the terminal)
 
 <details>
@@ -267,7 +267,7 @@ Suggestion of name: `tutorial_1`, `tutorial_2`, etc (always use `_` instead of s
 <summary>Click to check command</summary>
 
 There's two ways you can do this:
-* typing mkdir [folder name] individually for each folder, or 
+* using mkdir individually for each folder, or 
 * creating all folders at once:
 ```bash
    mkdir tutorial_1 tutorial_2 tutorial_3 tutorial_4 tutorial_5 tutorial_6
@@ -286,7 +286,7 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 > Here's a few things you can check before telling your computer to go to %@#! 
 > * Are you in the right folder? 
 > * Did you type the right pathways for the input options?
-> * Did you spell everything right? No typos?
+> * Did you spell everything right? No typos? \
 > **Remember**: Computers are really dumb! You have to tell them exactly what you want. <br>
 
 ## 5. Installing software
