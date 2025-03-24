@@ -43,23 +43,24 @@ The terminal looks just like another app on your computer - but it will change s
 Every time you open your terminal, you will see the following information at the top left corner:
 
 ``` bash
-user_name@computer_name directory_name % # if you are using MacOS
+user@computer directory % # if you are using MacOS
     
-user_name@computer_name:directory_path$ # if you are using Linux/Unix
+user@computer:directory$ # if you are using Linux/Unix
 ```
 > [!TIP]
 > This line is called the **prompt**, and it means the computer is ready to accept a command from you - in other words, it's _prompting_ you.
 
 🍄 **Now let's break down the elements of the prompt:**
 
-1️⃣ `user_name` and `computer_name` are the names you set up for yourself and your computer \
-For example, my user name is letixa and my computer name is eujenio. You can set them to anything you want! 
+1️⃣ `user` and `computer` are the names you set up for yourself and your computer \
+For example, <ins>my user name is letixa and my computer name is eujenio</ins>. You can set them to anything you want! 
     
-2️⃣ `directory_name` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
+2️⃣ `directory` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
 * some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
 * when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**.
 
-3️⃣ `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command.
+3️⃣ `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command. \
+When you see this symbol, it means it's ok to type stuff on the terminal!
     
 _What about the `(base)` that shows on my screenshot?_ \
 This is to indicate which environment you are in - we will see more details about that in the future.
@@ -70,7 +71,7 @@ This is to indicate which environment you are in - we will see more details abou
 > [!IMPORTANT]
 > ### **List of commands**
 >
-> * `pwd` Print current directory: shows the directory you are in right now
+> * `pwd` Print working directory: shows the directory you are in right now
 > * `cd` Change directory: moves to a different directory through the path you indicate
 > * `ls` List: lists all the contents of a directory (files, subdirectories)
 > * `mkdir` Make directory: creates a new directory
@@ -81,7 +82,7 @@ This is to indicate which environment you are in - we will see more details abou
 
 **🐞 First, let's find out where we are** (aka our working directory) <br>
 Type `pwd` in your prompt, then hit Enter <br>
-You should see a line of words separated by slashes show up in the next line, similar to the example below:
+You should see a set of words separated by slashes show up in the next line, similar to the example below:
     
 ```bash
 (base) letixa@eugenio ~ % pwd   
@@ -92,7 +93,7 @@ You should see a line of words separated by slashes show up in the next line, si
 In my case, I am in my home directory, located at `/Users/letixa`. <br>
 
 **🐞 What files inside my home directory?** _We can use `ls` to find out! <br>_
-Type `ls` in your prompt, then hit Enter
+Type `ls` in your prompt, then hit Enter \
 The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
     
 ```bash
@@ -105,33 +106,39 @@ Google Drive            Pictures
 ```
 
 **🐞 Now let's go to the directory where we want to work!** <br> 
-Choose a folder in your home to start organizing all files for the Bioinformatics for Everyone tutorials. <br>
-Then, navigate to that folder using `cd` followed by the folder name. <br>
-For example, I want to go to my Google Drive directory, which is inside my home directory:
+Choose a folder in your home to start organizing your tutorial files. Then, navigate to that folder using `cd` followed by the folder name. <br>
+For example, I want to go to my Documents directory, which is inside my home directory:
     
 ```bash
-(base) letixa@eugenio ~ % cd Google\ Drive #replace google drive with the name of the folder you chose
-(base) letixa@eugenio Google Drive %  
+(base) letixa@eugenio ~ % cd Documents
+(base) letixa@eugenio Documents %  
 ```
-    
-Note that the `directory_name` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Google Drive`).
+   
+Note that the `directory` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Documents`).
 
-**🐞 But what if I want to go to a folder that's not where I currently am?** <br>
-For that, you need to use `cd` along with _the complete path to that folder starting from your current location_, like this:
+**🐞 What if I want to go to a folder that's inside another folder?** \
+In that case, if you try to just type the name of the folder, the computer won't know where to go.\
+You need to use `cd` along with _the complete path to that folder starting from your current location_, like this:
 
 ```bash
-(base) letixa@eugenio ~ % cd Google\ Drive/My\ Drive/evolution4everyone/bioinformatics-for-everyone
-(base) letixa@eugenio bioinformatics-for-everyone % 
+(base) letixa@eugenio ~ % cd Documents/work
+(base) letixa@eugenio work % 
 ```
-If I had just used `cd bioinformatics-for-everyone`, it wouldn't work, because there's no such folder in my home directory (where I was). <br>
+In this example, I went to the folder work, which is inside Documents. If I had just used `cd work`, I would get an error like this:
 
-> [!NOTE]
+```bash
+(base) letixa@eugenio ~ % cd work
+cd: no such file or directory: work
+```
+
+In this error, the computer is saying "there's nothing called work here". Because you are typing the command from your home, and your work folder is not directly inside home (it is inside home > Documents).
+
+> [!TIP]
 > **And here we get to an important terminal lesson: <br>**
 > A command on the terminal only works if your are running it from the correct location!
 > That basically means that:
-> * if the file/folder targeted by your command is located where you are, you can just type `[command] [space] [name of file/folder]`
-> * **however**, if your target is in a different location, your command needs to inform the path to that file or folder, so you should type `[command] [space] [path to file/folder]`
-> We will see many examples of this later!
+> * if the file or folder targeted by your command is located where you are, you can just type `[command] [space] [name of file/folder]`
+> * **however**, if your target is in a different location, your command needs to inform the path to that file or folder, so you should type `[command] [space] [path to file/folder]`. We will see many examples of this later!
 
 
 ### **🍄 Creating directories and files**
@@ -144,7 +151,7 @@ For that, enter the `mkdir` command followed by the name you wish to give your f
 ```bash
 mkdir tutorials_2025
 ```
-Now type `ls`, to check if the folder folder was created. You should see it showing up in your screen like this:
+Now type `ls`, to check if the folder was created. You should see it showing up in your screen like this:
 ```bash
 (base) letixa@eugenio bioinformatics-for-everyone % ls
 tutorials_2025
