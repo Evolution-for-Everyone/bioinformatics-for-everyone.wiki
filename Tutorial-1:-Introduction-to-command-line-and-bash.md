@@ -224,8 +224,20 @@ README_tutorials.txt
 ```
 Looks good!
 
-**🐞 Moving a file:**
+**🐞 Moving a file:** \
+Let's say you made a mistake and created the `README.txt` file inside `Documents`, instead of `tutorials_2025`. Creating a file in the wrong folder is a very common mistake, so how can we correct it? \
+From inside `Documents`, we can enter mv followed by the file name and the new location, like this:
+```bash 
+(base) letixa@eugenio Documents % mv README.txt tutorials_2025
+```
+You can now navigate to `tutorials_2025` and check if `README.txt` is there, like this:
 
+```bash
+(base) letixa@eugenio Documents % cd tutorials_2025 
+(base) letixa@eugenio tutorials_2025 % ls
+README.txt           
+````
+Success!
 
 ## 4. Challenge: creating a folder structure
 _Every bioinformatician needs to be organized!_ <br>
