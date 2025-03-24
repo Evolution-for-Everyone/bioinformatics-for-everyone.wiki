@@ -264,13 +264,15 @@ Suggestion of name: `tutorial_1`, `tutorial_2`, etc (always use `_` instead of s
 
 <summary>Click to check command</summary>
 
-You can create all folders at once, like this:
+There's two ways you can do this:
+* typing mkdir [folder name] individually for each folder, or 
+* creating all folders at once:
 ```bash
    mkdir tutorial_1 tutorial_2 tutorial_3 tutorial_4 tutorial_5 tutorial_6
  ```
 </details>
 
-* Now when you list the content of your master folder, you should see something like this:
+Now when you list the content of your master folder, you should see something like this:
 ```bash 
 (base) letixa@eugenio tutorials_2025 % ls
 README.txt tutorial_1 tutorial_3 tutorial_5
@@ -289,11 +291,11 @@ sandbox    tutorial_2 tutorial_4 tutorial_6
 
 To end this tutorial, we will install two software packages that will be very important in our future works (and they're good to have overall). Copy and paste the commands below on your terminal to install **Homebrew** and **Git**.
 
-→ **Homebrew**: package manager for MacOS
+**🐞 Homebrew**: package manager for MacOS
 - We'll follow the instructions on the [this page](https://brew.sh/) to install Homebrew
 - It will make it easier for us to install all sorts of other software and packages!
 
-→ **Git**: repository manager
+**🐞 Git**: repository manager
 * Git helps us keep track of the changes we make in our files across time, and it's great for collaborative work.
 
 **How to install Git on MacOS:** 
