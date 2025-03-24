@@ -26,8 +26,7 @@ In our tutorials, we will analyze the coding sequences of the **FOXP2 gene**.
 * For that, first we need to obtain **our data set**: a collection of FOXP2 sequences for different mammal species. 
 * We will download these sequences from **[NCBI](https://www.ncbi.nlm.nih.gov/)**, one of the most widely used genomic databases.
 
-🐞 To download our FOXP2 sequences, we need to know the **names of the species** and the **accession numbers** of each sequence. <br>
-_(Accession numbers are how NCBI keeps track of each sequence in their database, each individual sequence has one)_ <br>
+🐞 To download our FOXP2 sequences, we need to know the **names of the species** and the **accession numbers** of each sequence. Accession numbers are how NCBI keeps track of each sequence in their database, each individual sequence has one. \
 Our data set will include the following species:
 * Human (_Homo sapiens_) | NM_014491.4
 * Chimpanzee (_Pan troglodytes_) | XM_063813769.1
@@ -79,7 +78,7 @@ This is currently the best way to download a set of **coding sequences**, which 
 
 This part of the tutorial was adapted from NCBI's own tutorial: [Get one protein per gene from a set of orthologs](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/tutorials/ortholog-get-one-isoform/). Feel free to check it out for more details!
 
-⒈ Access our lab server, Awarnach (for a reminder, please check Tutorial 2)
+⒈ Access our lab server, Awarnach (for a reminder, please check [Tutorial 2](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server))
 
 ⒉ Activate the environment where `ncbi_datasets` is installed by running:
 ```bash
