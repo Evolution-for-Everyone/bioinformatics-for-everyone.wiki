@@ -93,7 +93,7 @@ You should see a set of words separated by slashes show up in the next line, sim
 **This line represents the complete pathway to the directory (folder) you are currently in.** <br>
 In my case, I am in my home directory, located at `/Users/letixa`. <br>
 
-**🐞 What files inside my home directory?** _We can use `ls` to find out! <br>_
+**🐞 What files are inside my home directory?** _We can use `ls` to find out! <br>_
 Type `ls` in your prompt, then hit Enter \
 The screen will show a bunch of words - these are the names of all folders and files you have inside your home directory. 
     
