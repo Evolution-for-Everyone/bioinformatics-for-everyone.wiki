@@ -116,7 +116,7 @@ For example, I want to go to my Documents directory, which is inside my home dir
 (base) letixa@eugenio Documents %  
 ```
    
-Note that the `directory` on your prompt has now changed from `~` to the name of the directory you moved to (in my case, `Documents`).
+Note that the `directory` on your prompt has now changed from `~` to the name of the directory you just entered (in my case, `Documents`). Now you are inside Documents! 
 
 **🐞 What if I want to go to a folder that's inside another folder?** \
 In that case, if you try to just type the name of the folder, the computer won't know where to go.\
