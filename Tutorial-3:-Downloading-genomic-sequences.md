@@ -27,7 +27,7 @@ In our tutorials, we will analyze the coding sequences of the **FOXP2 gene**.
 * We will download these sequences from **[NCBI](https://www.ncbi.nlm.nih.gov/)**, one of the most widely used genomic databases.
 
 🐞 To download our FOXP2 sequences, we need to know the **names of the species** and the **accession numbers** of each sequence. Accession numbers are how NCBI keeps track of each sequence in their database, each individual sequence has one. \
-Our data set will include the following species:
+Our data set will include the following 10 species:
 * Human (_Homo sapiens_) | NM_014491.4
 * Chimpanzee (_Pan troglodytes_) | XM_063813769.1
 * Cow (_Bos taurus_) | NM_001205569.3
@@ -103,15 +103,23 @@ For each step below, just copy and paste the commands on your terminal (_but mak
 
 <img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
-⒋ We will recover metadata information (such as sequence size!) about the FOXP2 sequences we are interested in. <br>
-For that, we take the accession numbers of our sequences and use them as input in the ncbi_datasets command below. <br> 
-The output of this command is a json file, `foxp2_orthologs.jsonl`, that we will use as input in the next command.
+⒋ We will use the `datasets summary` command to recover metadata about the FOXP2 sequences we are interested in. \
+We will use the accession numbers of our 10 sequences (from the beginning of the tutorial) as input. \ 
+This command prints out a data report that we will save as a json file, `foxp2_orthologs.jsonl`.
 
 ```bash
 datasets summary gene accession \
 NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_032401732.1 XM_038439870.1 XM_023760067.1 XM_023544567.1 XM_004382567.2 \
 --report product --as-json-lines > foxp2_orthologs.jsonl
 ```
+
+>[!NOTE]
+> Metadata is anything that provides context or information about the data itself. In the case of NCBI sequences, the metadata includes:
+> * common gene name 
+> * gene ID (an identifier unique to each gene)
+> * name of the species/taxon
+> * sequence accession number
+> * sequence length
 
 <details>
 
@@ -121,7 +129,7 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 </details>
 
-⒌ With this command, we will make a table that will show all the relevant information about our sequences, including gene name (symbol), the species (tax-name) and size of the sequence (transcript-length). The output of this command is a tsv file, `transcript_protein.tsv`, that we will use as input in the next command.
+⒌ With this command, we will make a table showing all the relevant information about our sequences, including gene name (symbol), the species (tax-name) and size of the sequence (transcript-length). The output of this command is a tsv file, `transcript_protein.tsv`, that we will use as input in the next command.
 ```bash
 dataformat tsv gene-product \
 --inputfile foxp2_orthologs.jsonl \
