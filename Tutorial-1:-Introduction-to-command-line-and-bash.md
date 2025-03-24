@@ -155,7 +155,7 @@ mkdir tutorials_2025
 ```
 Now enter `ls`, to check if the folder was created. You should see it showing up in your screen like this:
 ```bash
-(base) letixa@eugenio bioinformatics-for-everyone % ls
+(base) letixa@eugenio Documents % ls
 tutorials_2025
 ```
 You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!\
