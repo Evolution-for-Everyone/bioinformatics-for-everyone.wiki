@@ -32,7 +32,7 @@ The terminal looks just like another app on your computer - but it will change s
 → **For Windows users**
 * The Windows native terminal does not work with **bash**, so it's not suitable for our needs. 
 * When working with Windows computers, we need to install the Linux system to get access to the terminal. 
-* For that, follow [this written tutorial](https://learn.microsoft.com/en-us/windows/wsl/install), or this [video tutorial](https://www.youtube.com/watch?v=sUsTQTJFmjs&ab_channel=ProgrammingKnowledge)
+* For that, follow [this written tutorial](https://learn.microsoft.com/en-us/windows/wsl/install), or this [video tutorial](https://www.youtube.com/watch?v=sUsTQTJFmjs&ab_channel=ProgrammingKnowledge).
 
 🐞 Once you have located the terminal on your computer, go ahead and open it! It should look like a black window with some text at the top, like this:
 
