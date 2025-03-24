@@ -151,7 +151,7 @@ For that, enter the `mkdir` command followed by the name you wish to give your f
 ```bash
 mkdir tutorials_2025
 ```
-Now type `ls`, to check if the folder was created. You should see it showing up in your screen like this:
+Now enter `ls`, to check if the folder was created. You should see it showing up in your screen like this:
 ```bash
 (base) letixa@eugenio bioinformatics-for-everyone % ls
 tutorials_2025
