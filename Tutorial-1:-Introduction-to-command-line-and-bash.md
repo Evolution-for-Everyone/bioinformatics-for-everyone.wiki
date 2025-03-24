@@ -75,8 +75,9 @@ This is to indicate which environment you are in - we will see more details abou
 > * `cd` Change directory: moves to a different directory through the path you indicate
 > * `ls` List: lists all the contents of a directory (files, subdirectories)
 > * `mkdir` Make directory: creates a new directory
-> * `mv` Move: move or rename files or directories
 > * `nano`: text editor, for creating and editing text files
+> * `cat` Concatenate: displays the contents of a file or files
+> * `mv` Move: move or rename files or directories
 
 ### 🍄 **Moving between different directories**
 
