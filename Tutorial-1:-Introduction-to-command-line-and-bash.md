@@ -163,7 +163,7 @@ Now go inside our `tutorials_2025` directory by using:
 ```bash
 cd tutorials_2025
 ```
-and list what inside of it using `ls. You should get an empty line, because the folder is empty:
+and list what inside of it using `ls`. You should get an empty line, because the folder is empty:
 
 ```bash
 (base) letixa@eugenio tutorials_2025 % ls
