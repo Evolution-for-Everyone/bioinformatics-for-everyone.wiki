@@ -156,8 +156,7 @@ Now enter `ls`, to check if the folder was created. You should see it showing up
 (base) letixa@eugenio bioinformatics-for-everyone % ls
 tutorials_2025
 ```
-You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!
-
+You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!\
 Now go inside our `tutorials_2025` directory by using: 
 
 ```bash
@@ -202,7 +201,7 @@ The only thing written on your file is the title - so that's what the terminal w
 _Can I change the name and location of a file?_ \
 Yes you can! The `mv` command allows you to do both. Let's check it out:
 
-** 🐞 Renaming a file:** \
+**🐞 Renaming a file:** \
 Let's assume you wanted to change the name of your README file to `README_tutorials.txt`, to make it more specific. You can do that by entering `mv` followed by the old name, then the new name, like this:
 
 ```bash
@@ -216,7 +215,7 @@ README_tutorials.txt
 ```
 Looks good!
 
-** 🐞 Moving a file:**
+**🐞 Moving a file:**
 
 
 ## 4. Challenge: creating a folder structure
