@@ -57,7 +57,7 @@ For example, <ins>my user name is letixa and my computer name is eujenio</ins>. 
     
 2️⃣ `directory` is the folder you are currently in (*computer people use this fancy name directory, which really just means folder*)
 * some operational systems (OS) will only show the name of the directory, while others will show the whole path to that directory.
-* when you open your terminal, your directory name will show as `~`. This is a path symbol that represents your **HOME directory**.
+* when you open your terminal, the directory will show as `~`. This is a path symbol that represents your **HOME directory**.
 
 3️⃣ `$` or `%` is a prompt symbol, indicating that the terminal is waiting for a command. \
 When you see this symbol, it means it's ok to type stuff on the terminal!
