@@ -5,9 +5,9 @@
 ## 1. What do genomic sequences look like on my computer?
 
 A genomic sequence is any sequence that has been extracted from a genome. <br>
-🐞 It could be a gene, a protein or a non-coding element (like a regulatory region)
+🐞 It could be a gene, a protein or a non-coding element (like a regulatory region).
 
-These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is **FASTA** <br>
+These DNA sequences are often saved as a text file that can have multiple formats - the most common format for evolutionary analyses is **FASTA**. \
 
 > [!IMPORTANT] 
 > A FASTA file is made up of two elements:
