@@ -84,7 +84,7 @@ This is to indicate which environment you are in - we will see more details abou
 
 **🐞 First, let's find out where we are** (aka our working directory) <br>
 Type `pwd` in your prompt, then hit Enter <br>
-You should see a set of words separated by slashes show up in the next line, similar to the example below:
+You should see a set of words separated by slashes show up in the next line, like in the example below:
     
 ```bash
 (base) letixa@eugenio ~ % pwd   
