@@ -5,7 +5,7 @@
 * [Using IQtree on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-using-iqtree-on-command-line)
 * [Visualizing IQtree gene trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-visualizing-iqtree-gene-trees)
 
-## 1. What are gene trees?
+## 🌺 What are gene trees?
 
 Gene trees, just like regular phylogenetic trees, represent a hypothesis about the evolution of a particular group of living beings. <br>
 However, while phylogenetic trees are usually made using hundreds or thousands of genes, along with phenotypic characters, **gene trees are made from the alignment of only  one gene**. 
@@ -22,7 +22,7 @@ However, while phylogenetic trees are usually made using hundreds or thousands o
 
 📍IQtree has a web version and a command-line version. Let’s learn how use both, by following the steps below:
 
-## 2. Using IQtree web version 
+## 🌺 Using IQtree web version 
 
 1. Access the IQtree web server: http://iqtree.cibiv.univie.ac.at/
 2. Read the quick start [IQtree web tutorial ](http://www.iqtree.org/doc/Web-Server-Tutorial)
@@ -47,7 +47,7 @@ When the status is shown as **Success** in green, it means your results are read
 Then, you can select the white box beside your job and click on `Download selected jobs` at the bottom left.
 
 
-## 3. Using IQtree on command-line
+## 🌺 Using IQtree on command-line
 
 1. Access the lab server (see instructions [here](https://github.com/leticiamagpali/vocal-learning-project/wiki/Tutorial-2:-Working-on-a-server))
 2. Navigate to the folder where you stored your sequence alignments <br> 
@@ -78,7 +78,7 @@ iqtree -s FOXP2_nuc_aligned.fasta -st DNA -m MFP -pre FOXP2 -nt AUTO
 
 📍Now let's move on to the next part of the tutorial and take a look at your tree!
 
-## 4. Visualizing IQtree gene trees
+## 🌺 Visualizing IQtree gene trees
 
 The main output of IQtree is a tree file in the `newick` format - **but what is the newick format?** <br> Let's find out!
 
