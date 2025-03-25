@@ -132,7 +132,7 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 ⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. Note that the `--fields` option is specifying all the information we want for the table.
 
 ```bash
-dataformat tsv gene-product \ 
+dataformat tsv gene-product \
 --inputfile foxp2_orthologs.jsonl \
 --fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
 ```
