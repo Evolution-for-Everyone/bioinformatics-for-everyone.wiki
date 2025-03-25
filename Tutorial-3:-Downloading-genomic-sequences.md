@@ -256,7 +256,6 @@ NP_683696.2
 **🐞 Downloading the longest sequences**\
 Finally, it's time to download the longest transcripts (AKA your data set)! <br>
 We will use the `datasets download` command to download our list of longest transcripts from the NCBI database. <br>
-The results will come out as a zip file called `longest.zip`:
 
 ```bash
 datasets download gene accession \
@@ -272,6 +271,43 @@ Collecting 10 gene records [================================================] 10
 Downloading: longest.zip    25.3kB valid zip structure -- files not checked
 Validating package [================================================] 100% 6/6
 ```
-If you see the bar get to 100%, it means that the download was successful!
+If you see the bar get to 100%, it means that the download was successful! The results will come out as a zip file called `longest.zip`. 
 
 📍 Now it's time to look at our downloaded sequences! For that, let's unzip the `longest.zip file`:
+```bash
+unzip longest.zip
+```
+After entering the command, you will get this message:
+```bash
+Archive:  longest.zip
+  inflating: README.md               
+  inflating: ncbi_dataset/data/rna.fna  
+  inflating: ncbi_dataset/data/protein.faa  
+  inflating: ncbi_dataset/data/data_report.jsonl  
+  inflating: ncbi_dataset/data/dataset_catalog.json  
+  inflating: md5sum.txt
+```
+Now, if you list (`ls`) what's inside your current folder, you will notice a new folder called `ncbi_dataset`. Let's see what's inside it:
+```bash
+ls ncbi_dataset
+```
+Inside `ncbi_dataset` there's a folder called `data`. To find out what's inside `data`, we can use the same `ls` command, followed by the pathway to `data`:
+```bash
+ls ncbi_dataset/data
+```
+You should see the following files: `data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
+
+**🌺 And there's our data!!** 
+* The `rna.fna` file contains all the longest transcripts, 
+* and the `protein.faa` file contains the longest proteins
+
+Using head, take a look at the first lines of these two files. **But watch out!** Right now, you re inside `tutorial_3`, and your files are inside `ncbi_dataset/data`. Now there's two ways you can do the command correctly:
+* Navigate to `data`, and then use `head`:
+```bash
+cd ncbi_dataset/data
+head rna.fna
+```
+* Use the `head` command from your current folder, passing the pathway to the input files:
+```bash
+head ncbi_dataset/data/rna.fna
+```
