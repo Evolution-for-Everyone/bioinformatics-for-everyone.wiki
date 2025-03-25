@@ -130,8 +130,8 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 </details>
 
 ⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. 
-* The Gene Product Report is the part of the data report that want, because it has information about FOXP2's transcripts. \
-Note that the `--fields` option is specifying all the information we want to include in our table, such as gene id, symbol, transcript length etc.
+* We want the Gene Product Report because it contains information about FOXP2's transcripts and proteins. \
+Note that the `--fields` option is specifying the information we want to include in our table, such as gene id, symbol, transcript length etc.
 
 ```bash
 dataformat tsv gene-product \
