@@ -264,4 +264,14 @@ datasets download gene accession \
 --fasta-filter-file longest.list \
 --filename longest.zip
 ```
- Now it's time to look at our downloaded sequences! For that, let's unzip 
+
+📍 After running this command, you will see some updates on your screen:
+```bash
+New version of client (17.1.0) available at https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets.
+Collecting 10 gene records [================================================] 100% 10/10
+Downloading: longest.zip    25.3kB valid zip structure -- files not checked
+Validating package [================================================] 100% 6/6
+```
+If you see the bar get to 100%, it means that the download was successful!
+
+📍 Now it's time to look at our downloaded sequences! For that, let's unzip 
