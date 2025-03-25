@@ -160,9 +160,9 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 ```
 🐞 Let's break down this table:
 * The first line of contains the column headers: NCBI GeneID, Taxonomic Name, Symbol, Transcript Accession, Transcript Transcript Length, Transcript Protein Accession, Transcript Protein Length
-* The columns are separated by tabs, so we have 7 columns
+* The columns are separated by a `tab`, so we have 7 columns
 * The first column contains the GeneID, the second has the taxon name, the third has the gene name (referred to as "symbol"), and so on.
-  * can you find the accession numbers of the transcripts? What about the protein length?
+  * can you find which column has the accession numbers of the transcripts? What about protein length?
 
 <details>
 
