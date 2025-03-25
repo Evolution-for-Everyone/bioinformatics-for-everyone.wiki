@@ -1,4 +1,8 @@
 ## Learning goals
+* [Why align sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4.-Building-sequence-alignments#1-why-align-sequences)
+* [Aligning with MAFFT](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4.-Building-sequence-alignments#2-aligning-with-mafft)
+* [Aligning with PRANK](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4.-Building-sequence-alignments#3-aligning-with-prank)
+* [Visualizing alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4.-Building-sequence-alignments#4-visualizing-alignments)
 
 ## 1. Why align sequences?
 
