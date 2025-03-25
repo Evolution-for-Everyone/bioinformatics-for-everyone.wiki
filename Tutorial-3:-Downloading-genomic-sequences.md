@@ -129,7 +129,9 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 </details>
 
-⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. Note that the `--fields` option is specifying all the information we want for the table.
+⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. 
+* The Gene Product Report is the part of the data report that want, because it has information about FOXP2's transcripts. \
+Note that the `--fields` option is specifying all the information we want to include in our table, such as gene id, symbol, transcript length etc.
 
 ```bash
 dataformat tsv gene-product \
@@ -138,6 +140,26 @@ dataformat tsv gene-product \
 ```
 
 <details>
+
+Let's take a look at this table! For that, we will use the command `head`, which displays the first 10 lines of a file. It's very useful for taking a quick look at long files. 
+
+```bash
+head transcript_protein.tsv
+```
+
+The beginning of your table should look like this:
+```bash
+NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Length	Transcript Protein Accession	Transcript Protein Length
+93986	Homo sapiens	FOXP2	NR_033766.2	6355		
+93986	Homo sapiens	FOXP2	NR_033767.2	6601		
+93986	Homo sapiens	FOXP2	NM_148898.4	6618	NP_683696.2	740
+93986	Homo sapiens	FOXP2	NM_148900.4	6594	NP_683698.2	732
+93986	Homo sapiens	FOXP2	NM_014491.4	6543	NP_055306.1	715
+93986	Homo sapiens	FOXP2	NM_001172766.3	6540	NP_001166237.1	714
+93986	Homo sapiens	FOXP2	NM_001172767.2	1485	NP_001166238.1	457
+93986	Homo sapiens	FOXP2	NM_148899.3	1410	NP_683697.2	432
+449627	Pan troglodytes	FOXP2	XM_063813769.1	4716	XP_063669839.1	764
+```
 
 <summary>🐱 Great work! Click to unlock celebratory cat #2</summary>
 
