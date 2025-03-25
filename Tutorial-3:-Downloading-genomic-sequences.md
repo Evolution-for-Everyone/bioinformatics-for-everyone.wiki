@@ -96,7 +96,7 @@ cd tutorials_2025/tutorial_3/
 > * The overall convention is to select the longest transcript, which will most likely contain the entire coding sequence of that gene.
 
 ⒋ We will now **download only the longest transcript** of FOXP2 for each species! <br>
-For each step below, just copy and paste the commands on your terminal (_but make sure to read and understand what they are doing_) <br>
+For each step below, just copy and paste the commands on your terminal, then hit Enter (_but make sure to read and understand what they are doing_) \
 
 🐛 This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF. \
 **YOU GOT THIS!!**
@@ -274,4 +274,4 @@ Validating package [================================================] 100% 6/6
 ```
 If you see the bar get to 100%, it means that the download was successful!
 
-📍 Now it's time to look at our downloaded sequences! For that, let's unzip 
+📍 Now it's time to look at our downloaded sequences! For that, let's unzip the `longest.zip file`:
