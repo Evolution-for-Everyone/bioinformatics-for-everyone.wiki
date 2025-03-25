@@ -95,7 +95,7 @@ cd tutorials_2025/tutorial_3/
 > * In most comparative genomic studies, we only need one sequence per gene - so it's our job to "choose" the most representative transcript to include in our data set.
 > * The overall convention is to select the longest transcript, which will most likely contain the entire coding sequence of that gene.
 
-🐞 We will now learn **how to download only the longest transcript** of FOXP2 for each species! <br>
+⒋ We will now **download only the longest transcript** of FOXP2 for each species! <br>
 For each step below, just copy and paste the commands on your terminal (_but make sure to read and understand what they are doing_) <br>
 
 🐛 This part can be challenging for beginners, so every step you complete you will unlock a celebratory cat GIF. \
@@ -103,8 +103,9 @@ For each step below, just copy and paste the commands on your terminal (_but mak
 
 <img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
-⒋ We will use the `datasets summary` command to recover metadata about the FOXP2 sequences we are interested in. \
-We will use the accession numbers of our 10 sequences (from the beginning of the tutorial) as input. \
+**🐞 Getting FOXP2 metadata** \
+We will enter the `datasets summary` command to recover metadata about the FOXP2 sequences we are interested in. \
+As input, will use the accession numbers of our 10 sequences (from the beginning of the tutorial). \
 This command prints out a data report in the json-lines format: `foxp2_orthologs.jsonl`.
 
 ```bash
@@ -123,14 +124,15 @@ NM_014491.4 XM_063813769.1 NM_001205569.3 XM_019925131.2 XM_049715204.1 XM_03240
 
 <details>
 
-<summary>🐱 Well done! Click to unlock celebratory cat #1</summary>
+<summary>WELL DONE! Click to unlock celebratory cat #1</summary>
 
 <img src="https://i.pinimg.com/originals/61/79/3d/61793d8588130c2ea05abb955326c5d3.gif" width="200">
 
 </details>
 
-⒌ Now, we will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. 
-* We want the Gene Product Report because it contains information about FOXP2's transcripts and proteins. \
+**🐞 Extracting information about sequence length** \
+We will use the `dataformat` command to extract the [Gene Product Report](https://www.ncbi.nlm.nih.gov/datasets/docs/v2/reference-docs/data-reports/gene-product/) from our jsonl file, and convert it into a readable table in the `tsv` format. \
+We want the Gene Product Report because it contains information about FOXP2's transcripts and proteins. \
 Note that the `--fields` option is specifying the information we want to include in our table, such as gene id, symbol, transcript length etc.
 
 ```bash
@@ -166,13 +168,14 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 
 <details>
 
-<summary>🐱 Great work! Click to unlock celebratory cat #2</summary>
+<summary>GREAT WORK! Click to unlock celebratory cat #2</summary>
 
 <img src="https://i.pinimg.com/originals/e1/c6/82/e1c6829221cf788ca7384af54b9b94ee.gif" width="300">
 
 </details>
 
-⒍ Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. \
+**🐞 Making a list of the longest sequences** \
+Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. \
 The accession numbers will allow us to identify these sequences and download them later. \
 PS: don't get scared! In front of each line, you will find a comment starting with `#` explaining what it does.
 
@@ -204,13 +207,14 @@ done
 
 <details>
 
-<summary>🐱 Almost there! Click to unlock celebratory cat #3</summary>
+<summary>ALMOST THERE! Click to unlock celebratory cat #3</summary>
 
 <img src="https://i.pinimg.com/originals/40/45/1e/40451ec95d906f7c739cf21038dca0b6.gif" width="300">
 
 </details>
 
-⒎ Finally, it's time to download the longest transcripts (AKA your data set)! <br>
+**🐞 Downloading the longest sequences**\
+Finally, it's time to download the longest transcripts (AKA your data set)! <br>
 The code below will take the list of longest transcripts (longest.list) and search the NCBI database for them! <br>
 The results will come out as a zip file called `longest.zip`.
 
