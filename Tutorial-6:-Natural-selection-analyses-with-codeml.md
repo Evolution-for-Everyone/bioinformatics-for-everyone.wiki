@@ -33,7 +33,8 @@ Here are some examples of questions we can investigate:
 ## 🌺 How do we measure evolution on a sequence?
 There are many ways of representing evolution mathematically in a model. <br>
 In molecular evolution (= for genes, proteins etc) one of the most popular ways is using the **omega ratio**, or *ω*. <br>
-> The **ω** is a measurement of natural selection acting on a sequence. It tells you how strong and in what direction natural selection is acting.
+> [!IMPORTANT]
+> **ω** is a measurement of natural selection acting on a sequence. It tells you how strong and in what direction natural selection is acting.
 
 See the infographic below for a brief explanation about the **ω ratio** and read [these slides](https://drive.google.com/file/d/1ncnQr0jN3sovM9SUYjGnSPND9xjAoe4N/view?usp=sharing) for more details.
 
