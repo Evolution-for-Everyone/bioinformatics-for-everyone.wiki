@@ -104,7 +104,7 @@ For each step below, just copy and paste the commands on your terminal (_but mak
 <img src="https://github.com/user-attachments/assets/a5450877-37d5-4e5c-ace8-7ca774857788" width="300">
 
 ⒋ We will use the `datasets summary` command to recover metadata about the FOXP2 sequences we are interested in. \
-We will use the accession numbers of our 10 sequences (from the beginning of the tutorial) as input. \ 
+We will use the accession numbers of our 10 sequences (from the beginning of the tutorial) as input. \
 This command prints out a data report in the json-lines format: `foxp2_orthologs.jsonl`.
 
 ```bash
