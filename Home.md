@@ -1,6 +1,9 @@
 ## 🍄 Welcome to the **Bioinformatics for Everyone** wiki!
 
-Here you will find all the tutorials that are taught in our workshops:
+Here you will find all the tutorials that are taught in our workshops! \
+If you are a collaborator, find our project roadmap [here](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/issues/1).
+
+## 1. Evolution for Everyone tutorials
 
 ### 🍄‍🟫 **Working on computers as a biologist - Quick Guide**
 * [Tutorial 1: Introduction to command line and bash](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash)
@@ -12,13 +15,11 @@ These tutorials are a beginners level introduction to a basic workflow in molecu
 * [Tutorial 4: Estimating gene trees using IQTree](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree)
 * [Tutorial 5: Natural selection analyses with codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml)
 
-### 🍄‍🟫 **Tutorials by our collaborators**
+## 2.Tutorials by our collaborators
 * [Git and Github, command line and bash](https://github.com/YKul/Tutorials/wiki) - by Yuri Kulish
 * [Advanced codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Codeml-%E2%80%90-Advanced-tutorial) - by Joseph Bielawski
 
-🍄‍🟫 **Exploring Online Resources**
+## 3. Online resources
 
 Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related:
 * [BIOS2](https://bios2.usherbrooke.ca/): a community of early career researchers who are exploring and applying modern-day computational and quantitative techniques to address the challenges of biodiversity sciences.
-
-If you are a collaborator, find our project roadmap [here](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/issues/1).
