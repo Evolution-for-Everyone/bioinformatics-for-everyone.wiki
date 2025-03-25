@@ -12,6 +12,10 @@ These tutorials are a beginners level introduction to a basic workflow in molecu
 * [Tutorial 4: Estimating gene trees using IQTree](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree)
 * [Tutorial 5: Natural selection analyses with codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml)
 
+### 🍄‍🟫 **Tutorials by our collaborators**
+* [Git and Github, command line and bash](https://github.com/YKul/Tutorials/wiki) - by Yuri Kulish
+* [Advanced codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Codeml-%E2%80%90-Advanced-tutorial) - by Joseph Bielawski
+
 🍄‍🟫 **Exploring Online Resources**
 
 Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related:
