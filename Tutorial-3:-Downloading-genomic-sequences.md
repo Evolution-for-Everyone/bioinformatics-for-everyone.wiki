@@ -158,6 +158,10 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 93986	Homo sapiens	FOXP2	NM_148899.3	1410	NP_683697.2	432
 449627	Pan troglodytes	FOXP2	XM_063813769.1	4716	XP_063669839.1	764
 ```
+🐞 Let's break down this table:
+* The first line of contains the column headers: NCBI GeneID, Taxonomic Name, Symbol, Transcript Accession, Transcript Transcript Length, Transcript Protein Accession, Transcript Protein Length
+* The columns are separated by tabs, so we have 7 columns
+* The first column contains the GeneID, the second has the taxon name, the third has the gene name (referred to as "symbol"). Which column has the **protein length**, that we'll need for the next step?
 
 <details>
 
