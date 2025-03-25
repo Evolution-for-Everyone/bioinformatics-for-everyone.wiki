@@ -220,7 +220,7 @@ Now, we can run the script by entering `bash list_longest.sh`. This command tell
 cat longest.list
 ```
 
-You should see on your screen the accession numbers of the largest transcripts and proteins, like this:
+You should see on your screen the accession numbers of the longest transcripts and proteins, like this:
 
 ```bash
 XM_023544567.1
@@ -255,8 +255,8 @@ NP_683696.2
 
 **🐞 Downloading the longest sequences**\
 Finally, it's time to download the longest transcripts (AKA your data set)! <br>
-The code below will take the list of longest transcripts (longest.list) and search the NCBI database for them! <br>
-The results will come out as a zip file called `longest.zip`.
+We will use the `datasets download` command to download our list of longest transcripts from the NCBI database. <br>
+The results will come out as a zip file called `longest.zip`:
 
 ```bash
 datasets download gene accession \
