@@ -266,7 +266,7 @@ datasets download gene accession \
 --filename longest.zip
 ```
 
-📍 After running this command, you will see some updates on your screen:
+After running this command, you will see some updates on your screen:
 ```bash
 New version of client (17.1.0) available at https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets.
 Collecting 10 gene records [================================================] 100% 10/10
