@@ -173,7 +173,7 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 </details>
 
 ⒍ Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. 
-* The accession numbers will allow us to identify these sequences and download them later. \
+* The accession numbers will allow us to identify these sequences and download them later. 
 * PS: don't get scared! In front of each line, you will find a comment starting with `#` explaining what it does.
 
 ```bash
