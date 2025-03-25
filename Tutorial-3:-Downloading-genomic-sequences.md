@@ -181,12 +181,11 @@ PS: don't get scared! In front of each line, you will find a comment starting wi
 
 ```bash
 # Removes the first line (header) from the file and passes the rest to the next command
-tail -n +2 transcript_protein.tsv | \    
+tail -n +2 transcript_protein.tsv | \
 # Extracts the first column (gene IDs)
-cut -f1 | \                              
+cut -f1 | \
 # Sorts gene IDs alphabetically and removes duplicates
-sort -u | \                              
-
+sort -u | \
 # Reads each unique gene ID one by one
 while read GENE_IDS; do                  
 
@@ -199,10 +198,10 @@ while read GENE_IDS; do
         # Extracts column 4 (transcript ID) and column 6 (protein ID)
         cut -f4,6 | \
         # Converts the tab-separated values into newline-separated values
-        tr '\t' '\n')
+        tr '\t' '\n');
 
         # Appends the transcript ID and protein ID of the longest transcript to longest.list
-        printf "$LONGEST\n" >> longest.list
+        printf "$LONGEST\n" >> longest.list;
 
 done
 ````
