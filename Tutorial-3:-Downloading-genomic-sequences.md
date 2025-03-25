@@ -187,7 +187,7 @@ cut -f1 | \
 # Sorts gene IDs alphabetically and removes duplicates
 sort -u | \
 # Reads each unique gene ID one by one
-while read GENE_IDS; do                  
+while read GENE_IDS; do
 
         # Searches for lines where the first column matches the gene ID
         LONGEST=$(grep -w "^$GENE_IDS" transcript_protein.tsv | \
