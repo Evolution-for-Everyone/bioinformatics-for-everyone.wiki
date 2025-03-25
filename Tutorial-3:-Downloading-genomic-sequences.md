@@ -1,6 +1,8 @@
 ## Learning goals
-* [What do genomic sequences look like on my computer?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#1-what-do-genomic-sequences-look-like-on-my-computer)
-* [Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences#2-downloading-genomic-sequences)
+* [What do genomic sequences look like on my computer?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Downloading-genomic-sequences#1-what-do-genomic-sequences-look-like-on-my-computer)
+* [Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Downloading-genomic-sequences#2-downloading-genomic-sequences)
+* [Downloading sequences from NCBI Nucleotide](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Downloading-genomic-sequences#-downloading-sequences-from-ncbi-nucleotide)
+* [Downloading sequences using command-line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3%3A-Downloading-genomic-sequences/_edit#-downloading-sequences-using-command-line)
 
 ## 1. What do genomic sequences look like on my computer?
 
@@ -297,6 +299,8 @@ ls ncbi_dataset/data
 ```
 You should see the following files: `data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
 
+<img src="https://s4.ezgif.com/tmp/ezgif-4b073f93be2c22.gif" width="300">
+
 **🌺 And there's our data!!** \
 The `rna.fna` file contains all the longest transcripts, and the `protein.faa` file contains the longest proteins
 
@@ -339,4 +343,4 @@ PSVITPASVPNVGAIRRRHSDKYNIPMSSEIAPNYEFYKNADVRPPFTYATLIRQAIMESSDRQLTLNEI
 YSWFTRTFAYFRRNAATWKNAVRHNLSLHKCFVRVENVKGAVWTVDEVEYQKRRSQKITGSPTLVKNIPT
 ```
 **Do these sequences remind you of the `fasta` format we talked about in the beginning?** \
-Well, there you go! You have just downloaded your first `fasta` sequences 🌺
+Well, there you go! You have just downloaded your first genomic sequences in `fasta` format 🌺
