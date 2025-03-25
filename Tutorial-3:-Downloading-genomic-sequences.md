@@ -160,7 +160,7 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 93986	Homo sapiens	FOXP2	NM_148899.3	1410	NP_683697.2	432
 449627	Pan troglodytes	FOXP2	XM_063813769.1	4716	XP_063669839.1	764
 ```
-🐞 Let's break down this table:
+📍 Let's break down this table:
 * The first line of contains the column headers: NCBI GeneID, Taxonomic Name, Symbol, Transcript Accession, Transcript Transcript Length, Transcript Protein Accession, Transcript Protein Length
 * The columns are separated by a `tab`, so we have 7 columns
 * The first column contains the GeneID, the second has the taxon name, the third has the gene name (referred to as "symbol"), and so on.
@@ -175,9 +175,7 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 </details>
 
 **🐞 Making a list of the longest sequences** \
-Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. \
-The accession numbers will allow us to identify these sequences and download them later. \
-PS: don't get scared! Above each line, you will find a comment starting with `#` explaining what it does.\
+Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. The accession numbers will allow us to identify these sequences and download them later. 
 
 📍Since this is a large script, it's safer to save it as a file, then run it. Create a new file by entering:
 
@@ -185,7 +183,8 @@ PS: don't get scared! Above each line, you will find a comment starting with `#`
 nano list_longest.sh
 ```
 
-Once your text editor is open, copy this script and paste it using `Ctrl+V`
+Once your text editor is open, copy the script below and paste it on the terminal screen using `Ctrl+V`. \
+PS: don't get scared! Above each line of the script, you will find a comment starting with `#` explaining what it does.
 
 ```bash
 # Removes the first line (header) from the file and passes the rest to the next command
@@ -213,6 +212,38 @@ while read GENE_IDS; do
 
 done
 ````
+
+Now, we can run the script by entering `bash list_longest.sh`. This command tells the terminal to interpret our script file using the bash language.
+
+📍 After running successfully, your script should have created a file named `longest.list`. Let's take a look at it!
+```bash
+cat longest.list
+```
+
+You should see on your screen the accession numbers of the largest transcripts and proteins, like this:
+
+```bash
+XM_023544567.1
+XP_023400335.1
+XM_049715208.1
+XP_049571165.1
+XM_019925131.2
+XP_019780690.1
+XM_004382567.2
+XP_004382624.1
+XM_023760067.1
+XP_023615835.1
+XM_032401732.1
+XP_032257623.1
+XM_063813769.1
+XP_063669839.1
+XM_038687039.1
+XP_038542967.1
+XM_015469121.3
+XP_015324607.1
+NM_148898.4
+NP_683696.2
+```
 
 <details>
 
