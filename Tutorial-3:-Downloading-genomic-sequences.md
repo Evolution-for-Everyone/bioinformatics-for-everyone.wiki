@@ -139,8 +139,6 @@ dataformat tsv gene-product \
 --fields gene-id,tax-name,symbol,transcript-accession,transcript-length,transcript-protein-accession,transcript-protein-length > transcript_protein.tsv
 ```
 
-<details>
-
 Let's take a look at this table! For that, we will use the command `head`, which displays the first 10 lines of a file. It's very useful for taking a quick look at long files. 
 
 ```bash
@@ -160,6 +158,8 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 93986	Homo sapiens	FOXP2	NM_148899.3	1410	NP_683697.2	432
 449627	Pan troglodytes	FOXP2	XM_063813769.1	4716	XP_063669839.1	764
 ```
+
+<details>
 
 <summary>🐱 Great work! Click to unlock celebratory cat #2</summary>
 
