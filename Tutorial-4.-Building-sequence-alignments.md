@@ -1,4 +1,7 @@
-## 3. Building multi-species alignments
+## Learning goals
+
+## 1. Why align sequences?
+
 Once we have extracted the gene sequences from NCBI, we need to align them. <br>
 
 > [!IMPORTANT] 
@@ -10,6 +13,8 @@ Once we have extracted the gene sequences from NCBI, we need to align them. <br>
 
 MAFFT is available online and in command-line version, and we will learn how to use both of them! <br>
 Then, we will also learn how to use PRANK on command line.
+
+## 2. Aligning with MAFFT
 
 ### 🍄 Using MAFFT online 
 
@@ -67,7 +72,7 @@ mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_mammals.fasta > FO
 
 7. Run your command on the terminal and watch the magic happen!
 
-
+## 3. Aligning with PRANK
 
 ### 🍄 Using PRANK on command line
 
