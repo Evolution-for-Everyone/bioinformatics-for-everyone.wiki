@@ -161,7 +161,8 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 🐞 Let's break down this table:
 * The first line of contains the column headers: NCBI GeneID, Taxonomic Name, Symbol, Transcript Accession, Transcript Transcript Length, Transcript Protein Accession, Transcript Protein Length
 * The columns are separated by tabs, so we have 7 columns
-* The first column contains the GeneID, the second has the taxon name, the third has the gene name (referred to as "symbol"). Which column has the **protein length**, that we'll need for the next step?
+* The first column contains the GeneID, the second has the taxon name, the third has the gene name (referred to as "symbol"), and so on.
+  * can you find the accession numbers of the transcripts? What about the protein length?
 
 <details>
 
@@ -171,7 +172,7 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 
 </details>
 
-⒍ Now we will use a bash script to locate the longest FOXP2 transcripts of each species and save their accession numbers into a list. <br> 
+⒍ Now we will use a bash script to locate the longest FOXP2 proteins of each species and save their accession numbers into a list. The accession numbers will allow us to identify these sequences and download them later. 
 _(don't get scared! In front of each line, you will find a comment - starting with `#` explaining what it does)_
 
 ```bash
