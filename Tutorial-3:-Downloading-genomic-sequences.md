@@ -177,7 +177,15 @@ NCBI GeneID	Taxonomic Name	Symbol	Transcript Accession	Transcript Transcript Len
 **🐞 Making a list of the longest sequences** \
 Now we will use a bash script to locate the longest FOXP2 transcripts and proteins of each species and save their accession numbers into a list. \
 The accession numbers will allow us to identify these sequences and download them later. \
-PS: don't get scared! In front of each line, you will find a comment starting with `#` explaining what it does.
+PS: don't get scared! Above each line, you will find a comment starting with `#` explaining what it does.\
+
+📍Since this is a large script, it's safer to save it as a file, then run it. Create a new file by entering:
+
+```bash
+nano list_longest.sh
+```
+
+Once your text editor is open, copy this script and paste it using `Ctrl+V`
 
 ```bash
 # Removes the first line (header) from the file and passes the rest to the next command
