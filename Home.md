@@ -24,9 +24,8 @@ Wanna dive deeper? Explore online resources to learn bioinformatics, programming
 
 ###🍄‍🟫 ** Training/workshops**
 * [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/research-data-management/learning-and-training/training-resources#heading-brief-guides)
-* 
 
-###🍄‍🟫 ** Documentation**
+###🍄‍🟫 **Documentation**
 
-###🍄‍🟫 ** Community**
+###🍄‍🟫 **Community**
 * [BIOS2](https://bios2.usherbrooke.ca/): a community of early career researchers who are exploring and applying modern-day computational and quantitative techniques to address the challenges of biodiversity sciences.
