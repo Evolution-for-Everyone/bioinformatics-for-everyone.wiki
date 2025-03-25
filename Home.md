@@ -25,8 +25,10 @@ Wanna dive deeper? Explore online resources to learn bioinformatics, programming
 ### 🍄‍🟫 **Training (tutorials, workshops)**
 * [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/research-data-management/learning-and-training/training-resources#heading-brief-guides)
 * [Applications of Digital Research Infrastructure (DRI) in Evolutionary Biology](https://blogs.ubc.ca/evobiodriresources/)
+* [The Carpentries - coding and data science skills](https://carpentries.org/)
 
 ### 🍄‍🟫 **Documentation**
+* [The Digital Research Alliance Wikipedia](https://docs.alliancecan.ca/wiki/Technical_documentation)
 
 ### 🍄‍🟫 **Community**
 * [BIOS2](https://bios2.usherbrooke.ca/): a community of early career researchers who are exploring and applying modern-day computational and quantitative techniques to address the challenges of biodiversity sciences.
