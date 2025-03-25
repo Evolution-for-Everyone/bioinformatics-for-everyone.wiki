@@ -22,8 +22,9 @@ These tutorials are a beginners level introduction to a basic workflow in molecu
 ## 3. Online resources
 Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related!
 
-### 🍄‍🟫 ** Training/workshops**
+### 🍄‍🟫 **Training (tutorials, workshops)**
 * [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/research-data-management/learning-and-training/training-resources#heading-brief-guides)
+* [Applications of Digital Research Infrastructure (DRI) in Evolutionary Biology](https://blogs.ubc.ca/evobiodriresources/)
 
 ### 🍄‍🟫 **Documentation**
 
