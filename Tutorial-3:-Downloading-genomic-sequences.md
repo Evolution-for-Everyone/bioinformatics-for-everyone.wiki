@@ -299,7 +299,7 @@ ls ncbi_dataset/data
 ```
 You should see the following files: `data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
 
-<img src="https://s4.ezgif.com/tmp/ezgif-4b073f93be2c22.gif" width="300">
+<img src="https://s4.ezgif.com/tmp/ezgif-4b073f93be2c22.gif" width="400">
 
 **🌺 And there's our data!!** \
 The `rna.fna` file contains all the longest transcripts, and the `protein.faa` file contains the longest proteins
