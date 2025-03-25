@@ -297,9 +297,8 @@ ls ncbi_dataset/data
 ```
 You should see the following files: `data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
 
-**🌺 And there's our data!!** 
-* The `rna.fna` file contains all the longest transcripts, 
-* and the `protein.faa` file contains the longest proteins
+**🌺 And there's our data!!** \
+The `rna.fna` file contains all the longest transcripts, and the `protein.faa` file contains the longest proteins
 
 Using head, take a look at the first lines of these two files. **But watch out!** Right now, you re inside `tutorial_3`, and your files are inside `ncbi_dataset/data`. Now there's two ways you can do the command correctly:
 * Navigate to `data`, and then use `head`:
