@@ -20,6 +20,13 @@ These tutorials are a beginners level introduction to a basic workflow in molecu
 * [Advanced codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Codeml-%E2%80%90-Advanced-tutorial) - by Joseph Bielawski
 
 ## 3. Online resources
+Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related!
 
-Wanna dive deeper? Explore online resources to learn bioinformatics, programming languages and everything computer related:
+###🍄‍🟫 ** Training/workshops**
+* [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/research-data-management/learning-and-training/training-resources#heading-brief-guides)
+* 
+
+###🍄‍🟫 ** Documentation**
+
+###🍄‍🟫 ** Community**
 * [BIOS2](https://bios2.usherbrooke.ca/): a community of early career researchers who are exploring and applying modern-day computational and quantitative techniques to address the challenges of biodiversity sciences.
