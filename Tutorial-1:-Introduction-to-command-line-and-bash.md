@@ -152,24 +152,24 @@ _Now that you are in the right location to store your tutorials, let's start mak
 First, we'll make a master folder to contain everything related to our tutorials. <br>
 For that, enter the `mkdir` command followed by the name you wish to give your folder, like this:
 ```bash
-mkdir tutorials_2025
+mkdir tutorials
 ```
 Now enter `ls`, to check if the folder was created. You should see it showing up in your screen like this:
 ```bash
 (base) letixa@eugenio Documents % ls
-tutorials_2025
+tutorials
 ```
 You may have other folders in there as well - as long as you see the name of the folder you just created, it's all good!\
-Now go inside our `tutorials_2025` directory by using: 
+Now go inside our `tutorials` directory by using: 
 
 ```bash
-cd tutorials_2025
+cd tutorials
 ```
 and list what inside of it using `ls`. You should get an empty line, because the folder is empty:
 
 ```bash
-(base) letixa@eugenio tutorials_2025 % ls
-(base) letixa@eugenio tutorials_2025 % 
+(base) letixa@eugenio tutorials % ls
+(base) letixa@eugenio tutorials % 
 ```
 
 **🐞 Create a README file** \
@@ -183,9 +183,9 @@ As soon as you enter this command, you should see an *empty black screen*. It's 
 * Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
 * Then use `Ctrl + X`, followed by Y and Enter to exit and save the file. <br>
 
-Now, let's enter `ls` to see what's inside your `tutorials_2025` folder. You should see a result like this:
+Now, let's enter `ls` to see what's inside your `tutorials` folder. You should see a result like this:
 ```bash
-(base) letixa@eugenio tutorials_2025 % ls
+(base) letixa@eugenio tutorials % ls
 README.txt
 ```
 You can come back to re-edit this file at any time, by entering `nano README.txt`, typing new lines below the title and then saving the document. \
@@ -196,7 +196,7 @@ To take a look at any text file, we can use the command `cat`, followed by the f
 Type `cat README.txt` on your terminal and hit Enter. The terminal will display the content of your file, like this:
 
 ```bash
-(base) letixa@eugenio tutorials_2025 % cat README.txt 
+(base) letixa@eugenio tutorials % cat README.txt 
 README - BIOINFORMATICS TUTORIALS 2025
 ```
 The only thing written on your file is the title - so that's what the terminal will show!
@@ -221,22 +221,22 @@ mv README.txt README_tutorials.txt
 And, to check if the command worked, let's use `ls`: 
 
 ```bash
-(base) letixa@eugenio tutorials_2025 % ls
+(base) letixa@eugenio tutorials % ls
 README_tutorials.txt
 ```
 Looks good!
 
 **🐞 Moving a file:** \
-Let's say you made a mistake and created the `README.txt` file inside `Documents`, instead of `tutorials_2025`. Creating a file in the wrong folder is a very common mistake, so how can we correct it? \
+Let's say you made a mistake and created the `README.txt` file inside `Documents`, instead of `tutorials`. Creating a file in the wrong folder is a very common mistake, so how can we correct it? \
 From inside `Documents`, we can enter mv followed by the file name and the new location, like this:
 ```bash 
-(base) letixa@eugenio Documents % mv README.txt tutorials_2025
+(base) letixa@eugenio Documents % mv README.txt tutorials
 ```
-You can now navigate to `tutorials_2025` and check if `README.txt` is there, like this:
+You can now navigate to `tutorials` and check if `README.txt` is there, like this:
 
 ```bash
-(base) letixa@eugenio Documents % cd tutorials_2025 
-(base) letixa@eugenio tutorials_2025 % ls
+(base) letixa@eugenio Documents % cd tutorials 
+(base) letixa@eugenio tutorials % ls
 README.txt           
 ````
 Success!
@@ -245,7 +245,7 @@ Success!
 _Every bioinformatician needs to be organized!_ <br>
 In this challenge, we will create folders to store data, notes and exercises for our tutorials. <br>
 Try to type the command by yourself first, then click on the toggle to check. <br>
-(Before starting, make sure you are inside the `tutorials_2025` folder)
+(Before starting, make sure you are inside the `tutorials` folder)
 
 🐞 Create a directory named `sandbox` <br>
 A sandbox is a place where we can test everything without compromising our analysis. It's always good to have one!
@@ -276,7 +276,7 @@ There's two ways you can do this:
 
 Now when you list the content of your master folder, you should see something like this:
 ```bash 
-(base) letixa@eugenio tutorials_2025 % ls
+(base) letixa@eugenio tutorials % ls
 README.txt tutorial_1 tutorial_3 tutorial_5
 sandbox    tutorial_2 tutorial_4 tutorial_6
 ```
