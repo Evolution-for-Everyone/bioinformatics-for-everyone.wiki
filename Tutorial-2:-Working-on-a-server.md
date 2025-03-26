@@ -37,8 +37,8 @@ Let's learn more about that in the next section ⬇️
 
 ## 2. Accessing a server
 
-Our laptops/computers can connect to a server via internet, and for that we just need to use the `ssh` command on our terminal! <br>
-The `ssh` command allows you to log in to any server, as long as you have these 4 information:
+Our laptops/computers can connect to a server via internet, and for that we just need to use the `ssh` (secure shell) command on our terminal! <br>
+The `ssh` command allows you to log in to any server, as long as you have these 4 pieces of information:
 * server name
 * username
 * password
@@ -46,6 +46,21 @@ The `ssh` command allows you to log in to any server, as long as you have these 
 
 ..and using the following command: `ssh -p port_number user_name@server_name` <br>
 After you type that command, the prompt will ask you for a password, as we'll see in the example below. <br>
+
+### 🍄 The Alliance servers
+The [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/advanced-research-computing/federation/national-host-sites) has a collection of servers available to any researcher affiliated with a Canadian institution: \
+[Beluga](https://docs.alliancecan.ca/wiki/B%c3%a9luga/en), [Cedar](https://docs.alliancecan.ca/wiki/Cedar), [Graham](https://docs.alliancecan.ca/wiki/Graham), [Narval](https://docs.alliancecan.ca/wiki/Narval/en#Node_characteristics) and [Niagara](https://docs.alliancecan.ca/wiki/Niagara)
+
+🐞 **Registering for a server account with the Alliance** \
+To get access to the Alliance's servers, first you need to create an account by [registering](https://alliancecan.ca/en/services/advanced-research-computing/account-management/apply-account) with the Alliance CCDB 
+* if you are a PI, you can apply directly for an account 
+* if you are a student/member of a research group, your supervisor needs have an account first, so they can sponsor your application at no cost.
+
+🐞 **Setting up your server account** \
+Once your application has been approved (usually takes 1-2 business days), and before you can use the server, you need to set up:
+1. [Multi-factor Authentication](https://docs.alliancecan.ca/wiki/Multifactor_authentication)
+2. [SSH-keys](https://docs.alliancecan.ca/wiki/SSH_Keys) (recommended) 
+3. and for Niagara, you need to access the [opt-in page](https://ccdb.alliancecan.ca/services/opt_in) and click on the join button. In the future, this step will be required for other servers as well.
 
 ### 🍄 The Awarnach server
 
