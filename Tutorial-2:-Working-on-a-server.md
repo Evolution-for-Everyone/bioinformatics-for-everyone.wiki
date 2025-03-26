@@ -100,8 +100,7 @@ It will ask you first to type the current password, then the new one. <br>
 
 ## 3. Transferring files between the server and your computer
 
-When you are working on server, all the information and files you produce will be stored on the server - not on your personal computer. <br>
-So anytime you want to look at your results on your computer using your programs, you will need to transfer them from the server first. <br>
+When you are working on server, all the information and files you produce will be stored on the server - not on your personal computer. So anytime you want to look at your results on your computer using your programs, you will need to transfer them from the server first. <br>
 There are two ways of doing that: via command line or using a software with a graphic interface (in our case, **Filezilla**). 
 
 Let's look at both of them below:
