@@ -40,12 +40,12 @@ Let's learn more about that in the next section ⬇️
 
 Our laptops/computers can connect to a server via internet, and for that we just need to use the `ssh` (secure shell) command on our terminal! <br>
 The `ssh` command allows you to log in to any server, as long as you have these 4 pieces of information:
-* login address
+* server
 * username
 * password
 * port
 
-..and using the following command: `ssh -p port username@address` <br>
+..and using the following command: `ssh -p port username@server` <br>
 After you type that command, the prompt will ask you for a password, as we'll see in the examples below. <br>
 
 ### 🍄 The Alliance servers
@@ -125,12 +125,12 @@ In each case, copy the command and edit it, replacing the place holders with the
 
 * **Transferring from remote (server) to local (your computer)** 
 ```
-scp username@server_name:/path/to/remote/file /path/to/local/destination/folder
+scp [username]@[server]:/path/to/remote/file /path/to/local/destination/folder
 ```
 
 * **Transferring from local (your computer) to remote (server)** 
 ```
-scp /path/to/local/file remote_username@10.10.0.2:/path/to/remote/destination/folder
+scp /path/to/local/file [username]@[server]:/path/to/remote/destination/folder
 ```
 
 > [!TIP]
