@@ -154,6 +154,6 @@ Let's get started:
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
 ## 4. Challenge - transferring your master folder to the server
-Remember the master folder you created on Tutorial 1 (`tutorials_2025`)? Your task now is to transfer it to your server home folder! You can use `scp` or Filezilla, whichever one you prefer! <br>
+Remember the master folder you created on Tutorial 1 (`tutorials`)? Your task now is to transfer it to your server home folder! You can use `scp` or Filezilla, whichever one you prefer! <br>
 You got this!
 
