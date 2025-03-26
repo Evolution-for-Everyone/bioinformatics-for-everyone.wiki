@@ -194,5 +194,6 @@ replacing /path/to/local/file with tutorials, [username] and [server] with your 
 
 ```bash
 scp tutorials leticiamagpali@awarnach.mathstat.dal.ca:/home/leticiamagpali/bioinfo4everyone
+```
 
 </details>
