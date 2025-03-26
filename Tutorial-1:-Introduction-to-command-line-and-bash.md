@@ -180,7 +180,7 @@ nano README.txt
 ```
 As soon as you enter this command, you should see an *empty black screen*. It's all good! This is how an empty document looks on your terminal. You can type anything on it and it will be saved as a text file! So let's do it:
 
-* Type down a title for your README file (for example README - BIOINFORMATICS TUTORIALS 2025). <br>
+* Type down a title for your README file (for example BIOINFORMATICS TUTORIALS). <br>
 * Then use `Ctrl + X`, followed by Y and Enter to exit and save the file. <br>
 
 Now, let's enter `ls` to see what's inside your `tutorials` folder. You should see a result like this:
