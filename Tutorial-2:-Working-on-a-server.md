@@ -1,10 +1,11 @@
 ## Learning goals
 * [Server? What is that?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#1-server-what-is-that)
 * [Accessing a server](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#2-accessing-a-server)
+* [The Alliance servers](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#-the-alliance-servers)
+* [The Awarnach server](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#-the-awarnach-server)
 * [Transferring files between the server and your computer](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#3-transferring-files-between-the-server-and-your-computer)
 * [Transferring files via command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#-transferring-files-via-command-line)
 * [Transferring files with Filezilla](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#-transferring-files-with-filezilla)
-* [Making your server life easier](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server#4-making-your-server-life-easier)
 
 ## 1. Server? What is that?
 
