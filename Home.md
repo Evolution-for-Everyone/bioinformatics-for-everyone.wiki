@@ -5,7 +5,7 @@ If you are a collaborator, find our project roadmap [here](https://github.com/Ev
 
 ## 1. Evolution for Everyone tutorials
 
-### 🍄‍🟫 **Working on computers as a biologist - Quick Guide**
+### 🍄‍🟫 **Bioinformatics for Beginners - Quick Guide**
 * [Tutorial 1: Introduction to command line and bash](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-1:-Introduction-to-command-line-and-bash)
 * [Tutorial 2: Working on a server](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-2:-Working-on-a-server)
 
