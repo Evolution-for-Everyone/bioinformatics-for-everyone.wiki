@@ -48,7 +48,7 @@ The `ssh` command allows you to log in to any server, as long as you have these 
 After you type that command, the prompt will ask you for a password, as we'll see in the example below. <br>
 
 ### 🍄 The Alliance servers
-The [Digital Research Alliance of Canada](https://alliancecan.ca/en/services/advanced-research-computing/federation/national-host-sites) has a collection of servers available to any researcher affiliated with a Canadian institution: \
+The Digital Research Alliance of Canada has a collection of servers available to any researcher affiliated with a Canadian institution: \
 [Beluga](https://docs.alliancecan.ca/wiki/B%c3%a9luga/en), [Cedar](https://docs.alliancecan.ca/wiki/Cedar), [Graham](https://docs.alliancecan.ca/wiki/Graham), [Narval](https://docs.alliancecan.ca/wiki/Narval/en#Node_characteristics) and [Niagara](https://docs.alliancecan.ca/wiki/Niagara)
 
 🐞 **Registering for a server account with the Alliance** \
