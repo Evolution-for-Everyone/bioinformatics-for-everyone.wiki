@@ -39,13 +39,13 @@ Let's learn more about that in the next section ⬇️
 
 Our laptops/computers can connect to a server via internet, and for that we just need to use the `ssh` (secure shell) command on our terminal! <br>
 The `ssh` command allows you to log in to any server, as long as you have these 4 pieces of information:
-* server name
+* login address
 * username
 * password
 * port
 
-..and using the following command: `ssh -p port_number user_name@server_name` <br>
-After you type that command, the prompt will ask you for a password, as we'll see in the example below. <br>
+..and using the following command: `ssh -p port username@address` <br>
+After you type that command, the prompt will ask you for a password, as we'll see in the examples below. <br>
 
 ### 🍄 The Alliance servers
 The Digital Research Alliance of Canada has a collection of servers available to any researcher affiliated with a Canadian institution: \
@@ -61,6 +61,14 @@ Once your application has been approved (usually takes 1-2 business days), and b
 1. [Multi-factor Authentication](https://docs.alliancecan.ca/wiki/Multifactor_authentication)
 2. [SSH-keys](https://docs.alliancecan.ca/wiki/SSH_Keys) (recommended) 
 3. and for Niagara, you need to access the [opt-in page](https://ccdb.alliancecan.ca/services/opt_in) and click on the join button. In the future, this step will be required for other servers as well.
+
+🐞 **Logging into your account** \
+Now, you can use the `ssh` command to log in to your server account! Just type the following command on the terminal:
+
+```bash
+ssh [username]@[server].alliancecan.ca
+```
+replacing `[username]` with your username and `[server]` with the name of the server you wish to log in to.
 
 ### 🍄 The Awarnach server
 
@@ -145,6 +153,7 @@ Let's get started:
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
 ## 4. Challenge - transferring your master folder to the server
-Remember the master folder you created on Tutorial 1? Your task now is to transfer it to your server home folder! <br>
+Remember the master folder you created on Tutorial 1 (`tutorials_2025`)? Your task now is to transfer it to your server home folder! <br>
 You can use `scp` or Filezilla, whichever one you prefer! <br>
+You got this!
 
