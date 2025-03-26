@@ -116,7 +116,7 @@ Let's look at both of them below:
 
 ### 🍄 Transferring files via command line
 
-We can use the `scp` command on the terminal to transfer files from the server to our computer and vice-versa. <br>
+We can use the `scp` command on the terminal to transfer/copy files from the server to our computer and vice-versa. <br>
 For that, follow the steps below:
 
 1. Open a terminal session _on your computer_
@@ -153,7 +153,39 @@ Let's get started:
 
 4. Then, you can just drag and drop files from the left side of your screen (your computer) to the right side (your folders), and navigate through folders on both sides. **SOOO MUCH POWER!!**
 
-## 4. Challenge - transferring your master folder to the server
-Remember the master folder you created on Tutorial 1 (`tutorials`)? Your task now is to transfer it to your server home folder! You can use `scp` or Filezilla, whichever one you prefer! <br>
+## 4. Challenge - transfering your master folder to the server
+Remember the master folder you created on Tutorial 1 (`tutorials`)? Your task now is to transfer a copy of this folder to your server home folder! You can use `scp` or Filezilla, whichever one you prefer! <br>
 You got this!
 
+After you try, you can click on this toggle to see a step-by-step of how I do it:
+* To do scp, I usually have 2 terminal windows open: in one window, I am connected to my personal computer (letixa@eugenio) and on the other window, I am logged into my server account (leticiamagpali@awarnach.mathstat.dal.ca). This makes it easier to copy and paste information from one to the other!
+* Now, to copy the tutorials folder from my computer to the server, I need two things:
+    * the path to the folder on my computer
+    * the path to the destination on the server (where I want this folder to be copied to)
+* To find the destination path, I will go to my **server window** and navigate to the destination folder I chose:
+```bash
+cd bioinfo4everyone/
+```
+Once I am inside the destination folder, I can find out its path using the pwd command:
+```bash
+leticiamagpali@awarnach:~/bioinfo4everyone$ pwd
+/home/leticiamagpali/bioinfo4everyone 
+```
+The path to my folder is /home/leticiamagpali/bioinfo4everyone, I will select it and copy it with Ctrl+C.
+
+* On my **computer window** I will go to the place where the tutorials folder is located. If you followed Tutorial 1 and created your tutorials folder in the Documents, you should use:
+```
+cd Documents
+```
+In my case, my tutorials folder is inside my Google Drive, so my cd command is a little longer:
+```bash
+cd Google\ Drive/My\ Drive/evolution4everyone/bioinformatics-for-everyone/solved_tutorials/
+```
+Once you are inside tutorials, you can type the scp command: 
+```bash
+scp /path/to/local/file [username]@[server]:/path/to/remote/destination/folder
+```
+replacing /path/to/local/file with tutorials, [username] and [server] with your login information and /path/to/remote/destination/folder with the path you copied above. So in my case it will look like this:
+
+```bash
+scp tutorials leticiamagpali@awarnach.mathstat.dal.ca:/home/leticiamagpali/bioinfo4everyone
