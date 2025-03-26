@@ -197,7 +197,7 @@ Type `cat README.txt` on your terminal and hit Enter. The terminal will display 
 
 ```bash
 (base) letixa@eugenio tutorials % cat README.txt 
-README - BIOINFORMATICS TUTORIALS 2025
+BIOINFORMATICS TUTORIALS
 ```
 The only thing written on your file is the title - so that's what the terminal will show!
 
