@@ -21,9 +21,10 @@ Let's start this tutorial by answering those questions:
 ### 🍄 What is a server?
 A server is a supercomputer or a collection of computers working together, sitting in a room somewhere. The reason why we need servers is the same as why we, as humans, get together to solve complex problems - for some kinds of problems, one brain (one computer) is enough, for others, we need a room of people thinking together (server).
 
-A small server can be just a few computers in a research office, but a large server can look like this:
+A small server can be just a few computers in a research office, but a large server can look like this: \
+_This is the Narval server, located at the [École de technologie supérieure](https://www.etsmtl.ca/en/home) in Montreal._
 
-![image](https://github.com/user-attachments/assets/1c1643d0-97d3-4352-a64a-62d15ed624fe)
+<img src="https://github.com/user-attachments/assets/1c1643d0-97d3-4352-a64a-62d15ed624fe" width="500">
 
 ### 🍄 What's cool about a server?
 * servers are way larger and more powerful than our personal computers, so they can store more data, process things faster and deal with more complicated problems
