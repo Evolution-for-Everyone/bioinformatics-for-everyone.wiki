@@ -157,11 +157,16 @@ Let's get started:
 Remember the master folder you created on Tutorial 1 (`tutorials`)? Your task now is to transfer a copy of this folder to your server home folder! You can use `scp` or Filezilla, whichever one you prefer! <br>
 You got this!
 
-After you try, you can click on this toggle to see a step-by-step of how I do it:
-* To do scp, I usually have 2 terminal windows open: in one window, I am connected to my personal computer (letixa@eugenio) and on the other window, I am logged into my server account (leticiamagpali@awarnach.mathstat.dal.ca). This makes it easier to copy and paste information from one to the other!
-* Now, to copy the tutorials folder from my computer to the server, I need two things:
+<details>
+
+<summary>After you try, click here to see a step-by step guide of how I do it.</summary>
+
+- To do scp, I usually have 2 terminal windows open: in one window, I am connected to my personal computer (letixa@eugenio) and on the other window, I am logged into my server account (leticiamagpali@awarnach.mathstat.dal.ca). This makes it easier to copy and paste information from one to the other!
+
+- Now, to copy the tutorials folder from my computer to the server, I need two things:
     * the path to the folder on my computer
     * the path to the destination on the server (where I want this folder to be copied to)
+
 * To find the destination path, I will go to my **server window** and navigate to the destination folder I chose:
 ```bash
 cd bioinfo4everyone/
@@ -189,3 +194,5 @@ replacing /path/to/local/file with tutorials, [username] and [server] with your 
 
 ```bash
 scp tutorials leticiamagpali@awarnach.mathstat.dal.ca:/home/leticiamagpali/bioinfo4everyone
+
+</details>
