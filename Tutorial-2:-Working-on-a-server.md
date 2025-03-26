@@ -8,9 +8,25 @@
 
 ## 1. Server? What is that?
 
-Like many bioinformatics labs, our lab has a cluster server - which is just a collection of computers working together, sitting in a room somewhere (in our case, Joe's office!) and centralizing all the data, information and software for our lab's research projects. 
+If you are in a bioinformatics lab, you will probably have to work on a server at some point. When I first joined a lab back in my undergrad years, _server_ was this ethereal, mysterious word to describe a parallel universe that I could access from my computer to run some analysis. Back then, I had so many unanswered questions:
+
+* What is a server? 
+* How does it look like?
+* What is it made of?
+* Where does it stay?
+* Why do we need them?
+
+Let's start this tutorial by answering those questions:
+
+### 🍄 What is a server?
+A server is a supercomputer or a collection of computers working together, sitting in a room somewhere. The reason why we need servers is the same as why we, as humans, get together to solve complex problems - for some kinds of problems, one brain (one computer) is enough, for others, we need a room of people thinking together (server).
+
+A small server can be just a few computers in a research office, but a large server can look like this:
+
+![image](https://github.com/user-attachments/assets/1c1643d0-97d3-4352-a64a-62d15ed624fe)
 
 ### 🍄 What's cool about a server?
+* servers are way larger and more powerful than our personal computers, so they can store more data, process things faster and deal with more complicated problems
 * it allows you to run a lot of different software outside your own laptop, using the combined power of this collection of computers (even heavy analyses that your laptop might not be able to handle!).
 * when you run something on a server (like a code, an analysis or a software) it will keep running even after you shut down your laptop/personal computer!
 * you don't have to worry about installing all the software for your research project and keeping them updated - our server administrator will do that for you!
@@ -32,7 +48,7 @@ After you type that command, the prompt will ask you for a password, as we'll se
 
 ### 🍄 The Awarnach server
 
-The Bielawski Group's server is called Awarnach (there's a cool story behind that name, read more [here](https://awarnach.mathstat.dal.ca/dokuwiki/doku.php?id=awarnach:home))
+The Bielawski Group's server is called Awarnach (there's a cool story behind that name, read more [here](https://awarnach.mathstat.dal.ca/dokuwiki/doku.php?id=awarnach:home)). It's a cluster server - which means it's a bunch of computers working together - that stays inside Joe's office, centralizing all the data, information and software for our lab's research projects. 
 
 To log in on our server, we will:
 1. Open the terminal
