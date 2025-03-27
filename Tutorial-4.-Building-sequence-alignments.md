@@ -60,12 +60,11 @@ ls
 ```
 You should now see the following files inside your folder: `cds.fna  protein.faa  rna.fna`
 
-5. (For Awarnach Users only) Activate the conda environment where MAFFT is installed by entering: 
+5. (For Awarnach Users only) Activate the conda environment where MAFFT is installed by entering:
+_Very important! Without this, MAFFT won't work!_ 
 ```bash 
 source activate mafft
 ``` 
-_Very important! Without this, MAFFT won't work!_
-
 6. Let's run MAFFT! 
 For that, we will build a command with this format: 
 ```bash
