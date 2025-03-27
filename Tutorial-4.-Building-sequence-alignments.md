@@ -26,13 +26,13 @@ Then, we will also learn how to use PRANK on command line.
 2. Copy and paste your entire sequence file into the white box or upload it from your computer folder using the `Chose file` button.
 3. Select your output formatting options:
 
-![Screenshot 2024-05-22 at 10 47 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/52a2f08b-faf7-437c-886a-34fb99d7f541)
+<img src="https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/52a2f08b-faf7-437c-886a-34fb99d7f541" width="800">
 
 4. Select the aligning strategy + other advanced options:
 * Since we are going to work with relatively small datasets (less than 200 sequences), the strategies E-INS-i, L-INS-i or G-INS-i should work.
 * When we don't know much about the data, or we are working with a lot of different genes, we usually select the default options, that should work well for almost everything.
 
-![Screenshot 2024-05-22 at 10 50 52 PM](https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99adeb94-3f56-4975-a46f-2df638b31f02)
+<img src="https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/99adeb94-3f56-4975-a46f-2df638b31f02" width="1000">
 
 5. Hit submit!
 
