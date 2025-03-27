@@ -263,15 +263,15 @@ We will use the `datasets download` command to download our list of longest tran
 datasets download gene accession \
 --inputfile longest.list \
 --fasta-filter-file longest.list \
+--include rna,cds,protein \
 --filename longest.zip
 ```
 
 After running this command, you will see some updates on your screen:
 ```bash
-New version of client (17.1.0) available at https://ftp.ncbi.nlm.nih.gov/pub/datasets/command-line/LATEST/linux-amd64/datasets.
 Collecting 10 gene records [================================================] 100% 10/10
-Downloading: longest.zip    25.3kB valid zip structure -- files not checked
-Validating package [================================================] 100% 6/6
+Downloading: longest.zip    33.5kB valid zip structure -- files not checked
+Validating package [================================================] 100% 7/7
 ```
 If you see the bar get to 100%, it means that the download was successful! The results will come out as a zip file called `longest.zip`. 
 
@@ -284,10 +284,11 @@ After entering the command, you will get this message:
 Archive:  longest.zip
   inflating: README.md               
   inflating: ncbi_dataset/data/rna.fna  
+  inflating: ncbi_dataset/data/cds.fna  
   inflating: ncbi_dataset/data/protein.faa  
   inflating: ncbi_dataset/data/data_report.jsonl  
   inflating: ncbi_dataset/data/dataset_catalog.json  
-  inflating: md5sum.txt
+  inflating: md5sum.txt 
 ```
 Now, if you list (`ls`) what's inside your current folder, you will notice a new folder called `ncbi_dataset`. Let's see what's inside it:
 ```bash
@@ -297,14 +298,17 @@ Inside `ncbi_dataset` there's a folder called `data`. To find out what's inside 
 ```bash
 ls ncbi_dataset/data
 ```
-You should see the following files: `data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
+You should see the following files: `cds.fna  data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
 
 <img src="https://s4.ezgif.com/tmp/ezgif-4b073f93be2c22.gif" width="400">
 
 **🌺 And there's our data!!** \
-The `rna.fna` file contains all the longest transcripts, and the `protein.faa` file contains the longest proteins
+The sequence data of the FOXP2 gene is contained in 3 files:
+* `rna.fna` contains all the longest transcripts
+* `protein.faa` file contains the longest corresponding proteins
+* `cds.fna` (which will be super important in the next tutorials) contains the same sequences, but only the coding portion (so no regulatory/flanking sequences)! 
 
-Using `head`, take a look at the first lines of these two files. \
+Using `head`, take a look at the first lines of these 3 files. \
 **But watch out!** Right now, you re inside `tutorial_3`, and your files are in `ncbi_dataset/data`. Now there's two ways you can do the command correctly:
 * Navigate to `data`, and then use `head`:
 ```bash
@@ -315,7 +319,7 @@ head rna.fna
 ```bash
 head ncbi_dataset/data/rna.fna
 ```
-You can choose what way you prefer! \
+You can choose what way you prefer! Do this for all 3 files. \
 After entering the command, the first lines of your `rna.fna` file should be:
 ```bash
 >XM_015469121.3 FOXP2 [organism=Bos taurus] [GeneID=505502] [transcript=X1]
@@ -342,5 +346,20 @@ LEIQLSKERERLQAMMTHLHMRPSEPKPSPKPLNLVSSVTMSKNMLETSPQSLPQTPTTPTAPVTPITQG
 PSVITPASVPNVGAIRRRHSDKYNIPMSSEIAPNYEFYKNADVRPPFTYATLIRQAIMESSDRQLTLNEI
 YSWFTRTFAYFRRNAATWKNAVRHNLSLHKCFVRVENVKGAVWTVDEVEYQKRRSQKITGSPTLVKNIPT
 ```
+and here are the first lines of the `cds.fna` file:
+```bash
+ATGATGCAGGAATCTGCGACAGAGACAATAAGCAACAGTTCAATGAATCAAAATGGAATGAGCACTCTAA
+GCAGCCAATTAGATGCTGGCAGCAGAGATGGAAGATCAAGTGGTGACACCAGCTCGGAAGTAAGCACAGT
+AGAACTGCTGCATCTGCAACAACAGCAGGCTCTCCAAGCAGCGAGACAACTTCTCTTACAGCAGCAAACA
+AGTGGATTGAAATCTCCTAAGAGCAGTGATAAACAGAGACCACTGCAGGAATTGCTTCCAGAAACAAAAT
+TATGTGTCTGTGGCCACTCTTCTGGTGATGGGCATCCTCACAACACATTTGCAGTGCCCGTGTCAGTGGC
+CATGATGACTCCCCAGGTGATCACCCCTCAGCAAATGCAGCAGATCCTTCAGCAGCAAGTCCTGTCTCCT
+CAGCAGCTCCAAGCCCTCCTTCAGCAGCAGCAGGCAGTCATGCTGCAGCAGTCAAAATGGTTTATTCAGC
+AACAACTACAAGAGTTTTACAAGAAACAGCAAGAGCAGTTACATCTTCAGCTTTTGCAGCAGCAGCAACA
+GCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCCC
+```
+
 **Do these sequences remind you of the `fasta` format we talked about in the beginning?** \
 Well, there you go! You have just downloaded your first genomic sequences in `fasta` format 🌺
+
+**Do you notice any differences between these 3 sequences?How are they different?**
