@@ -87,8 +87,8 @@ Here's a real example of how this command would look like:
  ```bash
 prank -d=FOXP2_nuc_aligned.fasta -o=FOXP2_codon_aligned.fasta -codon -F
 ```
-**Converting alignment format**
-Codeml requires a specific format (called "the paml" format) that is basically a modified phylip. 
+**Converting alignment format** \
+Codeml requires a specific format (called "the paml" format) that is basically a modified phylip. To convert your codon alignment to paml format, you can use prank with the `convert` option:
 
 ```bash
 prank -convert -d=alignment_codon.fas -f=paml -o=output_file_name -keep
