@@ -84,7 +84,7 @@ mafft --nuc --globalpair --maxiterate 1000 --inputorder cds.fna > FOXP2_nuc_alig
 `cds.fna` is your **unaligned** sequence downloaded from NCBI. <br>
 `FOXP2_nuc_aligned_mafft.fasta` is the name I chose for my output, but you can choose any name (just make sure it ends with `.fasta`)
 
-🍄 _If you want to build your own custom command:_
+🐞 _If you want to build your own custom command:_
 
 7. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what are the options I set up in my MAFFT command above, and what they mean.
 
@@ -98,15 +98,17 @@ mafft --nuc --globalpair --maxiterate 1000 --inputorder cds.fna > FOXP2_nuc_alig
 
 1. On your terminal, make sure you're logged in on our lab's server
 2. Activate the PRANK environment by typing: `source activate prank`
-3. Run PRANK by typing a command like this one: `prank -d=input_file.fasta -o=output_file.fasta -F` 
-(with the necessary changes for your data)
+3. Run PRANK by typing a command with this format (with the necessary changes for your data): 
 
-Let's break down this command:
+```bash
+prank -d=[input] -o=[output] -F` 
+```
+🐞 Let's break down this command:
 * `-d`: stands for data, so this is where you will type the path or name to your input file
 * `-o`: stands for output, so here you will type the name/path to your output file 
 * `-F` is an option recommended by the manual, to make sure that gaps and insertions are not ignored
 
-4. Visualize your alignment on the terminal using the `cat alignment_name.fasta` command.
+4. Visualize your alignment on the terminal using the `cat` command.
 
 ## 4. Visualizing alignments
 
