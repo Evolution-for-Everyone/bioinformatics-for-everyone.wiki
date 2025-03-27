@@ -300,7 +300,7 @@ ls ncbi_dataset/data
 ```
 You should see the following files: `cds.fna  data_report.jsonl  dataset_catalog.json  protein.faa  rna.fna`
 
-<img src="https://s4.ezgif.com/tmp/ezgif-4b073f93be2c22.gif" width="400">
+<img src="https://i.pinimg.com/originals/20/ee/a8/20eea82d92e4b972c25d8b55455aa921.gif" width="400"> 
 
 **🌺 And there's our data!!** \
 The sequence data of the FOXP2 gene is contained in 3 files:
