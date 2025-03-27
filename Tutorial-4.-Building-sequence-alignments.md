@@ -88,7 +88,7 @@ mafft --nuc --globalpair --maxiterate 1000 --inputorder cds.fna > FOXP2_nuc_alig
 
 7. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what are the options I set up in my MAFFT command above, and what they mean.
 
-8. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
+8. Choose your own options, like you did on the online version, and build your own MAFFT command.
 
 9. Run your command on the terminal and watch the magic happen!
 
