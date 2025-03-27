@@ -77,15 +77,21 @@ To generate a codon alignment, we will take our **FOXP2 nucleotide alignment** t
 * Activate the prank environment with `source activate prank`
 * Run the following command on prank: 
  ```bash
-prank -d=input_dna.fasta -o=output_codon -codon -F
+prank -d=[input] -o=[output] -codon -F
 ```
 Remember to replace:
-* `input_dna.fasta` with the name or pathway to your nucleotide alignment
-*  `output_codon` with the name you wish to give your output file. Just make sure the name ends with `.phy`
+* `input` with the name or pathway to your nucleotide alignment
+*  `output` with the name you wish to give your output file (no extension needed)
 
 Here's a real example of how this command would look like: 
  ```bash
 prank -d=FOXP2_nuc_aligned.fasta -o=FOXP2_codon_aligned.fasta -codon -F
+```
+**Converting alignment format**
+Codeml requires a specific format (called "the paml" format) that is basically a modified phylip. 
+
+```bash
+prank -convert -d=alignment_codon.fas -f=paml -o=output_file_name -keep
 ```
 
 ### 🍂 Creating a codon tree
