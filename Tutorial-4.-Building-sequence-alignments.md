@@ -44,37 +44,53 @@ Hit that button to download the alignment in FASTA format, and **save it in your
 
 ### 🍄 Using MAFFT on command line
 
-1. Go on your terminal, and log in on our lab's server
-2. Navigate to your Tutorial 3 folder using `cd`
-3. Activate the conda environment where MAFFT is installed by entering: 
+1. Go on your terminal, and log in to your server user (Awarnach, Alliance or other)
+2. Navigate to your Tutorial 3 folder, and then to the subfolder where your FOXP2 sequences are stored:
+```bash
+cd tutorial_3/ncbi_dataset/data/
+```
+3. Make a copy of your sequence files (`cds.fna`, `rna.fna`, `protein.faa`) from the Tutorial 3 folder to the Tutorial 4 folder: 
+```bash
+cp cds.fna protein.faa rna.fna ../../../tutorial_4/
+```
+4. Navigate to your Tutorial 4 folder and list the items to check if your files were successfully copied:
+```bash
+cd ../../../tutorial_4
+ls
+```
+You should now see the following files inside your folder: `cds.fna  protein.faa  rna.fna`
+
+5. (For Awarnach Users only) Activate the conda environment where MAFFT is installed by entering: 
 ```bash 
 source activate mafft
 ``` 
 _Very important! Without this, MAFFT won't work!_
 
-4. Let's run MAFFT! 
-For that, we will build a command with this format: `mafft --options [input] > [output]` <br>
-
+6. Let's run MAFFT! 
+For that, we will build a command with this format: 
+```bash
+mafft --options [input] > [output]`
+```
 🐞 **Let's break down the command:**
 * `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
 * `input`: the name or path to your unaligned sequence file
 * `output`: the name or path to your output file (i.e., your alignment when it's ready)
 
 Here's an example of a real MAFFT command that you can copy and paste to align your sequence: <br>
-```
-mafft --nuc --globalpair --maxiterate 1000 --inputorder FOXP2_mammals.fasta > FOXP2_nuc_aligned_mafft.fasta
+```bash
+mafft --nuc --globalpair --maxiterate 1000 --inputorder cds.fna > FOXP2_nuc_aligned_mafft.fasta
 ```
 
-`FOXP2_mammals.fasta` is your **unaligned** sequence downloaded from NCBI. <br>
+`cds.fna` is your **unaligned** sequence downloaded from NCBI. <br>
 `FOXP2_nuc_aligned_mafft.fasta` is the name I chose for my output, but you can choose any name (just make sure it ends with `.fasta`)
 
 🍄 _If you want to build your own custom command:_
 
-5. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what are the options I set up in my MAFFT command above, and what they mean.
+7. Go to the [MAFFT manual](https://mafft.cbrc.jp/alignment/software/manual/manual.html) and find out what are the options I set up in my MAFFT command above, and what they mean.
 
-6. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
+8. Choose your own options to build an alignment, like you did on the online version, and build your own MAFFT command.
 
-7. Run your command on the terminal and watch the magic happen!
+9. Run your command on the terminal and watch the magic happen!
 
 ## 3. Aligning with PRANK
 
