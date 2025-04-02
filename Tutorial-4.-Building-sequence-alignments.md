@@ -122,4 +122,10 @@ Don't forget to select the appropriate download link to your operating system an
 2. After initializing Aliview, go to the top menu and select `File > Open file` and navigate to the alignment you want to open. <br>
 You will see something like this:
 
+## 5. Editing alignments
 
+```bash
+## Removing stop codons of an alignment
+
+seqkit mutate -i -p "TAA|TAG|TGA" -r "" alignment.fasta > alignment_no_stops.fasta
+```
