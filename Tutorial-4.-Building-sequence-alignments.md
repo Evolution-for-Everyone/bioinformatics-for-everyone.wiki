@@ -68,7 +68,7 @@ source activate mafft
 6. Let's run MAFFT! 
 For that, we will build a command with this format: 
 ```bash
-mafft --options [input] > [output]`
+mafft --options [input] > [output]
 ```
 🐞 **Let's break down the command:**
 * `--options`: all possible settings you can choose for MAFFT (see a full list [here](https://mafft.cbrc.jp/alignment/software/manual/manual.html))
