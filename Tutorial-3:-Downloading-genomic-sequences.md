@@ -363,3 +363,22 @@ GCAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCAGCAGCAGCAGCAACAGCAGCAGCAGCCC
 Well, there you go! You have just downloaded your first genomic sequences in `fasta` format 🌺
 
 **Do you notice any differences between these 3 sequences?How are they different?**
+
+## 3. Preparing sequences for analysis
+
+### 🍄 Editing the headers of a fasta file
+
+```bash
+
+awk -F' ' '
+/^>/ {
+    gene = $2                         # Extract second field (FOXP2)
+    sub(/\[organism=/, "", $3)         # Remove "[organism=" from third field
+    org = substr($3, 1, 1)             # Take the first letter (C)
+    sub(/\]/, "", $4)                  # Remove closing bracket if present
+    prefix = substr($4, 1, 3)          # Take first three letters (lup)
+    print ">" gene "_" org prefix      # Output formatted header
+    next                               # Skip further processing for header lines
+}
+{print}  # Print sequence lines unchanged
+' cds.fna
