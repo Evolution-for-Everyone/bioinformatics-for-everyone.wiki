@@ -51,7 +51,7 @@ cd tutorial_3/ncbi_dataset/data/
 ```
 3. Make a copy of your sequence files (`cds.fna`, `rna.fna`, `protein.faa`) from the Tutorial 3 folder to the Tutorial 4 folder: 
 ```bash
-cp cds.fna protein.faa rna.fna ../../../tutorial_4/
+cp cds.fna cds_headers.fna protein.faa rna.fna ../../../tutorial_4/
 ```
 4. Navigate to your Tutorial 4 folder and list the items to check if your files were successfully copied:
 ```bash
