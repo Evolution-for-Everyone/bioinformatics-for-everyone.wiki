@@ -54,8 +54,12 @@ OBS: when we get support to our alternative hypothesis, we can also use codeml t
 
 > [!TIP]
 > Codeml is part of a program package called **PAML**, that has other cool programs. <br>
-> You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or reading the [PAML Manual](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf). <br>
-> If you prefer an easier to read introduction to PAML, check out this [Beginner's Guide on the Use of PAML to Detect Positive Selection](https://academic.oup.com/mbe/article/40/4/msad041/7140562)
+> You can learn more about it [here](http://abacus.gene.ucl.ac.uk/software/paml.html), or consulting the [PAML Manual](http://abacus.gene.ucl.ac.uk/software/pamlDOC.pdf). <br>
+> Recommended readings to learn more about PAML/codeml, ranked from beginner's level to advanced:
+> * [Beginner's Guide on the Use of PAML to Detect Positive Selection](https://academic.oup.com/mbe/article/40/4/msad041/7140562)
+> * [Adaptive Molecular Evolution: Detection Methods](http://awarnach.mathstat.dal.ca/~joeb/PAML_lab/resources/00171.PUBLISHED.pdf)
+> * [Detecting the Signatures of Adaptive Evolution in Protein-Coding Genes](https://drive.google.com/file/d/1QYjR8H_bx5qI_9T0sdX-jId0VU1NRqt2/view?usp=sharing)
+> * [Inference of Episodic Changes in Natural Selection Acting on Protein Coding Sequences via CODEML](https://drive.google.com/file/d/1F9_Ig2p5dEE6MLiLWp5hPxxHIrrCgRZh/view?usp=sharing)
 
 ### **🍂 What types of models does codeml have?** <br> 
 Codeml has three types of models: branch models, site models and branch-site models.
