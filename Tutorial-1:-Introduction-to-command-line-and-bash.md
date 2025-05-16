@@ -1,3 +1,10 @@
+---
+title: Introduction to command line and bash
+nav_order: 1
+parent: Bioinformatics for Beginners
+grand_parent: Tutorials
+---
+
 # Tutorial 1: Introduction to command line and bash
 
 ## Learning goals
