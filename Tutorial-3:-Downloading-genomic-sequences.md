@@ -51,7 +51,7 @@ We will start nice and easy, with the graphic interface. <br>
 Then, we will learn about the command-line version, which is **essential** if you are interested in working with coding sequences.
 
 ### 🍄 Downloading sequences from NCBI Nucleotide
-1. Go to the NCBI **[Orthologs]**(https://www.ncbi.nlm.nih.gov/datasets/gene/3077/#orthologs)** visualizing tool (it's way easier to search!)
+1. Go to the NCBI[**Orthologs**](https://www.ncbi.nlm.nih.gov/datasets/gene/3077/#orthologs) visualizing tool (it's way easier to search!)
 <img src="https://github.com/leticiamagpali/vocal-learning-project/assets/71052306/91b11fcc-f0e5-454f-961b-c78467fcb74b" width="800">
  
 4. Use the option **Search the Taxonomy Tree** to filter for the group you are interested in (in this case, Placental mammals should work).
