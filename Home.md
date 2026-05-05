@@ -11,10 +11,10 @@ If you are a collaborator, find our project roadmap [here](https://github.com/Ev
 
 ### 🍄‍🟫 **The Molecular Evolution Starter Pack**
 These tutorials are a beginners level introduction to a basic workflow in molecular evolution:
-* [Tutorial 3: Tutorial 3: Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences)
-* [Tutorial 3: Visualizing and aligning genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Visualizing-and-aligning-genomic-sequences)
-* [Tutorial 4: Estimating gene trees using IQTree](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree)
-* [Tutorial 5: Natural selection analyses with codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Natural-selection-analyses-with-codeml)
+* [Tutorial 3: Tutorial 3: Downloading genomic sequences](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-3:-Downloading-genomic-sequences)
+* [Tutorial 4: Building sequence alignments](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4.-Building-sequence-alignments)
+* [Tutorial 5: Estimating gene trees using IQTree](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree)
+* [Tutorial 6: Natural selection analyses with codeml](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-6:-Natural-selection-analyses-with-codeml)
 
 ## 2.Tutorials by our collaborators
 * [Git and Github, command line and bash](https://github.com/YKul/Tutorials/wiki) - by Yuri Kulish
