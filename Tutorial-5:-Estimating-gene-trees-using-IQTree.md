@@ -1,9 +1,9 @@
 ## Learning goals
-* [What are gene trees?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-what-are-gene-trees)
-* [IQtree - a program to estimate phylogenetic trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#iqtree---a-program-to-estimate-phylogenetic-trees)
-* [Using IQtree web version](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-using-iqtree-web-version)
-* [Using IQtree on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-using-iqtree-on-command-line)
-* [Visualizing IQtree gene trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-4:-Estimating-gene-trees-using-IQTree#-visualizing-iqtree-gene-trees)
+* [What are gene trees?](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree#-iqtree---a-program-to-estimate-phylogenetic-trees)
+* [IQtree - a program to estimate phylogenetic trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree#-iqtree---a-program-to-estimate-phylogenetic-trees)
+* [Using IQtree web version](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree#-using-iqtree-web-version)
+* [Using IQtree on command line](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree#-using-iqtree-on-command-line)
+* [Visualizing IQtree gene trees](https://github.com/Evolution-for-Everyone/bioinformatics-for-everyone/wiki/Tutorial-5:-Estimating-gene-trees-using-IQTree#-visualizing-iqtree-gene-trees)
 
 ## 🌺 What are gene trees?
 
