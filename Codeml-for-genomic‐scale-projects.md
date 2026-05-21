@@ -10,8 +10,35 @@ Now that you know the basics on how to run codeml, you are prepared to work with
 To begin your codeml analysis, it will help to have a very organized folder structure. 
 
 
-1) Copy the .fasta alignments from your alignment output (MAFFT, MACSE, PRANK etc) inside the `cml_align` folder
+1) Copy the .fasta alignments from your alignment output (MAFFT, MACSE, PRANK etc) inside the `cml_align` folder. Since these alignments will change format in the future, you might wanna make a 
 2) Copy .treefile trees from iqtree output inside the `cml_trees/gene_trees/unlabeled` folder
 
-3) To learn how to use `label-trees.py`, you can start with `label-trees.py -help`
+## Labeling tress
+
+1. Install ete3 using conda:
+
+```
+conda create -n ete3 python=3
+conda activate ete3
+conda install -c etetoolkit ete3 ete_toolchain
+ete3 build check
+```
+
+If you come up with this error: 
+
+```
+PackagesNotFoundError: The following packages are not available from current channels:
+
+  - ete_toolchain
+
+Current channels:
+
+  - https://conda.anaconda.org/etetoolkit
+  - defaults
+
+```
+
+
+It probably means you are in a Macbook with a M1 or higher processing chip. 
+You can try to install it using an alternate channel: `conda install -c conda-forge ete3`
 
