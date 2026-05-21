@@ -7,4 +7,11 @@ Now that you know the basics on how to run codeml, you are prepared to work with
 > These kinds of datasets are too large to study one gene at a time, so bioinformaticians design script-based workflows that can perform the same task over an over for as many files as necessary.
 
 
-[work in progress]
+To begin your codeml analysis, it will help to have a very organized folder structure. 
+
+
+1) Copy the .fasta alignments from your alignment output (MAFFT, MACSE, PRANK etc) inside the `cml_align` folder
+2) Copy .treefile trees from iqtree output inside the `cml_trees/gene_trees/unlabeled` folder
+
+3) To learn how to use `label-trees.py`, you can start with `label-trees.py -help`
+
